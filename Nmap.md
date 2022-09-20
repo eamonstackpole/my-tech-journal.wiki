@@ -4,7 +4,7 @@ Nmap is a network scanning tool that finds hosts and services on a network by se
 
 
 ## Commands
-Formatting of scans is: ``sudo nmap -(scan type) (IP Address) ``
+Formatting for a scan: ``sudo nmap -(scan type) (IP Address) ``
 * -sS (TCP SYN scan): Scans many ports quickly without completing a connection, making it harder to detect
 * -sT (TCP connect scan): Scans many ports quickly but also completes the connection, making it easier to detect
 * *  SYN scans are preferable to connect scans, use only if you don't have the ability to send packets
