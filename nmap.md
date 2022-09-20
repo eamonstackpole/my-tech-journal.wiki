@@ -1,6 +1,6 @@
 # Nmap
 
-Nmap is a network scanning tool that finds hosts and services on a network by sending packets.
+Nmap is a network scanning tool that finds hosts and services on a network by sending packets. It is used to find vulnerabilities, check ports, and create and update System inventories.
 
 
 ## Commands
