@@ -7,5 +7,17 @@ Ncat is a general purpose command line tool for reading, writing, redirecting, a
     * -e (program): executes the program upon connection to listened port
 
 
+## Assisting Commands
+* net users: Get the list of local users
+* net view: shows other hosts
+* tasklist: lists all running processes
+    * tasklist /svc: shows all services
+* arp -a : shows other IPs connected to the computer
+* wmic useraccount: shows user account details
+* systeminfo: shows host information
+
+
+
+
 Sources:
 [Ncat Guide](https://nmap.org/ncat/guide/index.html)
