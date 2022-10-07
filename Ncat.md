@@ -4,7 +4,7 @@ Ncat is a general purpose command line tool for reading, writing, redirecting, a
 ## Commands
 * ncat (IP) (port): connects to an IP at that port
 * ncat -l (port): sets up a listener at that port
-    ** -e (program): executes the program upon connection to listened port
+    * -e (program): executes the program upon connection to listened port
 
 
 Sources:
