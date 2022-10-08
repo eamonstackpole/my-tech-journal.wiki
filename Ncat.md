@@ -7,7 +7,7 @@ Ncat is a general purpose command line tool for reading, writing, redirecting, a
     * -e (program): executes the program upon connection to listened port
 
 
-## Assisting Commands
+## Assisting Commands (not Ncat)
 * net users: Get the list of local users
 * net view: shows other hosts
 * tasklist: lists all running processes
