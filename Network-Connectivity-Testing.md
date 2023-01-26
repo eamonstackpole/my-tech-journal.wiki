@@ -49,7 +49,7 @@ Didn't really have any issues other than that I had no one to my left or right t
 * Type bing.com
 * How many IP addresses are assigned to bing.com?
 * * There are 3 addresses assigned to bing.com
-*Take a screenshot of the cmd window and submit: (1 point)
+* Take a screenshot of the cmd window and submit: (1 point)
 
 ![lookup1](https://user-images.githubusercontent.com/113706361/214955181-fbd67b5a-59b9-4509-8cbd-365ceee9cbe0.png)
 
