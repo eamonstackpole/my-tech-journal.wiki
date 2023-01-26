@@ -9,3 +9,9 @@ In this lab we identified the different addresses our machine had and how to sen
 ## Problems & Troubleshooting
 Didn't really have any issues other than that I had no one to my left or right to ping their address for part 12, but I managed to ask another student for their address and it worked.
 ## Questions
+Fill in the following information for your Ethernet Adapter (1 Point):
+* IPv4 Address: 192.168.1.139
+* Subnet Mask: 255.255.255.0
+* Default Gateway: 192.168.1.250
+
+ 
