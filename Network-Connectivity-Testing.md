@@ -37,9 +37,9 @@ Didn't really have any issues other than that I had no one to my left or right t
 * The Results were different in that this ping timed out and lost 100% of the packets while the ping to google connected and 0% of the packets were lost.
 
 ### Part 2
-**1. Run the command tracert google.com (in Unix-like OS this is traceroute). This command will report each router encountered between your workstation and google.com **
+**1. Run the command tracert google.com (in Unix-like OS this is traceroute). This command will report each router encountered between your workstation and google.com**
 
-**2. How many hops were there between you and google? What are the names of the routers? Add screen capture: (1 Point) **
+**2. How many hops were there between you and google? What are the names of the routers? Add screen capture: (1 Point)**
 
 ![tracert](https://user-images.githubusercontent.com/113706361/214954721-87789c53-6a51-434e-9e7a-e3caad74524e.png)
 
