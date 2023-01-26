@@ -1,7 +1,11 @@
 ## Summary
-
+In this lab we identified the different addresses our machine had and how to send and trace pings sent to other addresses.
 ## Commands
-
+ipconfig - shows basic network information such as your IPV4 address and default gateway
+ipconfig /all - shows the basic network information plus more such as your physical (MAC) address and DNS servers
+ping (IP address / DNS name) - sends a small amount of packets to the address to check connectivity
+tracert (IP address / DNS name) - traces the path your packets take from your machine to the designated address
+nslookup - used to find a Domain name or IP addresses
 ## Problems & Troubleshooting
 
 ## Questions
