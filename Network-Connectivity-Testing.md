@@ -7,5 +7,5 @@ In this lab we identified the different addresses our machine had and how to sen
 * tracert (IP address / DNS name) - traces the path your packets take from your machine to the designated address
 * nslookup - used to find a Domain name or IP addresses
 ## Problems & Troubleshooting
-
+Didn't really have any issues other than that I had no one to my left or right to ping their address for part 12, but I managed to ask another student for their address and it worked.
 ## Questions
