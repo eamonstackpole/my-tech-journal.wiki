@@ -54,9 +54,9 @@ Didn't really have any issues other than that I had no one to my left or right t
 ![lookup1](https://user-images.githubusercontent.com/113706361/214955181-fbd67b5a-59b9-4509-8cbd-365ceee9cbe0.png)
 
 **5. Answer the following:**
-***Type champlain.edu**
-***How many IP addresses are assigned to bing.com?**
+* Type champlain.edu
+* How many IP addresses are assigned to bing.com?
 * * There is 1 address assigned to champlain.edu
-***Take a screenshot of the cmd window and submit: (1 point)**
+* Take a screenshot of the cmd window and submit: (1 point)
 
 ![lookup2](https://user-images.githubusercontent.com/113706361/214955747-34ee2f8d-3f5b-4433-a0a2-af2eead15794.png)
