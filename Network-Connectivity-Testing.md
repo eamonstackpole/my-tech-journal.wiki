@@ -9,6 +9,7 @@ In this lab we identified the different addresses our machine had and how to sen
 ## Problems & Troubleshooting
 Didn't really have any issues other than that I had no one to my left or right to ping their address for part 12, but I managed to ask another student for their address and it worked.
 ## Questions
+### Part 1
 8. Fill in the following information for your Ethernet Adapter (1 Point):
 * IPv4 Address: 192.168.1.139
 * Subnet Mask: 255.255.255.0
@@ -35,4 +36,19 @@ Didn't really have any issues other than that I had no one to my left or right t
 ![ping3](https://user-images.githubusercontent.com/113706361/214954215-32d34f31-e959-4fc5-8169-922622d3948c.png)
 * The Results were different in that this ping timed out and lost 100% of the packets while the ping to google connected and 0% of the packets were lost.
 
+### Part 2
+1. Run the command tracert google.com (in Unix-like OS this is traceroute). This command will report each router encountered between your workstation and google.com 
+2. How many hops were there between you and google? What are the names of the routers? Add screen capture: (1 Point) 
 
+![tracert](https://user-images.githubusercontent.com/113706361/214954721-87789c53-6a51-434e-9e7a-e3caad74524e.png)
+
+3. Run the command nslookup. This command line tool is used to querying the Domain Name System (DNS) to obtain domain name or IP address mapping or for any other specific DNS record. This should leave you with a prompt of “>”.
+4. Answer the following: 
+* Type bing.com 
+* How many IP addresses are assigned to bing.com? 
+* * There are 3 addresses assigned to bing.com
+* Take a screenshot of the cmd window and submit: (1 point)
+
+![lookup1](https://user-images.githubusercontent.com/113706361/214955181-fbd67b5a-59b9-4509-8cbd-365ceee9cbe0.png)
+
+5. 
