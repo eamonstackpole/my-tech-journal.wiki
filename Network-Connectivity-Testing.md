@@ -13,6 +13,7 @@ Fill in the following information for your Ethernet Adapter (1 Point):
 * IPv4 Address: 192.168.1.139
 * Subnet Mask: 255.255.255.0
 * Default Gateway: 192.168.1.250
+
 ![ipconfig](https://user-images.githubusercontent.com/113706361/214953162-171fb962-f8f9-4b0d-be79-2df1b03a579c.png)
 
  
