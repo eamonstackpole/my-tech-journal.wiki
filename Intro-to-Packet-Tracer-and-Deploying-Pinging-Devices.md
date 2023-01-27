@@ -1,6 +1,6 @@
 ## Summary
 In this lab we learned the basics of Packet Tracer and how to create a basic network.
-## Commands
+## Commands & Instructions
 
 ## Problems & Troubleshooting
 
