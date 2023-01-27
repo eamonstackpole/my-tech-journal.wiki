@@ -1,7 +1,7 @@
 ## Summary
 In this lab we learned the basics of Packet Tracer and how to create a basic network.
 ## Commands & Instructions
-* CTRL lets you select multiple devices at once
+* CTRL - lets you select multiple devices at once
 
 ## Problems & Troubleshooting
 I had problems creating and activating my Cisco account, but I found out they have two different programs, the Cisco Academy and 
