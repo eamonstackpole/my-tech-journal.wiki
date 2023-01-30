@@ -1,9 +1,10 @@
 ## Summary
-
+In this lab we used Wireshark to analyze packets for their IP and MAC addresses.
 ## Commands & Instructions
+* Creating Filters makes it easier to find the packets you want to analyze
 
 ## Problems & Troubleshooting
-
+N/A
 ## Questions
 
 ### Part 1
