@@ -38,4 +38,4 @@ I thought I had some issues with the final ping to the google DNS Server but I w
 
 ![Screenshot 2023-02-02 203256](https://user-images.githubusercontent.com/113706361/216489915-c6f94878-1916-4139-bfe9-20085bcaa9ab.png)
 
-* * * The ARP request has the switches IP address and the reply has the switches MAC address. I cannot discern the google DNS server. I cannot explain what happened but I think it has to do with the VMs not being able to directly connect to the internet and switches involved.
+* * * The ARP request has the switches IP address and the reply has the switches MAC address. I cannot discern the google DNS server. I cannot explain what happened but I think it has to do with the VMs not being able to directly connect to the other device and router that is involved.
