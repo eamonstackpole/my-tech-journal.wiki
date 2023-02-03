@@ -1,7 +1,11 @@
 ### Summary
 
 ### Commands & Instructions
-
+* arp -n: shows the current ARP cache
+* arp -d: deletes an entry to the ARP cache
+* ip -s -s neigh flush all: clears the entire ARP cache (Linux)
+* to set an ARP filter in wireshark type "arp" in the top bar
+* to filter by an ip address you type "ip.addr==(IP address)" in the top bar
 ### Problems & Troubleshooting
 I thought I had some issues with the final ping to the google DNS Server but I was able to match the ARP and the ICMP requests.
 
