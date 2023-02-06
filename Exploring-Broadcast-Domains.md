@@ -1,7 +1,7 @@
 ### Summary
 * In this lab we continue to explore Layer 2 (Data Link) connections within and to outside the LAN.
 ### Commands & Instructions
-*N/A
+* N/A
 ### Problems & Troubleshooting
 * Only issue we had was someone misread their MAC address so we were confused at first but this was fixed very quickly.
 ### Questions
