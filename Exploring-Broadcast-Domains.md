@@ -1,5 +1,5 @@
 ### Summary
-* In this lab we continue to explore 
+* In this lab we continue to explore Layer 2 (Data Link) connections within and to outside the LAN.
 ### Commands & Instructions
 
 ### Problems & Troubleshooting
