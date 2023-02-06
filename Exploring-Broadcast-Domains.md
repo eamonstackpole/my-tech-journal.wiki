@@ -1,5 +1,5 @@
 ### Summary
-
+* In this lab we continue to explore 
 ### Commands & Instructions
 
 ### Problems & Troubleshooting
@@ -33,4 +33,4 @@
 * * * Destination: 00:0C:29:88:B1:2E
 
 * **Deliverable5:**  Why do you think they are different?
-* * The source MAC address is different because my partner is most likely seeing the switch’s mac address, as it is acting as an intermediary to our two devices. 
+* * The source MAC address is different because my partner is most likely seeing the switch’s mac address, as it is broadcasting the request to the devices on the LAN.
