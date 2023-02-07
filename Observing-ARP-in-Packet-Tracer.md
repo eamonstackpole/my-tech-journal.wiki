@@ -16,8 +16,9 @@
 * * **Are there IP addresses assigned?**
 * * * No IP addresses are assigned to the switch either
 
+* Assign IP addresses to the computers (use 4 addresses on the same network : 10.10.10.X) **SUBMIT: What does it mean for PCs to be "on the same network"?**
 * **SUBMIT (2 Points) Screenshot showing successful ping between PC0 and PC3**
-
+* * 
 ![aaaaa](https://user-images.githubusercontent.com/113706361/217293192-429231e7-1c9f-423b-9a6a-bac23ac98c82.PNG)
 
 * Now inspect the configuration of the Switch using the steps outlined above in step 6 for the CLI and show mac-address-table.
