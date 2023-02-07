@@ -1,5 +1,5 @@
 ### Summary
-
+* 
 ### Commands and Instructions
 * exit: use to get back to admin on the CLI prompt
 * show mac-address-table: use to show a switch's MAC address table
@@ -21,7 +21,7 @@
 ![aaaaa](https://user-images.githubusercontent.com/113706361/217293192-429231e7-1c9f-423b-9a6a-bac23ac98c82.PNG)
 
 * Now inspect the configuration of the Switch using the steps outlined above in step 6 for the CLI and show mac-address-table.
-* **SUBMIT (3 Points): Complete the following table **
+* **SUBMIT (3 Points): Complete the following table**
 
 ![bbbbb](https://user-images.githubusercontent.com/113706361/217293551-91c002a8-cf57-448a-94c4-b2f84ef14c50.PNG)
 
