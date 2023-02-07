@@ -1,5 +1,5 @@
 ### Summary
-* 
+* In this lab we used Cisco Packet Tracer to get a deeper understanding of how ARP works.
 ### Commands and Instructions
 * exit: use to get back to admin on the CLI prompt
 * show mac-address-table: use to show a switch's MAC address table
