@@ -28,3 +28,5 @@
 * **SUBMIT: Screenshot of Packet Tracer showing all 4 PC's connected to switch (1 Points)**
 
 ![cccccc](https://user-images.githubusercontent.com/113706361/217293769-c6e7d332-322a-4e52-aedd-cad7a57c10bc.PNG)
+
+* _(Hovering over the switch also shows that each PC is connected to the switch, however I was unable to get a screenshot of it)_
