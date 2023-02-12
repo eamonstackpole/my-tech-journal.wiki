@@ -1,9 +1,12 @@
 ### Summary
 
 ### Commands & Instructions
-
+* Go to Desktop - IP Configuration to see all the different addresses and settings together
+* 'AAAA.AAAA.AAAA >> BBBB.BBBB.BBBB' - indicates that the packet is being sent from the MAC address AAAA.AAAA.AAAA to the MAC address BBBB.BBBB.BBBB.
+* In Layer (what the device receives)
+* Out Layer (what the device outputs)
 ### Problems & Troubleshooting
-
+* I had some issues following the simulation and the changes in the MAC addresses, but after going through the process it became a lot clearer.
 ### Questions
 * Assign the following IP addresses and subnet masks to the PCs (you should have instructions for doing this in your Tech Journal): **What is a subnet mask?**
 * * 
