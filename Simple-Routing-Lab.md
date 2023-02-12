@@ -1,5 +1,5 @@
 ### Summary
-
+* In this lab we set up a small network with 3 computers and a router which worked as the default gateway. We then used ICMP requests to understand how a MAC address header changes in a packet as it crosses a router.
 ### Commands & Instructions
 * Go to Desktop - IP Configuration to see all the different addresses and settings together
 * 'AAAA.AAAA.AAAA >> BBBB.BBBB.BBBB' - indicates that the packet is being sent from the MAC address AAAA.AAAA.AAAA to the MAC address BBBB.BBBB.BBBB.
