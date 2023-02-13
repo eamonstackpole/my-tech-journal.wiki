@@ -9,10 +9,10 @@
 * I had some issues following the simulation and the changes in the MAC addresses, but after going through the process it became a lot clearer.
 ### Questions
 * Assign the following IP addresses and subnet masks to the PCs (you should have instructions for doing this in your Tech Journal): **What is a subnet mask?**
-* * 
+* * A subnet mask is a number that identifies the network portion of an IP address.
 
 * Since we'll be pinging across different networks, we'll need to define the gateway addresses for our PCs. To set the gateway for a PC, choose the Config tab, and then choose 'Settings' in the left-hand menu. You can enter the gateway IP in the 'Gateway' field (make sure the 'Static' button above it is selected). **Define default gateway?**
-* *
+* * The default gateway is where data traffic is sent if the destination is not in the same LAN or it is unknown.
 
 
 * Q1: **SUBMIT screenshots of a successful ping between PC0 and PC1 (2 points) and a successful ping between PC0 and PC2 (2 points)**
