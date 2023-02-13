@@ -34,5 +34,5 @@ PC0 → PC2
 
 ![Screenshot 2023-02-12 174057](https://user-images.githubusercontent.com/113706361/218341612-d102ab7c-0720-4af3-99c3-535474bb2153.png)
 
-* * Why does the Destination MAC of the packet arriving at the switch match the Source MAC of the packet leaving the switch? (3 point)
-* * *
+* * **Why does the Destination MAC of the packet arriving at the switch match the Source MAC of the packet leaving the switch?** (3 point)
+* * * It matches because the switch was originally the receiver of the packet, so its MAC address was the destination MAC address. When it then sends the packet out to its original destination, it then becomes the sender of the packet and therefore its MAC address becomes the source MAC address.
