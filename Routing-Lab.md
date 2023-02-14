@@ -4,7 +4,7 @@
 * [[CLI Commands]]
 
 ### Problems & Troubleshooting
-
+* Had issues connecting my switch and sniffer, I used straight wire when I needed to use crossover wires. To prevent this in the future I should just use the automatic connection wire tool.
 ### Questions
 * Deliverable 1: Build the below network in Packet Tracer. **Screen Capture of networks (1 points)**
 
