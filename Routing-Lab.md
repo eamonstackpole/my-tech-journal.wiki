@@ -1,5 +1,5 @@
 ### Summary
-
+* In this lab
 ### Commands & Instructions
 * [[CLI Commands]]
 
