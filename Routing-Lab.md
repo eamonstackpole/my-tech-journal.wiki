@@ -1,5 +1,5 @@
 ### Summary
-* In this lab
+* In this lab we learned how to configure a network on packet tracer, how to configure and analyze packets through a sniffer, and observed the difference between switches and hubs.
 ### Commands & Instructions
 * [[CLI Commands]]
 
