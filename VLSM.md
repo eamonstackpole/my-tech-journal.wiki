@@ -3,7 +3,7 @@
 # Commands & Instructions
 
 # Problems & Troubleshooting
-
+* had issues with the 0/0/2 port not working, its a bug, add a GLC-T module to the bottom right port in the left left of the router to fix this issue 
 # Questions
 * Using your chart from Deliverable 1, build this network from scratch in Packet Tracer **(first host is the subnet gateway).**
 * Screen Capture the below PDU Tests in one image.  
