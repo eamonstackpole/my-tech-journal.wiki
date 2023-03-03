@@ -1,7 +1,7 @@
 # Summary
 
 # Commands & Instructions
-
+* To make the PDU List bigger press “Toggle PDU List Window”
 # Problems & Troubleshooting
 * had issues with the 0/0/2 port not working, its a bug, add a GLC-T module to the bottom right port in the left left of the router to fix this issue 
 # Questions
