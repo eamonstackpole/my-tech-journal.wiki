@@ -1,5 +1,5 @@
 # Summary
-
+* In this lab we created multiple subnets and used serial links and RIP to connect the two routers from across the world.
 # Commands & Instructions
 * To make the PDU List bigger press “Toggle PDU List Window”
 # Problems & Troubleshooting
