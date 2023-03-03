@@ -4,6 +4,7 @@
 * To make the PDU List bigger press “Toggle PDU List Window”
 # Problems & Troubleshooting
 * had issues with the 0/0/2 port not working, its a bug, add a GLC-T module to the bottom right port in the left left of the router to fix this issue 
+* I messed up my initial subnet math, which can be seen in deliverable 1, however it was corrected in deliverable 2&3
 # Questions
 ![Capture](https://user-images.githubusercontent.com/113706361/222771275-b5e3dd54-de40-4700-b3d9-c99b2dc4342e.PNG)
 
