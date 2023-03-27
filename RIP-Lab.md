@@ -1,9 +1,12 @@
 # Summary
 * In this lab we used RIP V2 to have multiple routers share their routing tables with other routers to allow for packets to move between them.
 # Commands & Instructions
-
+* **CLI**
+* * router rip: Brings you to the router configuration terminal (must be in configuration terminal first)
+* * version 2: changes to RIP V2
+* * **network ###.###.###.###**: Adds the network address connected to the router to its routing table
 # Problems & Troubleshooting
-
+* Only had some issues with putting the wrong network addresses on the wrong routers, but after doublechecking the routers I realized I accidently swapped R1 and R3
 # Questions
 * **Lab**
 * *  Go to R2, exit "config" mode, and type "show ip route".  You should see all of the the networks in the table. **SCREENSHOT**
