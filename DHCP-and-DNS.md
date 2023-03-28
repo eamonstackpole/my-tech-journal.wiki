@@ -1,5 +1,5 @@
 # Summary
-
+* In this lab we learned how to set up DHCP on a router to automatically assign IP addresses as well as set up a DNS server
 # Commands & Instructions
 * ip dhcp pool AnyName - creates a dhcp ip pool for the router
 * network ###.###.###.### - select which network it is using dhcp for
