@@ -7,7 +7,7 @@
 * dns-server ###.###.###.### - sets the dns server for that router
 
 # Problems & Troubleshooting
-
+* The only issue I had in this lab was I forgot to set up RIP for the routers, but that got resolved quickly
 # Questions
 * Deliverable: Screenshots of PCs obtaining IP addresses, DNS Server, and Default Gateway with DHCP
 
