@@ -1,6 +1,10 @@
 # Summary
 
 # Commands & Instructions
+* ip dhcp pool AnyName - creates a dhcp ip pool for the router
+* network ###.###.###.### - select which network it is using dhcp for
+* default-router ###.###.###.### - sets the ip for the default router so it doesn't get leased
+* dns-server ###.###.###.### - sets the dns server for that router
 
 # Problems & Troubleshooting
 
