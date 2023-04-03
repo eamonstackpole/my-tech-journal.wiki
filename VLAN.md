@@ -1,5 +1,5 @@
 # Summary
-* In this lab we learned how to setup VLANs on a subnet and also how to create dynamic routing between routers using static and RIP routing.
+* In this lab we learned how to setup VLANs on a subnet and also how to connect routers using different routing protocols.
 # Commands & Instructions
 * int (Interface Number) . (VLAN number) - how to get into the config for that interface
 * encapsulation dot1q (VLAN number) - encapsulates the VLAN
