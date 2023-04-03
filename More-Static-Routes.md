@@ -5,3 +5,5 @@
 # Problems & Troubleshooting
 
 # Questions
+* Complete the below IP Table.
+* Upload completed lab with successful pings from Test Machine.
