@@ -7,3 +7,4 @@
 * exit - exit an interface
 * no shut - enables an interface 
 * show run - shows running configuration for an interface
+* ip route (network address) (gateway) - creates a static route for that network
