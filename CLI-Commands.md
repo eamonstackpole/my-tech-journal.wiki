@@ -6,6 +6,6 @@
 * * can add the subnet after the ip address to set it
 * exit - exit an interface
 * no shut - enables an interface 
-* show run - shows running configuration for an interface
+* show run - shows running configuration for the router
 * ip route (network address) (next hop) - creates a static route for that network
 * 
