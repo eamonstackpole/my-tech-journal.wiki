@@ -1,4 +1,4 @@
-* en - enables router
+* en - get into admin console
 * conf t - enter the router's configuration terminal
 * int G#/# or Fa#/# - config for particular interface
 * * int #/#.(VLAN number) - to access a VLAN interface
@@ -8,3 +8,4 @@
 * no shut - enables an interface 
 * show run - shows running configuration for an interface
 * ip route (network address) (next hop) - creates a static route for that network
+* 
