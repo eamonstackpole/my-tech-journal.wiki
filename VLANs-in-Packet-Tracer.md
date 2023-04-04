@@ -5,6 +5,7 @@
 # Problems & Troubleshooting
 
 # Questions
+## Part 1
 * **Screenshot of ENG-PC1 pinging ENG-PC2 (2 Points)**
 
 ![Capture2](https://user-images.githubusercontent.com/113706361/229830220-699c2fab-7bb2-49f2-b6c3-fdbdac8038ae.PNG)
@@ -18,3 +19,5 @@
 ![Capture](https://user-images.githubusercontent.com/113706361/229829964-659209fd-e996-4e89-b648-29833c806c8e.PNG)
 * **Answer to question: Why can't PC's on different VLANs ping one another? (3 Points)**
 * * placeholder
+
+## Part 2
