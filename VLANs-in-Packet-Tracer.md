@@ -21,6 +21,6 @@
 * * placeholder
 
 ## Part 2
-* Submit: Screenshot of ENG-PC1 pinging ACT-PC3
+* **Submit: Screenshot of ENG-PC1 pinging ACT-PC3**
 
 ![Capture4](https://user-images.githubusercontent.com/113706361/229837099-ebc5f072-824e-4419-89a5-d7139587dd85.PNG)
