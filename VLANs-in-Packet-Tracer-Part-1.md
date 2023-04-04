@@ -5,3 +5,16 @@
 # Problems & Troubleshooting
 
 # Questions
+* **Screenshot of ENG-PC1 pinging ENG-PC2 (2 Points)**
+
+![Capture2](https://user-images.githubusercontent.com/113706361/229830220-699c2fab-7bb2-49f2-b6c3-fdbdac8038ae.PNG)
+
+* **Screenshot of MKT-PC2 pinging MKT-PC3 (2 Points)**
+
+![Capture3](https://user-images.githubusercontent.com/113706361/229830258-d229bda5-05ea-41fb-81e6-a54018b18269.PNG)
+
+* **Screenshot of ACT-PC1 pinging ACT-PC3 (2 Points)**
+
+![Capture](https://user-images.githubusercontent.com/113706361/229829964-659209fd-e996-4e89-b648-29833c806c8e.PNG)
+* **Answer to question: Why can't PC's on different VLANs ping one another? (3 Points)**
+* * placeholder
