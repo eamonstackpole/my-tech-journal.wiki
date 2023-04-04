@@ -1,9 +1,9 @@
 # Summary
-
+* In this lab,
 # Commands & Instructions
-
+* 
 # Problems & Troubleshooting
-
+*
 # Questions
 ## Part 1
 * **Screenshot of ENG-PC1 pinging ENG-PC2 (2 Points)**
