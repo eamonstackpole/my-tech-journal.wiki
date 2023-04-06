@@ -17,7 +17,6 @@
 * int (interface for trunk port)
 * switchport mode trunk
 * switchport trunk allow vlan # - # (range of VLAN numbers)
-## How to 
 # Problems & Troubleshooting
 * I had issues with my first VLAN becoming native, the way to fix this is to "no encapsulation dot1q (VLAN #)" then re-encapsulate the VLAN and reassign the default gateway.  
 # Questions
