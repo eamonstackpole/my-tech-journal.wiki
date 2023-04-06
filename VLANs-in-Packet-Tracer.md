@@ -1,7 +1,7 @@
 # Summary
 * In this lab,
 # Commands & Instructions
-* 
+* [How to Set Up a Router on a Stick](https://www.grandmetric.com/knowledge-base/design_and_configure/router-on-a-stick-approach-cisco-configuration/)
 # Problems & Troubleshooting
 *
 # Questions
