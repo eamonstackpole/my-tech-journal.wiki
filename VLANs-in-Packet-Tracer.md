@@ -18,7 +18,7 @@
 
 ![Capture](https://user-images.githubusercontent.com/113706361/229829964-659209fd-e996-4e89-b648-29833c806c8e.PNG)
 * **Answer to question: Why can't PC's on different VLANs ping one another? (3 Points)**
-* * placeholder
+* * The different VLANs cannot ping one another because they are on different LANs/Broadcast domains and have no route to communicate with the other LANs.
 
 ## Part 2
 * **Submit: Screenshot of ENG-PC1 pinging ACT-PC3**
