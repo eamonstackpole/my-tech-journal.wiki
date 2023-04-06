@@ -1,9 +1,9 @@
 # Summary
-* In this lab,
+* In this lab, we learned how to set up multiple VLANs across multiple switches and configure a Router on a Stick to allow those VLANs to communicate with each other.
 # Commands & Instructions
 * [How to Set Up a Router on a Stick](https://www.grandmetric.com/knowledge-base/design_and_configure/router-on-a-stick-approach-cisco-configuration/)
 # Problems & Troubleshooting
-*
+* I had issues with my first VLAN becoming native, the way to fix this is to "no encapsulation dot1q (VLAN #)" then re-encapsulate the VLAN and reassign the default gateway.  
 # Questions
 ## Part 1
 * **Screenshot of ENG-PC1 pinging ENG-PC2 (2 Points)**
