@@ -2,6 +2,22 @@
 * In this lab, we learned how to set up multiple VLANs across multiple switches and configure a Router on a Stick to allow those VLANs to communicate with each other.
 # Commands & Instructions
 * [How to Set Up a Router on a Stick](https://www.grandmetric.com/knowledge-base/design_and_configure/router-on-a-stick-approach-cisco-configuration/)
+## How to set up a VLAN
+* conf t
+* vlan #
+* name (Name for VLAN)
+* exit
+## How to set up Access Ports
+* int (interface for access port)
+* switchport access mode
+* switchport access vlan #
+* end
+## How to set up Trunk Ports
+* conf t
+* int (interface for trunk port)
+* switchport mode trunk
+* switchport trunk allow vlan # - # (range of VLAN numbers)
+## How to 
 # Problems & Troubleshooting
 * I had issues with my first VLAN becoming native, the way to fix this is to "no encapsulation dot1q (VLAN #)" then re-encapsulate the VLAN and reassign the default gateway.  
 # Questions
