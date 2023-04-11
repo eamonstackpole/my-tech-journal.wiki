@@ -1,7 +1,15 @@
 # Summary
 *
 # Commands & Instructions
-*
+## Configure the Wireless Router
+*  GUI Tab
+* Set Connection Type to Static IP
+
+![99](https://user-images.githubusercontent.com/113706361/231205925-f5e3537b-8c87-4310-8741-ea51365f663c.PNG)
+## Configure Wireless and Security
+
+![10](https://user-images.githubusercontent.com/113706361/231206262-658666a1-6647-4a5c-810d-de09e91e82e2.PNG)
+
 # Problems & Troubleshooting
 * I had issues where the web server would not load, to fix it I just had to close cisco packet tracer and reopen the file and do it again.
 # Questions
