@@ -1,5 +1,5 @@
 # Summary
-*
+* In this lab we learned how to configure Wireless Routers and Clients to allow for a wireless connection to a web server.
 # Commands & Instructions
 ## Configure the Wireless Router
 *  GUI Tab
