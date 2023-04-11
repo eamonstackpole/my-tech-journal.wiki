@@ -9,7 +9,15 @@
 ## Configure Wireless and Security
 
 ![10](https://user-images.githubusercontent.com/113706361/231206262-658666a1-6647-4a5c-810d-de09e91e82e2.PNG)
-
+## Configure Wireless Client
+* Profiles --> New
+* Name "Wireless Access"
+* Advanced setup, leave on infrastructure
+* Enter Network Name (SSID)
+* enable DHCP
+* select WPA2-Personal for Security
+* Enter Passphrase
+* Save + Connect
 # Problems & Troubleshooting
 * I had issues where the web server would not load, to fix it I just had to close cisco packet tracer and reopen the file and do it again.
 # Questions
