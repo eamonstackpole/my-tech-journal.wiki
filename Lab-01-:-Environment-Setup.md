@@ -47,11 +47,15 @@ After booting up and logging into the firewall, this is the menu given:
 
 ## Tech Terms
 ### Default Gateway
-
+* A forwarding host when the destination is unknown or no specific route is given
+* Helps packets flow more efficiently
 ### Routing & Hops
-
+* Hops are how many routers / routing tables the packet has gone through
+* Routing can be configured to look for least amount of hops or account for traffic
 ### Pfsense
-
+* Firewall or Router software
+* Open Source Community Edition or Closed Source Plus Edition
+* named after packet filtering tool PF
 ## Sources
 * [Tracert Command Guide](https://www.meridianoutpost.com/resources/articles/command-line/tracert-traceroute.php#tracerth)
 * [Default Gateway](https://www.itpro.com/network-internet/30327/what-is-a-default-gateway)
