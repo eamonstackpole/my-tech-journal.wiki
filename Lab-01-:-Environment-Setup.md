@@ -46,6 +46,14 @@ After booting up and logging into the firewall, this is the menu given:
 * * -h [#] : sets the maximum number of hops (default is 30)  
 
 ## Tech Terms
-* Default Gateway
+### Default Gateway
+
+### Routing & Hops
+
+### Pfsense
+
 ## Sources
 [Tracert Command Guide](https://www.meridianoutpost.com/resources/articles/command-line/tracert-traceroute.php#tracerth)
+[Default Gateway](https://www.itpro.com/network-internet/30327/what-is-a-default-gateway)
+[Hops](https://www3.cs.stonybrook.edu/~samir/cse534/routing.pdf)
+[Pfsense](https://en.wikipedia.org/wiki/PfSense)
