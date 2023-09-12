@@ -21,6 +21,7 @@
 ## Setting Up DNS
 * After Restart click on notifications
 * Promote the server to domain controller
+
 ## Adding WKS01 to DNS
 
 
