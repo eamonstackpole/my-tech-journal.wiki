@@ -20,11 +20,13 @@
 * When finished installing Restart
 
 ## Setting Up DNS
+### Getting ADDS
 * After Restart click on notifications
 * Promote the server to domain controller
 * Create a forest using the firstname.lastname convention
 * Set up a DSRM (backup/emergency) password
 * After Reboot login as **Domain Administrator** 
+### Setting UP DNS Records
 * Go back to Server Manager and select the new "DNS"
 * Right click on AD01 and select "DNS Manager"
 * It should look like this:
@@ -38,6 +40,8 @@
 * Right-click Reverse Lookup Zone --> New Zone
 * Network ID = 10.0.5
 * Go back to the records made in the previous steps and uncheck and recheck the boxes for the 2 records created. 
+### Creating Users
+
 ## Adding WKS01 to DNS
 
 
