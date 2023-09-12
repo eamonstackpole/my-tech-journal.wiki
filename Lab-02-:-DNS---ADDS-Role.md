@@ -9,7 +9,11 @@
 
 # Notes
 ## Tech Terms
-* Forest
+* Forest : The structure above domains
+* * Different Models
+* * * Organizational :
+* * * Resource :
+* * * Restricted Access : 
 
 
 ## Sources
