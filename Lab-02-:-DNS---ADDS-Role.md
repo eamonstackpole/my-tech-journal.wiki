@@ -11,8 +11,16 @@
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/d982a22a-ba31-4772-a353-689d56e18949)
 
 * Make sure you are connected by pinging
-## Setting Up DNS
 
+* Then go back to the menu and click "Manage" and select "Add Roles and Features"
+* Do default settings except for the following:
+* * Active Directory Domain Services --> "Add Features"
+* * Check Active Directory Domain Services
+* When finished installing Restart
+
+## Setting Up DNS
+* After Restart click on notifications
+* Promote the server to domain controller
 ## Adding WKS01 to DNS
 
 
