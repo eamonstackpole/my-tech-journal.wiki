@@ -23,7 +23,14 @@
 * After Restart click on notifications
 * Promote the server to domain controller
 * Create a forest using the firstname.lastname convention
-* Set up a DSRM (backup/emergency) password 
+* Set up a DSRM (backup/emergency) password
+* After Reboot login as **Domain Administrator** 
+* Go back to Server Manager and select the new "DNS"
+* Right click on AD01 and select "DNS Manager"
+* It should look like this:
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/a1666880-d12c-4c46-829c-13a9a79a4708)
+
+* Forward Lookup Zones --> right-click eamon.local --> new Host(A or AAAA name)
 ## Adding WKS01 to DNS
 
 
