@@ -51,7 +51,10 @@
 * * Admin account has (adm) included in the full name and -adm in the username
 * * To make the admin account an admin, right click it and select add to a group and put "Domain Admins" and hit ok
 ## Adding WKS01 to DNS
-
+* Have WKS01 use AD01 for its preferred DNS server
+* Control Panel --> System and Security --> System --> Change settings --> Change
+* Click Domain and put the name of the domain (firstname.local) and enter the domain admin credentials 
+* After confirmation restart computer and login with the regular domain user account
 
 # Notes
 ## Tech Terms
