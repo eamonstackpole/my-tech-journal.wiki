@@ -1,5 +1,6 @@
 # Overview
 * In this lab we configured a windows server to provide Domain name and Active Directory services, created our own forest/domain, and added our Windows machine to this domain group.
+* **Make sure to write down all the passwords created during this lab!**
 ## Setting Up AD01
 * Set AD01 to LAN
 * Create a local admin password **NOTE:** Make it difficult!
@@ -21,7 +22,8 @@
 ## Setting Up DNS
 * After Restart click on notifications
 * Promote the server to domain controller
-
+* Create a forest using the firstname.lastname convention
+* Set up a DSRM (backup/emergency) password 
 ## Adding WKS01 to DNS
 
 
