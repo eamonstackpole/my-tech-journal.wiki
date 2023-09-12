@@ -31,6 +31,13 @@
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/a1666880-d12c-4c46-829c-13a9a79a4708)
 
 * Forward Lookup Zones --> right-click eamon.local --> new Host(A or AAAA name)
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/16c241d2-025e-4e66-857c-54791ee67a90)
+
+* Ignore the warning given
+* Right-click Reverse Lookup Zone --> New Zone
+* Network ID = 10.0.5
+* Go back to the records made in the previous steps and uncheck and recheck the boxes for the 2 records created. 
 ## Adding WKS01 to DNS
 
 
