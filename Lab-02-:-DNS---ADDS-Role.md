@@ -65,5 +65,6 @@
 * * * Restricted Access : Accounts & resources are restricted and isolated from other forests 
 
 
+
 ## Sources
 [Forests](https://www.varonis.com/blog/active-directory-forest)
