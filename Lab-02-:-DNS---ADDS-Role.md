@@ -46,6 +46,10 @@
 * It should look like this:
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/4169d6fd-9939-4e67-95da-1dbda0b11b95)
 
+* Right-click Users --> New --> User
+* Use the naming convention for both accounts
+* * Admin account has (adm) included in the full name and -adm in the username
+* * To make the admin account an admin, right click it and select add to a group and put "Domain Admins" and hit ok
 ## Adding WKS01 to DNS
 
 
