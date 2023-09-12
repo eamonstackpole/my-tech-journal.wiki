@@ -3,7 +3,14 @@
 ## Setting Up AD01
 * Set AD01 to LAN
 * Create a local admin password **NOTE:** Make it difficult!
-*
+* Go to Server Manager and Pin it to Taskbar for future use
+* This is what the menu should look like:
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/12ca1895-b5bb-4909-bd48-deb2177d2abb)
+
+* Set the network configurations by clicking on "Ethernet0" --> Right-click --> Properties --> IPv4 --> Properties
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/d982a22a-ba31-4772-a353-689d56e18949)
+
+* Make sure you are connected by pinging
 ## Setting Up DNS
 
 ## Adding WKS01 to DNS
@@ -19,3 +26,4 @@
 
 
 ## Sources
+[Forests](https://www.varonis.com/blog/active-directory-forest)
