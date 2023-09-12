@@ -60,9 +60,9 @@
 ## Tech Terms
 * Forest : The structure above domains
 * * Different Models
-* * * Organizational :
-* * * Resource :
-* * * Restricted Access : 
+* * * Organizational : Accounts & resources are stored and managed together
+* * * Resource : Account & resources are stored in different forests
+* * * Restricted Access : Accounts & resources are restricted and isolated from other forests 
 
 
 ## Sources
