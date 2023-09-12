@@ -41,6 +41,10 @@
 * Network ID = 10.0.5
 * Go back to the records made in the previous steps and uncheck and recheck the boxes for the 2 records created. 
 ### Creating Users
+* Go back to Server Manager and select "AD DS"
+* Right-click AD01 and select "Active Directory Users and Computers"
+* It should look like this:
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/4169d6fd-9939-4e67-95da-1dbda0b11b95)
 
 ## Adding WKS01 to DNS
 
