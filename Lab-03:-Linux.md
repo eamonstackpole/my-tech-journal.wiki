@@ -1,5 +1,5 @@
 # Overview
-
+* In this lab we networked a CentOS machine and added it to our domain. We learned how to remotely access the system and explored some Linux commands.
 ## Networking DHCP01
 * type "nmtui" into console
 
