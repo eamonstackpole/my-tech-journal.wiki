@@ -24,8 +24,18 @@
 * type exit and login as new admin account
 ## Remote Access from WKS01
 * Before you can remote access, you need to create DNS records for DHCP01 (Reference [[Lab 02 : DNS + ADDS Role]])
+* open powershell and type "ssh [name]@dhcp01-[name]" and enter your DHCP account's password
 ## History
-
-
+* To view your command line history type "history"
+* * | head -n # shows the first # commands
+### Bash History
+* type "ls -la ~" to see the hidden files in your home directory
+* type "cat .bash_history" to view the history
 # Notes
 ## Commands
+* sudo - allows you to execute a command as another user; default option is the superuser / root
+* cat - it reads (concatenates) a file and outputs its contents in a standard format
+* ls - lists a directory's contents
+* pwd - prints the name of the current/working directory
+* mkdir - creates a new directory
+* man - loads the manual / documentation for a given command
