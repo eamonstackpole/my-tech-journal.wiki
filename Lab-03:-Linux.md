@@ -28,6 +28,7 @@
 ## History
 * To view your command line history type "history"
 * * | head -n # shows the first # commands
+* To clear your history type "history -c"
 ### Bash History
 * type "ls -la ~" to see the hidden files in your home directory
 * type "cat .bash_history" to view the history
