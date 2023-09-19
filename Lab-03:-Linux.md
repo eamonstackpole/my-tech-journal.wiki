@@ -23,7 +23,7 @@
 * type "usermod -aG wheel [name]" to make them an administrator
 * type exit and login as new admin account
 ## Remote Access from WKS01
-* Before you can remote access, you need to create DNS records for DHCP01 (Reference [[Lab 02 : DNS ADDS Role]])
+* Before you can remote access, you need to create DNS records for DHCP01 (Reference [[Lab 02 : DNS + ADDS Role]])
 ## History
 
 
