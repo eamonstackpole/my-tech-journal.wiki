@@ -18,7 +18,15 @@
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/b28c6893-4000-4396-8f0c-dc220f70e013)
 
 ### Start
+* systemctl start dhcpd
+* systemctl status dhcpd - to make sure its online/running
+* systemctl enable dhcpd
 
+## Firewall
+* firewall-cmd --list-all to see what services are active
+* firewall-cmd --add-service=dhcp --permanent
+* firewall-cmd --reload
+* firewall-cmd --list-all again to make sure it has been added to the active services
 
 # Notes
  
