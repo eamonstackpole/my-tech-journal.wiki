@@ -8,8 +8,14 @@
 * Select Open to remotely connect
 ## DHCP
 ### Install
-
+* sudo yum install dhcp
+* when prompted type "y"
 ### Configure
+* sudo -i (we are going to be using a lot of sudo)
+* vi /etc/dhcp/dhcpd.conf
+* Type the following into the file after the comments:
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/b28c6893-4000-4396-8f0c-dc220f70e013)
 
 ### Start
 
