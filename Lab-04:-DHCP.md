@@ -30,4 +30,5 @@
 * firewall-cmd --list-all again to make sure it has been added to the active services
 
 # Notes
- 
+## Things related to DHCP
+* 
