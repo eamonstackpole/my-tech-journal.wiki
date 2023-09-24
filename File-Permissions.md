@@ -1,3 +1,5 @@
-# Creation
+# Group & User Creation
 
-# Modification
+# Adding Users to Groups
+
+# Adjusting Directory and File Permissions
