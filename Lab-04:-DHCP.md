@@ -17,6 +17,7 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/b28c6893-4000-4396-8f0c-dc220f70e013)
 
+* * **NOTE**: default-lease-time and max-lease-time use seconds as its measurement; this current configuration sets the default to an hour and the maximum to 4 hours.
 ### Start
 * systemctl start dhcpd
 * systemctl status dhcpd - to make sure its online/running
