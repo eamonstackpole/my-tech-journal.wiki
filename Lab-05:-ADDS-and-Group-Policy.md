@@ -16,7 +16,9 @@
 
 ## How to Create Group policies
 * Server Manager --> Tools --> Group Policy Management
-
+* right click OU, select "Create a GPO in this domain, and Link it here..."
+* Assign the group its for by adding the group name to the Security Filtering
+* * Authenticated Users are set by default, make sure to remove them!
 
 
 # Notes
