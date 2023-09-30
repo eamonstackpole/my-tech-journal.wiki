@@ -3,4 +3,6 @@
 ## How to create an Organizational Unit (OU)
 * Tools -> Active Directory Users and Computers
 * Right click the Domain --> New --> Organizational Unit
+* create an OU named "sys255"
 * **NOTE**: You can create OUs within an OU
+* Create OUs named Users, Computers, and Groups within the "sys255" OU
