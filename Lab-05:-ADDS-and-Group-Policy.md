@@ -28,5 +28,9 @@
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/12eff2b1-12f1-4294-a6bf-d791c0f2fd10)
 
 * Computer settings are applied when workstations turn on, where user settings apply after users login
+* find the setting you want to enable and right click on it and select edit
+* then select "enabled" and then apply
+* For computer settings you might have to force an update to the policy to get it to work:
+* * run powershell as administrator on the machine and type the command "gpupdate /force"
 # Notes
 ## Preparations for the Great Wipe
