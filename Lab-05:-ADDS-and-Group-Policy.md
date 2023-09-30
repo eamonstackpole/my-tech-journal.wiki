@@ -33,4 +33,4 @@
 * For computer settings you might have to force an update to the policy to get it to work:
 * * run powershell as administrator on the machine and type the command "gpupdate /force"
 # Notes
-## Preparations for the Great Wipe
+## Plan for the Great Wipe
