@@ -14,13 +14,19 @@
 * right click on the group --> properties --> members
 * select "Add" and type in the users' name then select "Apply"
 
-## How to Create Group policies
+## How to Create Group Policies
 * Server Manager --> Tools --> Group Policy Management
 * right click OU, select "Create a GPO in this domain, and Link it here..."
 * Assign the group its for by adding the group name to the Security Filtering
 * * **Authenticated Users are set by default, make sure to remove them!**
 * do the same for domain computers
 * * go delegation --> advanced --> Domain Computers --> uncheck Apply Group Policy --> select Deny
+### Editing Group Policies
+* right click on the Policy and select "Edit"
+* It will look like this:
 
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/12eff2b1-12f1-4294-a6bf-d791c0f2fd10)
+
+* Computer settings are applied when workstations turn on, where user settings apply after users login
 # Notes
 ## Preparations for the Great Wipe
