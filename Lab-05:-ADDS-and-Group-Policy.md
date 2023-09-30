@@ -1,7 +1,7 @@
 # Overview
 
 ## How to create an Organizational Unit (OU)
-* Tools -> Active Directory Users and Computers
+* Server Manager --> Tools -> Active Directory Users and Computers
 * Right click the Domain --> New --> Organizational Unit
 * create an OU named "sys255"
 * **NOTE**: You can create OUs within an OU
@@ -15,3 +15,4 @@
 * select "Add" and type in the users' name then select "Apply"
 
 ## How to Create Group policies
+* Server Manager --> Tools --> Group Policy Management
