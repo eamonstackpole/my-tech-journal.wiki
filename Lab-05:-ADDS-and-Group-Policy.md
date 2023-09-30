@@ -19,7 +19,8 @@
 * right click OU, select "Create a GPO in this domain, and Link it here..."
 * Assign the group its for by adding the group name to the Security Filtering
 * * **Authenticated Users are set by default, make sure to remove them!**
-
+* do the same for domain computers
+* * go delegation --> advanced --> Domain Computers --> uncheck Apply Group Policy --> select Deny
 
 # Notes
 ## Preparations for the Great Wipe
