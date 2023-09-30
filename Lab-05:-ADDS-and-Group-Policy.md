@@ -13,3 +13,5 @@
 ### How to add users to a Group
 * right click on the group --> properties --> members
 * select "Add" and type in the users' name then select "Apply"
+
+## How to Create Group policies
