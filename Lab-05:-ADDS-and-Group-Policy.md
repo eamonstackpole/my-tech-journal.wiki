@@ -16,3 +16,8 @@
 
 ## How to Create Group policies
 * Server Manager --> Tools --> Group Policy Management
+
+
+
+# Notes
+## Preparations for the Great Wipe
