@@ -34,3 +34,12 @@
 * * run powershell as administrator on the machine and type the command "gpupdate /force"
 # Notes
 ## Plan for the Great Wipe
+![diagram](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/466ac2a3-6c7c-4217-8a06-454e2de47946)
+* The current plan is to configure all the networking and cabling before configuring the different services
+* Start with the FW01 and the two interfaces, LAN and WAN, then configure the WKS01 networking and finish the firewall (gui) configuration there
+* Start configuring the DHCP01 and AD01 networking
+* Test networking by conducting tests (pings, wiresharks, etc)
+* Once networking has been secured, I will move onto DNS / AD to make future commands (like ssh) easier
+* Create A and PTR records for the devices and ensure that DNS works on them
+* Once DNS is secured, move onto DHCP, making sure to VIM into the correct file and not create a new one :(
+* Test DHCP once configured to make sure it works correctly
