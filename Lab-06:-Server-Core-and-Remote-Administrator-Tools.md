@@ -71,5 +71,7 @@
 * * Allows multiple people to access the Folder
 * Drives can be mapped on a Network Level (Domain) or local (Device)
 * * might require some access rights to the shared folder for local level
+* Possible to get mapped drives on Internet
+* * Vulnerability
 ## Source
 * [LifeWire](https://www.lifewire.com/what-is-a-mapped-drive-2625932)
