@@ -7,7 +7,11 @@
 * type in name of domain (eamon)
 * type in an admin account (eamon-adm) and enter its password
 * login using the domain account
-### Add Services and Roles
+### Add Services and Features
+* Manage --> Add Roles and Features
+* Select AD02
+* Select the following Features
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/720f3d4a-a361-4032-87f3-6fa1a3a87b6f)
 
 
 # How to Map Drives using Group Policy
