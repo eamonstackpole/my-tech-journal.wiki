@@ -1,11 +1,13 @@
 # Overview
 
 ## Configure the Server Core
+### Basic Startup Configuration
 * use **sconfig** to configure its networking & Name
 * to configure Domain, select "Change Domain/Workgroup Membership" (1)
 * type in name of domain (eamon)
 * type in an admin account (eamon-adm) and enter its password
-* 
+* login using the domain account
+### 
 
 
 # How to Map Drives using Group Policy
