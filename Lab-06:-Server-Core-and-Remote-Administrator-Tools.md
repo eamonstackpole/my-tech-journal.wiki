@@ -7,7 +7,7 @@
 * type in name of domain (eamon)
 * type in an admin account (eamon-adm) and enter its password
 * login using the domain account
-### 
+### Add Services and Roles
 
 
 # How to Map Drives using Group Policy
