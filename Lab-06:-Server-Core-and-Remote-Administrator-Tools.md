@@ -5,7 +5,9 @@
 
 # How to Map Drives using Group Policy
 
-##
+## Creating the Group Policy
+
+## Configuring the Group Policy
 
 
 ## Sources
