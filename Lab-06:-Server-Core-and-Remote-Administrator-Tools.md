@@ -34,4 +34,7 @@
 * * Allows multiple people to access the Folder
 * * Do not need Internet Access
 * Disadvantages:
-* * 
+* * If the Network is down you lose access to those files
+* * Allows multiple people to access the Folder
+* Drives can be mapped on a Network Level (Domain) or local (Device)
+* * might require some access rights to the shared folder for local level
