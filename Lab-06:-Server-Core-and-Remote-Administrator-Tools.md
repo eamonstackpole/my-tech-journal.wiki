@@ -24,6 +24,17 @@
 
 * Finish the Install
 * Go back to the FS01-EAMON Machine and type the following command to allow the File Manager through the Firewall: **netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes**
+## Creating a Shared Folder
+* Server Manager --> File and Storage Services --> Shares
+* right click FS01-EAMON and select "New Share"
+* Choose "SMB Quick Share" option
+* Keep default of "Select by Volume"
+* Name the Share Folder and take note of the paths
+## Managing the Shared Folder
+* Right click the Shared Folder and go to Properties
+* Permissions --> customize permissions --> Share
+* Add the group(s) you want to have access to the shared folder
+* delete the "Everyone has access to share"
 
 # How to Map Drives using Group Policy
 
