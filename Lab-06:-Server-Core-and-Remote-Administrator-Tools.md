@@ -1,6 +1,8 @@
 # Overview
 
-## WIP
+## Configure the Server Core
+* use sconfig to configure its networking, name, and domain
+* 
 
 
 # How to Map Drives using Group Policy
@@ -38,3 +40,5 @@
 * * Allows multiple people to access the Folder
 * Drives can be mapped on a Network Level (Domain) or local (Device)
 * * might require some access rights to the shared folder for local level
+## Source
+* [LifeWire](https://www.lifewire.com/what-is-a-mapped-drive-2625932)
