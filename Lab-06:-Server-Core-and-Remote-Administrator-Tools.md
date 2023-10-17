@@ -1,4 +1,4 @@
-# Overview
+# Lab Overview
 
 ## Configure the Server Core
 ### Basic Startup Configuration
