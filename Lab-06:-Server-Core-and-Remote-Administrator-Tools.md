@@ -15,4 +15,4 @@
 * [ActiveDirectoryPro](https://activedirectorypro.com/map-network-drives-with-group-policy/)
 * [V2Cloud](https://v2cloud.com/tutorials/how-to-map-network-drives-with-group-policy-gpo)
 
-# Mapping
+# Further Study: Mapping
