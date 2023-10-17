@@ -28,3 +28,10 @@
 * [V2Cloud](https://v2cloud.com/tutorials/how-to-map-network-drives-with-group-policy-gpo)
 
 # Further Study: Mapping
+* Mapped Drives: A shortcut for a folder (shared folder) located on another device (server)
+* Benefits:
+* * Frees up space on the User's computer, can store larger files in a Mapped Drive.
+* * Allows multiple people to access the Folder
+* * Do not need Internet Access
+* Disadvantages:
+* * 
