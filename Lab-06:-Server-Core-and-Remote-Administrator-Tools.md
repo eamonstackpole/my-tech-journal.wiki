@@ -23,7 +23,8 @@
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/b36e6939-6316-40e5-9325-5f12ccbd03cd)
 
 * Finish the Install
-* 
+* Go back to the FS01-EAMON Machine and type the following command to allow the File Manager through the Firewall: **netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes**
+
 # How to Map Drives using Group Policy
 
 ## Creating the Group Policy
