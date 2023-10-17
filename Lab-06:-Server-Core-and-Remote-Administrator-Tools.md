@@ -6,10 +6,22 @@
 # How to Map Drives using Group Policy
 
 ## Creating the Group Policy
-
+* Right Click the OU you want the Policy in
+* Name it "[Group Name] - Mapping"
 ## Configuring the Group Policy
+* Right click on the Group Policy and choose "Edit"
+* User Configuration --> Preferences --> Windows Settings --> Drive Maps
+* right click "Drive Maps" and choose "New" --> "Mapped Drive"
+* Configure it similar to below:
 
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/eecc97c7-3ee7-4798-8617-5e16d701d23d)
 
+* Then go to the "Common" settings page
+* turn on "Run in logged-on user’s security context" and "Item-level targeting"
+* Click on "Targeting" --> "New Item" --> "Security Group"
+* Hit the three dots ,"...", and add the Security Group's name
+* Hit OK until the settings is closed
+* **NOTE:** Make sure to gpupdate /force and restart the user's computer to ensure the Policy is successfully applied
 ## Sources
 * [NetworkProGuide](https://networkproguide.com/using-group-policy-to-map-network-drives/)
 * [ActiveDirectoryPro](https://activedirectorypro.com/map-network-drives-with-group-policy/)
