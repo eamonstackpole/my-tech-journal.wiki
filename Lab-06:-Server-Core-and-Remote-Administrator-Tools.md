@@ -10,11 +10,20 @@
 ### Add Services and Features
 * Manage --> Add Roles and Features
 * Select AD02
-* Select the following Features
+* Select the following **Features**:
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/720f3d4a-a361-4032-87f3-6fa1a3a87b6f)
 
+* Finish the Install
+* Add FS01 by right-clicking on "All Servers" and select "Add Server"
+* Type in the Name of the server (FS01-EAMON) and add it
+* then right click on FS01-EAMON and select "Add Roles and Features"
+* This time add the following **Roles**:
 
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/b36e6939-6316-40e5-9325-5f12ccbd03cd)
+
+* Finish the Install
+* 
 # How to Map Drives using Group Policy
 
 ## Creating the Group Policy
