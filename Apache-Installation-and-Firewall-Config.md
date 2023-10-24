@@ -12,6 +12,7 @@
 * To create a script for the website, you need to create a php file using the following command: **cat > /var/www/html/index.php**
 * Once created you can edit the script using the command **vi /var/www/html/index.php**
 * * Use I to start the edit, then when you are done press ESC then Shift+Z+Z to save and exit
+* **SEE [[PHP Notes]] for more information on PHP Language**
 # Firewall Configuration
 * To configure the Firewall to allow for HTTP and HTTPS, type the following commands:
 * * **firewall-cmd --add-service=http --permanent** 
