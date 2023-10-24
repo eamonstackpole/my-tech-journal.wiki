@@ -1,6 +1,8 @@
 # Install Realmd
 
 # Join the Domain
+* To join the Domain, use the following command: **realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local
+realm list**
 
 # Issues
 * Was unable to login using PUTTY, however could login with SSH
