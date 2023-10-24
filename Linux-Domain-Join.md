@@ -1,7 +1,7 @@
 # Install Realmd
 
 # Join the Domain
-* To join the Domain, use the following command: **realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local
+* To join the Domain, use the following command (without "s): **realm join --user=your-domain-admin-username"@"yourdomain.local yourdomain.local
 realm list**
 
 # Issues
