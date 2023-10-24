@@ -1,5 +1,5 @@
 # Install Realmd
-
+* To install Realmd, type the following command: **sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd**
 # Join the Domain
 * To join the Domain, use the following command (without "s): **realm join --user=your-domain-admin-username"@"yourdomain.local yourdomain.local
 realm list**
