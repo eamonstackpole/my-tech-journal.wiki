@@ -5,7 +5,9 @@
 ## Delete the Welcome Page
 * First, we must delete the default welcome page provided by Apache using the following command: **rm /etc/httpd/conf.d/welcome.conf**
 ## Create your own Welcome Page
-* 
+* To Create our own home page, we must create a new html file using the following command: **cat > /var/www/html/index.html**
+* Once created you can edit the page using the command **vi /var/www/html/index.html**
+** 
 # Firewall Configuration
 * To configure the Firewall to allow for HTTP and HTTPS, type the following commands:
 * * **firewall-cmd --add-service=http --permanent** 
