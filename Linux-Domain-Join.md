@@ -10,7 +10,7 @@ realm list**
 # Issues
 * Was unable to login using PUTTY, however could login with SSH (**No Solution has been found yet**)
 * * Time zones were the same, system was in the domain
-* 
+* * Double checked Records and PUTTY configs
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/fbdd178c-cf58-4415-967e-ad7feec6bbbc)
 
