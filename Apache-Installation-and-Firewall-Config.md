@@ -7,7 +7,7 @@
 ## Create your own Welcome Page
 * To Create our own home page, we must create a new html file using the following command: **cat > /var/www/html/index.html**
 * Once created you can edit the page using the command **vi /var/www/html/index.html**
-** 
+* * Use I to start the edit, then when you are done press ESC then Shift+Z+Z to save and exit
 # Firewall Configuration
 * To configure the Firewall to allow for HTTP and HTTPS, type the following commands:
 * * **firewall-cmd --add-service=http --permanent** 
