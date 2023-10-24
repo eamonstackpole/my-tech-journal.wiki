@@ -1,7 +1,10 @@
 # Apache Installation
-* To install Apache, type the command: **sudo yum install -y httpd**
+* To install Apache, type the command: **yum install -y httpd**
 * * "-y" means that its default to yes for options
 # Apache Configuration
+## Delete the Welcome Page
+* First, we must delete the default welcome page provided by Apache using the following command: **rm /etc/httpd/conf.d/welcome.conf**
+## Create your own Welcome Page
 * 
 # Firewall Configuration
 * To configure the Firewall to allow for HTTP and HTTPS, type the following commands:
