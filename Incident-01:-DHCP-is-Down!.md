@@ -5,8 +5,12 @@
 * Add Roles & Features on AD01
 * * Install Remote Server Administration Tools > Role Administration Tools > DHCP server tools
 ## Configure Scope
-*  
-*
+* Go to DHCP Manager
+* Server Name > right click IPv4 > New Scope
+* Enter Name and Description for Scope
+* Enter Range of Scope (150-175) & Subnet mask (255.255.255.0)
+* Enter Default gateway and DNS server
+* Enter lease duration (1 day)
 
 # Result
 * Ipconfig /all result after ipconfig /renew:
