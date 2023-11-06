@@ -1,5 +1,7 @@
 # Process
+## Set up LAMP (Linux, Apache, MySQL, PHP)
 
+## Set up Wordpress
 
 # Notes
 * websiteURL.com/wp-admin - How to access admin page (to edit)
