@@ -1,5 +1,8 @@
-# WIP
+# Process
 
+
+# Notes
+* websiteURL.com/wp-admin - How to access admin page (to edit)
 
 # Sources
 * [Wordpress on CENTOS](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-on-centos-7)
