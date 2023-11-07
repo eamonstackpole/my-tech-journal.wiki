@@ -17,7 +17,11 @@
 * sudo systemctl restart httpd.service
 * **NOTE: the PHP might be outdated for Wordpress, if so do the following:**
 * yum update
-* yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm
+* yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm (Remi Repository for CENTOS7)
+* yum-config-manager --enable remi-php81
+* yum update
+* php -v (to check the version of php)
+* * if it isn't 8.1, try installing php again
 ## Set up Wordpress
 
 # Notes
