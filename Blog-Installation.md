@@ -5,8 +5,17 @@
 ### Apache
 * [Apache Installation and Firewall Config](https://github.com/eamonstackpole/my-tech-journal/wiki/Apache-Installation-and-Firewall-Config)
 ### MySQL
-*
+* sudo yum install mariadb-server
+* sudo systemctl start mariadb
+* sudo systemctl enable mariadb.service (so it enables upon bootup)
+* sudo mysql_secure_installation (default security settings)
+* * select "Y"(Yes) for everything except the database root password
+* sudo mysql (to enter mySQL and make sure it works)
 ### PHP
+* sudo yum install
+* sudo yum install php php-mysql
+* sudo systemctl restart httpd.service
+* **NOTE: the PHP might be outdated for Wordpress, if so do the following:**
 *
 ## Set up Wordpress
 
