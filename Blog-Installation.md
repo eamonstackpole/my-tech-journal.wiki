@@ -1,6 +1,13 @@
 # Process
 ## Set up LAMP (Linux, Apache, MySQL, PHP)
-
+### Linux
+* [Lab 03: Linux](https://github.com/eamonstackpole/my-tech-journal/wiki/Lab-03%3A-Linux)
+### Apache
+* [Apache Installation and Firewall Config](https://github.com/eamonstackpole/my-tech-journal/wiki/Apache-Installation-and-Firewall-Config)
+### MySQL
+*
+### PHP
+*
 ## Set up Wordpress
 
 # Notes
