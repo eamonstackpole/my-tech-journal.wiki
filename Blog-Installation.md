@@ -23,6 +23,9 @@
 * php -v (to check the version of php)
 * * if it isn't 8.1, try installing php again
 ## Set up Wordpress
+### Download & Config
+
+### Web Final Configs
 
 # Notes
 * websiteURL.com/wp-admin - How to access admin page (to edit)
