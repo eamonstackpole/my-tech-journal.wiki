@@ -23,7 +23,14 @@
 * php -v (to check the version of php)
 * * if it isn't 8.1, try installing php again
 ## Set up Wordpress
-### Download & Config
+### Download and Config
+#### Database and Account creation
+* mysql -u root -p
+* CREATE DATABASE wordpress;
+* CREATE USER wordpressuser@localhost IDENTIFIED BY 'password';
+* GRANT ALL PRIVILEGES ON wordpress.* TO wordpressuser@localhost IDENTIFIED BY 'password';
+* FLUSH PRIVILEGES;
+* exit
 
 ### Web Final Configs
 
