@@ -16,7 +16,8 @@
 * sudo yum install php php-mysql
 * sudo systemctl restart httpd.service
 * **NOTE: the PHP might be outdated for Wordpress, if so do the following:**
-*
+* yum update
+* yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm
 ## Set up Wordpress
 
 # Notes
@@ -26,3 +27,4 @@
 * [Wordpress on CENTOS](https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-on-centos-7)
 * [LAMP on CENTOS](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-centos-7)
 * [Update PHP](https://linuxstans.com/how-to-install-php-centos/)
+* [Remi Repository](https://rpms.remirepo.net/)
