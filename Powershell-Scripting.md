@@ -6,6 +6,9 @@
 * .ps1 - file extension for PowerShell scripts
 # Running Scripts & Commands
 * .\filename - runs the script
+## Alias
+* alias - find a command alias
+* Set-Alias - changes alias name
 
 ## Remote PS Session
 
