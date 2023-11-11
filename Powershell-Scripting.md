@@ -4,6 +4,7 @@
 * foreach - for loop
 * * brackets then code
 * .ps1 - file extension for PowerShell scripts
+* **Set-ExecutionPolicy -Scope CurrentUser RemoteSigned - allows the current user to run scripts**
 # Running Scripts & Commands
 * .\filename - runs the script
 ## Alias
