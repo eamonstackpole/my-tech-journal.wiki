@@ -17,7 +17,9 @@
 * Invoke-Command -Computer Name name -ScriptBlock(command/script) - launches a command on the machine without making a session
 
 # Example: Create AD User & Add them to a Group
+## Create User
 
+## Add User to Group
 
 
 
