@@ -3,6 +3,7 @@
 * $ - used to declare variables
 * foreach - for loop
 * * brackets then code
+* param ([type] $nameofvariable1, [type], $nameofvariable2) - Params
 * .ps1 - file extension for PowerShell scripts
 * **Set-ExecutionPolicy -Scope CurrentUser RemoteSigned - allows the current user to run scripts**
 # Running Scripts & Commands
