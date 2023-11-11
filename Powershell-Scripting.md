@@ -1,5 +1,6 @@
 # Writing Scripts
 * Use notepad to write scripts
+* $ - used to declare variables
 * .ps1 - file extension for PowerShell scripts
 # Running Scripts & Commands
 * .\filename - runs the script
