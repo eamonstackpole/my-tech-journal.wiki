@@ -11,11 +11,10 @@
 ## Alias
 * alias - find a command alias
 * Set-Alias - changes alias name
-
 ## Remote PS Session
-
+* Enter-PSSession -Computername name - creates a Powershell session for the machine
 ## Invoke Command
-
+* Invoke-Command -Computer Name name -ScriptBlock(command/script) - launches a command on the machine without making a session
 
 # Example: Create AD User & Add them to a Group
 
