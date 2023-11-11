@@ -13,8 +13,8 @@
 
 
 # Notes
-[Add New AD User](https://blog.netwrix.com/2018/06/07/how-to-create-new-active-directory-users-with-powershell/)
-[Add New AD User](https://www.manageengine.com/products/ad-manager/powershell/script-add-new-ad-user.html)
-[Enabling Remote Sessions](https://4sysops.com/wiki/enable-powershell-remoting/)
-[Add Group Member](https://learn.microsoft.com/en-us/powershell/module/activedirectory/add-adgroupmember?view=windowsserver2022-ps)
-[Check Members of a Group](https://community.spiceworks.com/how_to/50409-add-ad-user-to-groups-with-powershell)
+* [Add New AD User](https://blog.netwrix.com/2018/06/07/how-to-create-new-active-directory-users-with-powershell/)
+* [Add New AD User](https://www.manageengine.com/products/ad-manager/powershell/script-add-new-ad-user.html)
+* [Enabling Remote Sessions](https://4sysops.com/wiki/enable-powershell-remoting/)
+* [Add Group Member](https://learn.microsoft.com/en-us/powershell/module/activedirectory/add-adgroupmember?view=windowsserver2022-ps)
+* [Check Members of a Group](https://community.spiceworks.com/how_to/50409-add-ad-user-to-groups-with-powershell)
