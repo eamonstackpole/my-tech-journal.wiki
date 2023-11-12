@@ -18,7 +18,15 @@
 
 # Example: Create AD User & Add them to a Group
 ## Create User
-
+* New-ADUser
+* * -name : Name of the User
+* * -SamAccountName : Logon Name
+* * -GivenName : First Name
+* * -Surname : Last Name
+* * -Path : OU Path
+* * -AccountPassword : Password for account
+* * * Have to convert the password string to Secure String (ConvertTo-SecureString -AsPlainText "password" -Force)
+* * -Enabled : Enables the account ($True or $False)
 ## Add User to Group
 
 
