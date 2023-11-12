@@ -28,7 +28,7 @@
 * * * Have to convert the password string to Secure String (ConvertTo-SecureString -AsPlainText "password" -Force)
 * * -Enabled : Enables the account ($True or $False)
 ## Add User to Group
-
+* Add-ADGroupMember -Identity groupname -Members accountname
 
 
 # Notes
