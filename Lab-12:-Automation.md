@@ -7,7 +7,7 @@
 
 
 # Notes
-* To fix issue of not connecting to agent, use exec ssh-agent bash to enable ssh-agent
+* To fix issue of not connecting to agent, use **exec ssh-agent bash** to enable ssh-agent
 
 
 # Sources
