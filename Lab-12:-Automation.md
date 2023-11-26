@@ -1,8 +1,16 @@
 # Overview
 
 ## SSH
-
-
+* ssh-keygen: creates a key pair protected by a passphrase
+* * **You should add one, even if it makes it take longer**
+* ssh-copy-id user@host: gives out the public key to that user on that host
+* eval 'ssh-agent': enables the ssh-agent
+* * check notes if having issues with agent
+* ssh-add: adds the private key
+* * -t 1h: adds it for only 1 hour
+### Root Elevation
+* edit /etc/sudoers
+* remove comment marker from "Same Thing without a password" setting (the line below)
 ## PSSH
 
 
