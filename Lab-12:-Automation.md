@@ -12,7 +12,7 @@
 * edit /etc/sudoers
 * remove comment marker from "Same Thing without a password" setting (the line below)
 ## PSSH
-* pssh: parallel ssh (allows to run ssh commands on multiple hosts at once)
+* pssh (Options) (Command): parallel ssh (allows to run ssh commands on multiple hosts at once)
 * * -h: host file
 * * -i: displays standard output and errors
 * * -A: prompts the passphrase
