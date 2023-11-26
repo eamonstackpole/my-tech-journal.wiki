@@ -20,8 +20,8 @@
 ## Ansible
 * ansible all (Options) (Command): Runs as an ansible command
 * -i: inventory (list of hosts)
-* -b: run as if it were a sudouser
-
+* -b: run as if it were a sudo user
+* -a: module arguments
 
 # Notes
 * To fix issue of not connecting to agent, use **exec ssh-agent bash** to enable ssh-agent
