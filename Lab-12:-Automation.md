@@ -18,7 +18,9 @@
 * * -A: prompts the passphrase
 
 ## Ansible
-* 
+* ansible all (Options) (Command): Runs as an ansible command
+* -i: inventory (list of hosts)
+* -b: run as if it were a sudouser
 
 
 # Notes
@@ -29,3 +31,4 @@
 * [Agent Connection Solution](https://stackoverflow.com/questions/17846529/could-not-open-a-connection-to-your-authentication-agent)
 * [PSSH Documentation](https://linux.die.net/man/1/pssh)
 * [Curl Command](https://phoenixnap.com/kb/curl-command)
+* [Ansible Documentation](https://docs.ansible.com/ansible/latest/cli/ansible.html)
