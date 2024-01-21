@@ -9,7 +9,8 @@
 ### Configuring Network
 * use **sconfig** to change the name, update settings, and network configurations
 ### Adding Active Directory
-
+* Run the command **Install-WindowsFeature AD-Domain-Services -IncludeManagementTools** to install the Active Directory feature on AD01
+* Then use the command **Install-ADDSForest -DomainName eamon.local** to create the eamon.local forest
 ## Setting up Management Server
 ### Network Configurations
 * you can use **sconfig** or the windows GUI for network adapters to set the network configurations
