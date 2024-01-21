@@ -6,6 +6,9 @@
 ## Setting up Windows Workstation
 * See "Configuring the Windows Machine" in [[Lab 01 : Environment Setup]]
 ## Setting up Active Directory
+### Configuring Network
+
+### Adding Active Directory
 
 ## Setting up Management Server
 ### Adding AD01
