@@ -12,7 +12,7 @@
 
 ## Setting up Management Server
 ### Adding AD01
-
+* Server Manager --> All Servers --> Right click on Add Server --> search for "ad01-eamon" in DNS field
 ### DNS
 ## Checking configuration through PowerShell
 
