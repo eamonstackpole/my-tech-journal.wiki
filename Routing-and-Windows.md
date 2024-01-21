@@ -1,7 +1,7 @@
 # Overview
 
 ## Setting Up Firewall
-
+* See "Configuring Firewall" in [[Lab 01 : Environment Setup]]
 ## Setting up Active Directory
 
 ## Setting up Management Server
