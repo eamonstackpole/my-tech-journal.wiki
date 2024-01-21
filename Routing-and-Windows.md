@@ -4,7 +4,7 @@
 * See "Configuring Firewall" in [[Lab 01 : Environment Setup]]
 
 ## Setting up Windows Workstation
-
+* See "Configuring the Windows Machine" in [[Lab 01 : Environment Setup]]
 ## Setting up Active Directory
 
 ## Setting up Management Server
