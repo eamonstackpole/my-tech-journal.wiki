@@ -7,10 +7,13 @@
 * See "Configuring the Windows Machine" in [[Lab 01 : Environment Setup]]
 ## Setting up Active Directory
 ### Configuring Network
-
+* use **sconfig** to change the name, update settings, and network configurations
 ### Adding Active Directory
 
 ## Setting up Management Server
+### Network Configurations
+* you can use **sconfig** or the windows GUI for network adapters to set the network configurations
+* * **NOTE** if you use sconfig, sometimes there will be an error due to IPv6 which will prevent you from selecting the adapter, if so enable IPv6 and then disable it once finished
 ### Adding AD01
 * Server Manager --> All Servers --> Right click on Add Server --> search for "ad01-eamon" in DNS field
 ### DNS & User Accounts
