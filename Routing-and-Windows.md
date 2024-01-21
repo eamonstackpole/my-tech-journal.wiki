@@ -15,6 +15,9 @@
 ### Network Configurations
 * you can use **sconfig** or the windows GUI for network adapters to set the network configurations
 * * **NOTE** if you use sconfig, sometimes there will be an error due to IPv6 which will prevent you from selecting the adapter, if so enable IPv6 and then disable it once finished
+### Configuring Management
+* Server Manager --> Manage --> Add Roles & Features to add features to mgmt01
+* * Add DNS, DHCP, AD DS, and File services Features 
 ### Adding AD01
 * Server Manager --> All Servers --> Right click on Add Server --> search for "ad01-eamon" in DNS field
 ### DNS & User Accounts
