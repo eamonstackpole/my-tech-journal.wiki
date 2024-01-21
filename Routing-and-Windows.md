@@ -24,9 +24,9 @@
 * Check "Setting up DNS Records" and "Creating Users" in [[Lab 02 : DNS + ADDS Role]]
 ## Checking configuration through PowerShell
 ### Commands
-* Get-ADUser :
-* Get-ADComputer :
-* Get-DnsClientServerAddress :
-* Get-DnsServerResourceRecord :
-* tracert : 
+* Get-ADUser : Lists information on a requested user or users (can filter based on strings & Properties)
+* Get-ADComputer : Lists information on requested computer(s) (can be filtered)
+* Get-DnsClientServerAddress : Lists the address / network adapters of the DNS server
+* Get-DnsServerResourceRecord : Lists the DNS records (can be filtered by domain, server, and record type)
+* tracert : traces the route of your network traffic (can select how many hops it goes)
 # Notes
