@@ -20,6 +20,7 @@
 ### DNS & User Accounts
 * Check "Setting up DNS Records" and "Creating Users" in [[Lab 02 : DNS + ADDS Role]]
 ## Checking configuration through PowerShell
+### Commands
 
 
 
