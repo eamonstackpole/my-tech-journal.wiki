@@ -1,5 +1,5 @@
 # Overview
-
+* In this lab we configured the firewall, workstation, active directory, and active directory management devices
 ## Setting Up Firewall
 * See "Configuring Firewall" in [[Lab 01 : Environment Setup]]
 
