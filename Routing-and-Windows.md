@@ -18,6 +18,8 @@
 ### Configuring Management
 * Server Manager --> Manage --> Add Roles & Features to add features to mgmt01
 * * Add DNS, DHCP, AD DS, and File services Features 
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/56329e17-3ed3-4e16-9de3-3edfa2ff0a4a)
+
 ### Adding AD01
 * Server Manager --> All Servers --> Right click on Add Server --> search for "ad01-eamon" in DNS field
 ### DNS & User Accounts
