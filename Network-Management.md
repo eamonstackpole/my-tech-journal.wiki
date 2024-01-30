@@ -60,5 +60,9 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/e76fe7df-853c-46f8-9f3f-81f6ab2d3586)
 
+* Then Use Computer Management to limit packets from only nmon01 and the community name SYS265
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/c4436478-f389-4459-b2d4-ba42a849f7ef)
+
 
 # Notes
