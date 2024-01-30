@@ -52,5 +52,9 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/77908add-1458-4e9d-9c61-5b1a4f31b46a)
 
+* Remote into AD01 using Enter-PSSession
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/49162a92-545c-4093-ae86-43f0c2dd7b7e)
+
 
 # Notes
