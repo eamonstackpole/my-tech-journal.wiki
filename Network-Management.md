@@ -76,6 +76,10 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/c6480e7e-fcbd-42cb-8cdd-07b25e1af28b)
 
+* Can also use tcpdump is listen for the query
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/69f28f17-d925-42f8-98fb-f43d1e327515)
+
+
 # Notes
 ## SNMPWalk 
 ### About
