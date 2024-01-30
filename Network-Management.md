@@ -28,6 +28,13 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/6b77daef-b247-4157-ab18-1df64851ea08)
 
+* Find the /etc/snmp/snmpd.conf file and copy it into a backup file, then change its name. Create a new empty snmpd.conf file and put the following configurations on it:
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/c8044873-cbfb-4cc5-ad30-937938fa59ca)
+
+* Use the following command to check if its properly configured:
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/7122a254-9329-453b-999c-b6d4ce695c67)
 
 
 ### FW01
