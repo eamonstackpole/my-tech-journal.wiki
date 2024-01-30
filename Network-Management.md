@@ -56,5 +56,9 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/49162a92-545c-4093-ae86-43f0c2dd7b7e)
 
+* Then Enable Remote Management via Powershell
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/e76fe7df-853c-46f8-9f3f-81f6ab2d3586)
+
 
 # Notes
