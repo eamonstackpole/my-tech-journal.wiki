@@ -13,7 +13,7 @@
 
 
 ## Configure NMON1
-
+* For securing root ssh, check [[Securing SSH]]
 
 ## Install SNMP on Servers
 
