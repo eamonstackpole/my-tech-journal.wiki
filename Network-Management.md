@@ -65,4 +65,15 @@
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/c4436478-f389-4459-b2d4-ba42a849f7ef)
 
 
+## Checking SNMP
+* SSH into Nmon01-eamon
+* Run the following command to see how many lines of information there are, in this case there are 12024 lines:
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/f6c20b5c-ae5b-4eb1-964d-fd78e6ff35e0)
+
+
+* Can also run this command to see the system values
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/c6480e7e-fcbd-42cb-8cdd-07b25e1af28b)
+
 # Notes
