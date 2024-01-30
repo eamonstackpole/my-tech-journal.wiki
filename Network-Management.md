@@ -14,9 +14,13 @@
 
 ## Configure NMON1
 * For securing root ssh, check [[Securing SSH]]
-* **Make sure to remote through MGMT01 either through ssh or PUTTY**
+* **Make sure to remote through MGMT01 either through ssh or PUTTY** 
+
 
 ## Install SNMP on Servers
+### NMON01
+* Use the following command to install the SMNP Client
 
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/0a77b520-56a3-4378-aea3-5f74a1f07f85)
 
 # Notes
