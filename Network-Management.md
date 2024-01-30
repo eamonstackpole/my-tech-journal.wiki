@@ -42,6 +42,15 @@
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/3915f59c-f499-4e97-a453-589879274bd9)
 
 ### AD01
+* Using Add Roles & Features, select and add the SNMP service feature to AD01
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/610788f5-22ec-4045-b982-4f2304378561)
+
+
+### MGMT01
+* Using Add Roles & Features, select and dd the SNMP Tools feature to MGMT01
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/77908add-1458-4e9d-9c61-5b1a4f31b46a)
 
 
 # Notes
