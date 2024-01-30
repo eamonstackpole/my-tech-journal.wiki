@@ -21,6 +21,7 @@
 ### NMON01
 * Use the following command to install the SMNP Client
 
-![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/0a77b520-56a3-4378-aea3-5f74a1f07f85)
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/6eebb34d-3134-43a9-b3a9-a01da9ef844d)
+
 
 # Notes
