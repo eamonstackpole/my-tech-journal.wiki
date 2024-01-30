@@ -14,6 +14,7 @@
 
 ## Configure NMON1
 * For securing root ssh, check [[Securing SSH]]
+* **Make sure to remote through MGMT01 either through ssh or PUTTY**
 
 ## Install SNMP on Servers
 
