@@ -23,5 +23,16 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/6eebb34d-3134-43a9-b3a9-a01da9ef844d)
 
+### WEB01
+* Use the following command to install the SMNP Server
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/6b77daef-b247-4157-ab18-1df64851ea08)
+
+
+
+### FW01
+* Check that it is configured correctly using the following command:
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/3915f59c-f499-4e97-a453-589879274bd9)
+
 
 # Notes
