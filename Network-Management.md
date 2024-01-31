@@ -90,3 +90,5 @@
 ### Options
 
 # Sources
+* [SNMPWalk](https://linux.die.net/man/1/snmpwalk)
+* [TCPdump](https://www.tcpdump.org/manpages/tcpdump.1.html)
