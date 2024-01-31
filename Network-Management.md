@@ -94,9 +94,10 @@
 
 ## Tcpdump
 ### About
-*
+* Prints out the description of the content of packets on a specific network interface
 ### Options
-*
+* -A : Prints each packet in ASCII
+* -b : 
 
 # Sources
 * [SNMPWalk](https://linux.die.net/man/1/snmpwalk)
