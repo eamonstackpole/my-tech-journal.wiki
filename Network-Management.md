@@ -83,11 +83,20 @@
 # Notes
 ## SNMPWalk 
 ### About
+* Used to request SNMP information from the requested machine
 ### Options
+* -Cc : Turns off check for increasing OIDS, which can cause an infinite loop if not careful
+* -CE {OID} : Ends the program at a specific OID
+* -Ci : Includes a given OID in the search range
+* -CI : given OID will be retrieved automatically if the walk returns no useable values
+* -Cp : print the number of variables found after the walk
+* -Ct : print the wall-clock time it took to get the data after the walk
 
 ## Tcpdump
 ### About
+*
 ### Options
+*
 
 # Sources
 * [SNMPWalk](https://linux.die.net/man/1/snmpwalk)
