@@ -2,7 +2,10 @@
 
 
 # Configuring Ubuntu
+## IP & Hostname
 
+## Securing SSH
+* Same as CentOS
 
 
 
