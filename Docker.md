@@ -2,7 +2,19 @@
 * In this lab we learned how to use docker to create containers, specifically a container for wordpress and mariadb.
 # Configuring Ubuntu
 ## IP & Hostname
-*
+* There are two options for changing the hostname:
+* * **hostnamectl set-hostname new-hostname**
+* * **sudo vi** the /etc/hostname and /etc/hosts files
+
+/etc/hostname
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/e7bbcd99-bf93-42c7-87ff-8a6ea8f1a45b)
+
+/etc/hosts
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/c28e62f9-79e9-401d-b9ec-82b17ddecc19)
+
+* **sudo systemctl reboot**
 ## Securing SSH
 * Same as CentOS, check [here](https://github.com/eamonstackpole/my-tech-journal/wiki/Securing-SSH)
 
