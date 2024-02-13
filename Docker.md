@@ -66,12 +66,14 @@
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/c2f46986-c5d4-4276-a3eb-87c86349bf7c)
 
 # WordPress
-
+* Create the Docker-Compose file using vi **docker-compose.yml**
 ## Configure Docker-Compose File
 * Configure the file similar to below:
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/e798ce89-7866-4543-865a-7fc01adf1a27)
 
-
+## Running, Creating, & Closing the Containers
+* To create the containers use the command **docker-compose up -d**
+* To close the containers use the command **docker-compose down**
 # Sources
 * [Ubuntu Change Hostname](https://phoenixnap.com/kb/ubuntu-20-04-change-hostname#ftoc-heading-3)
 * [Docker Install](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
