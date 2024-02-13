@@ -7,29 +7,31 @@
 * Same as CentOS, check [here](https://github.com/eamonstackpole/my-tech-journal/wiki/Securing-SSH)
 
 ## Installing Docker
-* sudo apt update
-* sudo apt install apt-transport-https ca-certificates curl software-properties-common
-* curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
-* sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"
+* **sudo apt update**
+* **sudo apt install apt-transport-https ca-certificates curl software-properties-common**
+* **curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -**
+* **sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"**
 * Check to make sure you are downloading using the docker repo and not ubuntu
-* apt-cache policy docker-ce
+* **apt-cache policy docker-ce**
 * Output should look like this
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/b9cbc2b6-b0bc-4fa0-be80-7ec46627745f)
 
-* sudo apt install docker-ce
-* Check that it is running using sudo systemctl status docker
+* **sudo apt install docker-ce**
+* Check that it is running using **sudo systemctl status docker**
 
 ## Giving an account Docker privileges
-* sudo usermod -aG docker (accountname)
-* use the group command to double check you are part of the group
+* **sudo usermod -aG docker (accountname)**
+* use the **group** command to double check you are part of the group
 
-* use the version command to see all the information about the version of Docker you are using:
+* use the **version** command to see all the information about the version of Docker you are using:
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/fa0bb760-b23e-473c-aa30-955acb3756e7)
 
 ## Running Docker Commands
-* 
+* use the **run** command to create containers of images and execute them (if the image is not found it will be downloaded)
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/9821000c-f2da-43dd-bfee-488f097454b7)
+
 # WordPress
 
 ## Configure Docker-Compose File
