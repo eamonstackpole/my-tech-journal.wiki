@@ -32,6 +32,9 @@
 * use the **run** command to create containers of images and execute them (if the image is not found it will be downloaded)
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/9821000c-f2da-43dd-bfee-488f097454b7)
 
+
+## Installing Docker-Compose
+
 # WordPress
 
 ## Configure Docker-Compose File
