@@ -73,6 +73,11 @@
 
 ## Running, Creating, & Closing the Containers
 * To create the containers use the command **docker-compose up -d**
+
+* Go to http://IPaddress:8000 to configure and customize the Wordpress
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/35aefcce-139c-482e-9915-e48b0d45f2ad)
+
 * To close the containers use the command **docker-compose down**
 # Sources
 * [Ubuntu Change Hostname](https://phoenixnap.com/kb/ubuntu-20-04-change-hostname#ftoc-heading-3)
