@@ -17,7 +17,11 @@
 
 * **sudo systemctl reboot**
 ### IP Address & Netplan
-* 
+* **sudo vi** /etc/netplan/00-installer-config.yaml
+* configure it similarly:
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/1daac7d6-6666-4088-b515-42a38ea07bfa)
+
 ## Securing SSH
 * Same as CentOS, check [here](https://github.com/eamonstackpole/my-tech-journal/wiki/Securing-SSH)
 
