@@ -2,7 +2,7 @@
 * In this lab we learned how to use docker to create containers, specifically a container for wordpress and mariadb.
 # Configuring Ubuntu
 ## IP & Hostname
-
+*
 ## Securing SSH
 * Same as CentOS, check [here](https://github.com/eamonstackpole/my-tech-journal/wiki/Securing-SSH)
 
@@ -14,7 +14,14 @@
 * Check to make sure you are downloading using the docker repo and not ubuntu
 * apt-cache policy docker-ce
 * Output should look like this
+
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/b9cbc2b6-b0bc-4fa0-be80-7ec46627745f)
+
+* sudo apt install docker-ce
+* Check that it is running using sudo systemctl status docker
+
+## Giving an account Docker privileges
+* sudo usermod -aG docker (accountname)
 
 ## Running Docker Commands
 
