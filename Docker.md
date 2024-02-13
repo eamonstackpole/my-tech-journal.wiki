@@ -52,7 +52,8 @@
 * use the **run** command to create containers of images and execute them (if the image is not found it will be downloaded)
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/9821000c-f2da-43dd-bfee-488f097454b7)
 
-
+* * the -d option makes it run in the background
+* * the -P option makes Docker bind the exposed ports to random ports on the host
 ## Installing Docker-Compose
 * **sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose**
 * **sudo chmod +x /usr/local/bin/docker-compose**
@@ -70,4 +71,5 @@
 # Notes
 * [Ubuntu Change Hostname](https://phoenixnap.com/kb/ubuntu-20-04-change-hostname#ftoc-heading-3)
 * [Docker Install](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
+* [Docker Run Man](https://docs.docker.com/engine/reference/commandline/container_run/)
 * [Docker Wordpress](https://www.hostinger.com/tutorials/run-docker-wordpress)
