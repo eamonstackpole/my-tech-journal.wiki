@@ -22,9 +22,14 @@
 
 ## Giving an account Docker privileges
 * sudo usermod -aG docker (accountname)
+* use the group command to double check you are part of the group
+
+* use the version command to see all the information about the version of Docker you are using:
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/fa0bb760-b23e-473c-aa30-955acb3756e7)
 
 ## Running Docker Commands
-
+* 
 # WordPress
 
 ## Configure Docker-Compose File
