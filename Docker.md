@@ -4,7 +4,7 @@
 ## IP & Hostname
 
 ## Securing SSH
-* Same as CentOS
+* Same as CentOS, check [here](https://github.com/eamonstackpole/my-tech-journal/wiki/Securing-SSH)
 
 ## Installing Docker
 * sudo apt update
