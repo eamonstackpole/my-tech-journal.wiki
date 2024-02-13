@@ -61,7 +61,7 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/8e5187de-bce2-4b5e-82ab-6c6f396acedd)
 
-* Docker PS shows the currently running containers
+* The **Docker ps** command shows the currently running containers
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/c2f46986-c5d4-4276-a3eb-87c86349bf7c)
 
