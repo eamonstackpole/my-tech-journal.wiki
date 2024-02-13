@@ -1,4 +1,5 @@
 # Overview
+* In this lab we learned how to use docker to create containers, specifically a container for wordpress and mariadb.
 # Configuring Ubuntu
 ## IP & Hostname
 
