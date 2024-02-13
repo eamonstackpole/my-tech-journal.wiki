@@ -54,6 +54,11 @@
 
 
 ## Installing Docker-Compose
+* **sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose**
+* **sudo chmod +x /usr/local/bin/docker-compose**
+* to verify the install and check the version use **docker-compose --version**
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/8e5187de-bce2-4b5e-82ab-6c6f396acedd)
 
 # WordPress
 
