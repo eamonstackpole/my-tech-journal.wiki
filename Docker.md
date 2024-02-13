@@ -20,3 +20,4 @@
 
 # Notes
 * [Ubuntu Change Hostname](https://phoenixnap.com/kb/ubuntu-20-04-change-hostname#ftoc-heading-3)
+* [Docker Wordpress](https://www.hostinger.com/tutorials/run-docker-wordpress)
