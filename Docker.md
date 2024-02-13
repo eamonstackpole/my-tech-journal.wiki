@@ -7,6 +7,14 @@
 * Same as CentOS
 
 ## Installing Docker
+* sudo apt update
+* sudo apt install apt-transport-https ca-certificates curl software-properties-common
+* curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+* sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"
+* Check to make sure you are downloading using the docker repo and not ubuntu
+* apt-cache policy docker-ce
+* Output should look like this
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/b9cbc2b6-b0bc-4fa0-be80-7ec46627745f)
 
 ## Running Docker Commands
 
@@ -19,4 +27,5 @@
 
 # Notes
 * [Ubuntu Change Hostname](https://phoenixnap.com/kb/ubuntu-20-04-change-hostname#ftoc-heading-3)
+* [Docker Install](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
 * [Docker Wordpress](https://www.hostinger.com/tutorials/run-docker-wordpress)
