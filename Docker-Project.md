@@ -17,7 +17,7 @@
 ## Additional Files
 * Create a directory called "logstash" within the elk-compose directory
 
-* create a file called "nginx.log" and paste the following log data
+* create a file called "nginx.log" and paste the following [log data](https://github.com/docker/awesome-compose/blob/master/elasticsearch-logstash-kibana/logstash/nginx.log) (it may take a while)
 * create another directory called "pipeline" in this directory
 
 * Create a file called "logstash-nginx.config" and configure it similar to the following:
