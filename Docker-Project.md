@@ -15,6 +15,15 @@
 
 
 ## Additional Files
+* Create a directory called "logstash" within the elk-compose directory
+
+* create a file called "nginx.log" and paste the following log data
+* create another directory called "pipeline" in this directory
+
+* Create a file called "logstash-nginx.config" and configure it similar to the following:
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/4e3f8e7d-bd12-4c36-a382-5ed88641ab1e)
+
 
 * You can install the tree repository to inspect the layout of the folder and ensure everything looks similar to below:
 
