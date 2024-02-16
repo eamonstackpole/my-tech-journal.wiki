@@ -11,6 +11,8 @@
 * Copy the configurations from this [sample file](https://github.com/docker/awesome-compose/blob/master/elasticsearch-logstash-kibana/compose.yaml), then go to the vi console and type the command ":set paste" then right click to paste the configurations
 * the file should look similar to this once completed:
 
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/ba700ae1-3721-4d81-bc0b-201f9cb971f8)
+
 * Save the file using :wq
 
 
@@ -57,6 +59,7 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/1fcb5060-e7e1-46a9-9fb2-a632a1c5f7a8)
 
+* to stop the containers use the command **docker compose down**
 
 ## Issues of Space
 * If you ever have any errors that state you have run out of space, it is most likely because you have too many images and volumes downloaded. You can delete them using the **prune** command
