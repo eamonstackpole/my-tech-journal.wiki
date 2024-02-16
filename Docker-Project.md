@@ -25,6 +25,23 @@
 
 * **NOTE: Give the containers a few minutes to boot before connecting to them**
 
+* Upon connecting to the website it will send a JSON packet for each of the services:
+
+* Elasticsearch
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/43762eda-f757-4435-9159-cfef98eed664)
+
+* Logstack
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/31021a9e-06c7-40fe-b616-02100cd5cd37)
+
+
+
+* Kibana
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/1fcb5060-e7e1-46a9-9fb2-a632a1c5f7a8)
+
+
 ## Issues of Space
 * If you ever have any errors that state you have run out of space, it is most likely because you have too many images and volumes downloaded. You can delete them using the **prune** command
 * * docker system prune -af : the most destructive use of the prune command
