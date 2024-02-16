@@ -5,6 +5,7 @@
 * ELK, otherwise known as the ELK stack, is a collection of three programs: Elasticstack, Logstack, and Kibana. These programs together create a set of tools for data collection and analyzation. It is mainly used as a way to store and analyze log files. 
 
 # Configuring Docker-Compose
+* Create a directory in your home directory called "elk-compose"
 ## Configuration File
 * create a file named "compose.yaml" using vi
 
