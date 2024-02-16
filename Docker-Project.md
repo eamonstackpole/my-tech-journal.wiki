@@ -7,7 +7,7 @@
 # Configuring Docker-Compose
 * Create a directory in your home directory called "elk-compose"
 ## Configuration File
-* create a file named "compose.yaml" using vi
+* enter the "elk-compose" directory and create a file named "compose.yaml" using vi
 
 * Copy the configurations from this [sample file](https://github.com/docker/awesome-compose/blob/master/elasticsearch-logstash-kibana/compose.yaml), then go to the vi console and type the command ":set paste" then right click to paste the configurations
 * the file should look similar to this once completed:
