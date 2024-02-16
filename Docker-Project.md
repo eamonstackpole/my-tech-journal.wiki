@@ -21,7 +21,7 @@
 
 * You can use the **docker ps** command to check the wellbeing of the containers and their status
 
-* **Give the containers a few minutes to boot before connecting to them**
+* ** NOTE: Give the containers a few minutes to boot before connecting to them**
 
 ## Issues of Space
 * If you ever have any errors that state you have run out of space, it is most likely because you have too many images and volumes downloaded. You can delete them using the **prune** command
