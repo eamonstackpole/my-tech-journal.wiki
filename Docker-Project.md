@@ -21,6 +21,8 @@
 
 * You can use the **docker ps** command to check the wellbeing of the containers and their status
 
+* You can visit the different programs using docker01-yourname:9200, docker01-yourname:9600, and docker01-yourname:6501/api/status
+
 * **NOTE: Give the containers a few minutes to boot before connecting to them**
 
 ## Issues of Space
