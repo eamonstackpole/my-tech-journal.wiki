@@ -16,6 +16,10 @@
 
 ## Additional Files
 
+* You can install the tree repository to inspect the layout of the folder and ensure everything looks similar to below:
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/f12c02ac-cf70-4f2a-bc7d-fadeff0b79f8)
+
 ## Starting the Containers
 * Once all the files are configured, type **docker compose up -d** to create the ELK containers
 
