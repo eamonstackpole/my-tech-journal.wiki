@@ -9,4 +9,4 @@
 
 # Notes
 ## Issues
-* Have an issue with validating my device for the repo, so far have managed to circumvent using sudo
+* Have an issue with trust/validating my device for the repo, so far have managed to circumvent using sudo
