@@ -5,3 +5,8 @@
 * Go to Settings -> Developer Settings
 * Create an access token 
 * Give yourself write permissions on the repository 
+
+
+# Notes
+## Issues
+* Have an issue with validating my device for the repo, so far have managed to circumvent using sudo
