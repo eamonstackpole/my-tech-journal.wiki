@@ -9,8 +9,17 @@
 * Create an access token 
 * Give yourself write permissions on the repository 
 
-## Add, Commit, and Push
-
+## Common GIT commands
+### Add
+*
+### Commit
+*
+### Push
+*
+### Pull
+*
+### Status
+*
 
 # Notes
 ## Sed Command
