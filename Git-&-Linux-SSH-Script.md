@@ -23,9 +23,15 @@
 * Can be removed/changed using "git reset"
 ### Commit
 * Commits the added/modified file(s) to be updated on the repository, use -m to customize the note/message sent with the file(s)
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/985df055-0970-4bc4-86f4-2ba3f8890cb0)
+
 ### Push
 * Sends out the current state of this device's repository to update another remote repository 
 * **requires login**
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/740be399-9f76-4218-ae66-9d5f3f635193)
+
 ### Pull
 * Sends in the remote repository to update this device's repository
 * **requires login**
@@ -36,8 +42,7 @@
 ### Status
 * Shows the current status of the repo, such as what files are modified and to be committed
 
-![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/34134729-cb72-4b8e-b631-4ccdb09a59ac)
-
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/28855917-b761-43b5-98ec-fbd2a7349f1b)
 
 ## SSH
 ### Key Creation
