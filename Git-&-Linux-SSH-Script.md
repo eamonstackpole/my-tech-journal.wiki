@@ -32,6 +32,9 @@
 ### Status
 * Shows the current status of the repo, such as what files are modified and to be committed
 
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/34134729-cb72-4b8e-b631-4ccdb09a59ac)
+
+
 ## SSH
 ### Key Creation
 *
