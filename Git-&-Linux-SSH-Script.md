@@ -29,6 +29,7 @@
 ### Pull
 * Sends in the remote repository to update this device's repository
 * **requires login**
+
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/9b71fa18-f853-40b8-bb71-d8eb47757200)
 
 
