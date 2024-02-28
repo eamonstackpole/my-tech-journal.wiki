@@ -1,10 +1,15 @@
 # Overview
 
-# Clone Repository
-## Create an access token
+## Clone Repository
+* to clone a repository use "git clone https://github.com/yourusername/therepo"
+* you will then need to enter your account username and password, however it no longer supports passwords, so you must create an access token
+* Once created, copy the token and paste it with right click, then hit enter to complete the process
+### Create an access token
 * Go to Settings -> Developer Settings
 * Create an access token 
 * Give yourself write permissions on the repository 
+
+## Add, Commit, and Push
 
 
 # Notes
