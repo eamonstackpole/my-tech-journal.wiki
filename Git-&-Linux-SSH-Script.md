@@ -56,6 +56,8 @@
 * Sed, or stream editor, is a command used to edit files through searches, deletions, insertions, and substitutions.
 * General Format:
 * * sed -option(s) 's/wordtoreplace/replacementword/' file.txt
+### Options
+* -n: does the edit silently (does not print the changed file)
 ## Issues
 * Have an issue with trust/validating my device for the repo, so far have managed to circumvent using sudo
 * * UPDATE: Issue is due to the account running the command is not the same as the repository owner
