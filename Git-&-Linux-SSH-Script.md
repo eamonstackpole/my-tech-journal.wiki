@@ -19,15 +19,18 @@
 
 ## Common GIT commands
 ### Add
-*
+* Adds a certain file(s) to be committed to be changed on the repository
+* Can be removed/changed using "git reset"
 ### Commit
-*
+* Commits the added/modified file(s) to be updated on the repository, use -m to customize the note/message sent with the file(s)
 ### Push
-*
+* Sends out the current state of this device's repository to update another remote repository 
+* **requires login**
 ### Pull
-*
+* Sends in the remote repository to update this device's repository
+***requires login**
 ### Status
-*
+* Shows the current status of the repo, such as what files are modified and to be committed
 
 ## SSH
 ### Key Creation
