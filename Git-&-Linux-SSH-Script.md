@@ -18,3 +18,6 @@
 ## Issues
 * Have an issue with trust/validating my device for the repo, so far have managed to circumvent using sudo
 * * UPDATE: Issue is due to the account running the command is not the same as the repository owner
+
+# Source
+* [sed command](https://www.geeksforgeeks.org/sed-command-in-linux-unix-with-examples/)
