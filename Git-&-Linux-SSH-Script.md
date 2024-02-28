@@ -21,6 +21,9 @@
 ### Add
 * Adds a certain file(s) to be committed to be changed on the repository
 * Can be removed/changed using "git reset"
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/a5d9bfd3-650e-4c39-af24-60e755c4793c)
+
 ### Commit
 * Commits the added/modified file(s) to be updated on the repository, use -m to customize the note/message sent with the file(s)
 
