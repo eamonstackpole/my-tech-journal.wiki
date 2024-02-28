@@ -1,5 +1,13 @@
 # Overview
 
+## GIT Install
+### Linux
+* sudo yum install git (CENTOS)
+* sudo apt install git (Ubuntu)
+### Windows
+* go to git-scm.com/download/win
+* get the 64-bit and keep defaults
+* Go to C:/Program Files/Git/git-bash and run it
 ## Clone Repository
 * to clone a repository use "git clone https://github.com/yourusername/therepo"
 * you will then need to enter your account username and password, however it no longer supports passwords, so you must create an access token
@@ -21,7 +29,8 @@
 ### Status
 *
 
-## SSH Key creation
+## SSH
+### Key Creation
 *
 
 # Notes
