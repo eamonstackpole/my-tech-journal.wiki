@@ -156,10 +156,3 @@ exploit
 
 Then switch to your Windows 7 workstation and reboot it.  Watch your Metasploit console when your system reboots.
 
-SUBMISSION: 
-
-
-
-1. Provide the command you used to setup persistence. If you had to use the “exploit/windows/local/persistence” then take a screenshot of the console with the command and options you set.  Sorry about the issue with this part of the lab.  I need to figure out how our versions are so different.
-2. What did you like the most and least about this lab?
-3. What additional questions do you have?
