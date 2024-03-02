@@ -22,6 +22,10 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/1daac7d6-6666-4088-b515-42a38ea07bfa)
 
+* NOTE(3/2/24): Gateway4 is deprecated, use the following formatting instead:
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/90138922-1485-4e14-ae28-e827b468cd6a)
+
 * **sudo netplan apply**
 ## Securing SSH
 * Same as CentOS, check [here](https://github.com/eamonstackpole/my-tech-journal/wiki/Securing-SSH)
