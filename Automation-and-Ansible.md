@@ -16,3 +16,4 @@
 
 # Sources
 * [DNS Solution](https://askubuntu.com/questions/1402116/netplan-dns-nameserver-setting-not-being-applied)
+* [NGinx Role](https://galaxy.ansible.com/ui/standalone/roles/geerlingguy/nginx/)
