@@ -6,8 +6,10 @@
 
 # Notes
 ## Issues
-* Had an issue with DNS
+* Issue with DNS **RESOLVED**
 * * need to make sure that in netplan config file that the search option is set to the domain. 
+* Issue with Semuadmin
+* * github for the role download is gone
 
 # Commands
 * sudo mkhomedir-helper (user):
