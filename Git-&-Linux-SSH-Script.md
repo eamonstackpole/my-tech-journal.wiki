@@ -49,8 +49,9 @@
 
 ## SSH
 ### Key Creation
-*
-
+* ssh-keygen -t rsa -C "sys265"
+### Key Sharing
+* ssh-copy-id (target machine)
 # Notes
 ## Sed Command
 * Sed, or stream editor, is a command used to edit files through searches, deletions, insertions, and substitutions.
