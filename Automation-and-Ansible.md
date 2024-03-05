@@ -2,7 +2,8 @@
 
 
 
-
+## Windows
+* Go to Services to see if SSH is running
 
 # Notes
 ## Issues
