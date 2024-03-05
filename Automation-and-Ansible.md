@@ -4,6 +4,7 @@
 
 ## Windows
 * Go to Services to see if SSH is running
+* Make sure Windows Update is enabled to download SSH if needed.
 
 # Notes
 ## Issues
