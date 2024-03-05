@@ -9,7 +9,7 @@
 * Issue with DNS **RESOLVED**
 * * need to make sure that in netplan config file that the search option is set to the domain. 
 * Issue with Semuadmin
-* * github for the role download is gone [Proof](https://github.com/semuconsulting/ansible_webmin_role)
+* * github for the role download is gone [Link to Semuadmin github](https://github.com/semuconsulting/ansible_webmin_role)
 
 # Commands
 * sudo mkhomedir-helper (user):
