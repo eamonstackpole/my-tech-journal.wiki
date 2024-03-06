@@ -17,6 +17,9 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/397e310d-6c82-4d8d-9253-0919e2269081)
 
+* Issue with Firewall
+* * Default Firewall blocks all ICMP and SSH, even if there were rules implemented. 
+* * Current Solution is not sustainable
 # Commands
 * sudo mkhomedir-helper (user):
 
