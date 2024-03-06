@@ -12,6 +12,10 @@
 * * need to make sure that in netplan config file that the search option is set to the domain. 
 * Issue with Semuadmin
 * * github for the role download is gone [Link to Semuadmin github](https://github.com/semuconsulting/ansible_webmin_role)
+* Issue with SSH **(RESOLVED)**
+* * Needed to set rules on both devices for TCP/22, also needed to swap wks01 ssh default from cmd.exe to PS using the following
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/397e310d-6c82-4d8d-9253-0919e2269081)
 
 # Commands
 * sudo mkhomedir-helper (user):
@@ -19,3 +23,4 @@
 # Sources
 * [DNS Solution](https://askubuntu.com/questions/1402116/netplan-dns-nameserver-setting-not-being-applied)
 * [NGinx Role](https://galaxy.ansible.com/ui/standalone/roles/geerlingguy/nginx/)
+* [Change Default](https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_server_configuration#configuring-the-default-shell-for-openssh-in-windows)
