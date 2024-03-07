@@ -1,10 +1,23 @@
 # Overview
+## Controller & Ansibles
+### Network Configs
+
+### Ansible on Linux
+
+### SSH
 
 
+## Ansible Use
+### Creating a Role
 
-## Windows
+### Ansible-Galaxy & Playbook Installations
+
+
+## Ansible on Windows
+### Configure OpenSSH
 * Go to Services to see if SSH is running
 * Make sure Windows Update is enabled to download SSH if needed.
+### Chocolatey
 
 # Notes
 ## Issues
