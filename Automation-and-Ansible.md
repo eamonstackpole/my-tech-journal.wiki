@@ -34,7 +34,7 @@
 * * Default Firewall blocks all ICMP and SSH, even if there were rules implemented. 
 * * Current Solution is not sustainable
 # Commands
-* sudo mkhomedir-helper (user):
+* sudo mkhomedir-helper (user): makes a home directory for the given user
 
 # Sources
 * [DNS Solution](https://askubuntu.com/questions/1402116/netplan-dns-nameserver-setting-not-being-applied)
