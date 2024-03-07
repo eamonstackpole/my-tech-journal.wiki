@@ -56,13 +56,17 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/684883d8-d888-49c8-a319-5f548383792c)
 
+* You can use "C:\ProgramData\chocolately\bin/choco.exe list" to view everything downloaded with chocolately on that machine:
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/ba9e7f13-d3a8-46a5-9ab9-6844018cb9a7)
+
 #### Manual Install
 * If there are issues with the automatic installation you can do a manual installation on the windows boxes through PowerShell
 * First you must use "Get-ExecutionPolicy" to make sure that its not restricted; if it is use "Set-ExecutionPolicy Bypass" to avoid this
 * Then use the following command line to install Chocolatey:
 > Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
 >
-* It will give a warning that it will require a reboot, so reboot the device and install it again and it will work; you will see the chocolatey files in ProgramData\Chocolatey
+* It will give a warning that it will require a reboot, so reboot the device and install it again and it will work; you will see the chocolatey files in ProgramData\chocolatey
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/ed44fc21-863c-42f7-9a33-2d4aa17796f7)
 
