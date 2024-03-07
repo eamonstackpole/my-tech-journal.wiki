@@ -52,6 +52,9 @@
 #### Configure Firewall
 * On both WKS01 and MGMT01 create inbound and outbound rules that opens TCP on port 22, which is used for SSH
 ### Chocolatey
+* Use win_chocolatey in a playbook to install a variety of programs 
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/684883d8-d888-49c8-a319-5f548383792c)
 
 # Notes
 ## Issues
