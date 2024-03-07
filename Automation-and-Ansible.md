@@ -22,6 +22,13 @@
 * Use ssh-add -t 14400 so you only have to use the passphrase once for the next 4 hours
 
 ## Ansible Use
+* Use mkdir to create a directory on controller called ansible
+### Inventory File & Tags
+* In the ansible directory create a text file called inventory.txt and put the hostnames of the other Linux machines in it
+* To add a tag put in brackets ([]) the name of the tag above the included hostnames
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/03665a86-5d72-4866-8241-37973dc438a2)
+
 ### Creating a Role
 
 ### Ansible-Galaxy & Playbook Installations
