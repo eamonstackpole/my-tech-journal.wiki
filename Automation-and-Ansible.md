@@ -5,7 +5,8 @@
 * The controller is ubuntu so follow [this guide from earlier](https://github.com/eamonstackpole/my-tech-journal/wiki/Docker#configuring-ubuntu)
 * Create two sudo users deployer and yourname
 #### Ansible1
-
+* Ansible1 is Centos so use the [following guide](https://github.com/eamonstackpole/my-tech-journal/wiki/Docker#configuring-ubuntu)
+* Create a sudo user named deployer with the same password as Controller
 #### Ansbible2
 
 ### Ansible on Linux
