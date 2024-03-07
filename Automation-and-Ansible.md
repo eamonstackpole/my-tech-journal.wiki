@@ -34,6 +34,9 @@
 * ansible-galaxy role remove (target role) to remove or uninstall a role. 
 ### Ansible Playbook Runs
 * ansible-playbook -i (inventory file) (playbook path) to "play" the playbook
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/9cba9386-cb25-497e-89e3-967f98eb3899)
+
 ## Ansible on Windows
 ### Configure OpenSSH
 * Go to Services to see if SSH is running
