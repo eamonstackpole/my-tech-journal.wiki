@@ -26,7 +26,9 @@
 * Issue with Semuadmin
 * * github for the role download is gone [Link to Semuadmin github](https://github.com/semuconsulting/ansible_webmin_role)
 * Issue with SSH **(RESOLVED)**
-* * Needed to set rules on both devices for TCP/22, also needed to swap wks01 ssh default from cmd.exe to PS using the following
+* * WKS01 also needs SSH server installed and running
+* * Needed to set rules on both devices for TCP/22 
+* * needed to swap wks01 ssh default from cmd.exe to PS using the following
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/397e310d-6c82-4d8d-9253-0919e2269081)
 
