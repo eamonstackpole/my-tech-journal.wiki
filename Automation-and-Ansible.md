@@ -34,6 +34,9 @@
 ## Issues
 * Issue with DNS **(RESOLVED)**
 * * need to make sure that in netplan config file that the search option is set to the domain. 
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/7904574b-fe93-42c6-8734-66c37769de1b)
+
 * Issue with Semuadmin
 * * github for the role download is gone [Link to Semuadmin github](https://github.com/semuconsulting/ansible_webmin_role)
 * Issue with SSH **(RESOLVED)**
