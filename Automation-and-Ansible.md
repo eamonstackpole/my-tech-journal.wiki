@@ -9,7 +9,9 @@
 * Create a sudo user named deployer with the same password as Controller
 #### Ansbible2
 * Ansible2 is Rocky which is based on Centos, so follow the same guide as above
-### Ansible on Linux
+### Ansible on Controller
+* sudo apt install ansible sshpass python3-paramiko
+### Sudoers file
 
 ### SSH
 
