@@ -49,6 +49,9 @@
 * Issue with Firewall
 * * Default Firewall blocks all ICMP and SSH, even if there were rules implemented. 
 * * Current Solution is not sustainable
+* Issue with Chocolatey
+* * The installation done through ansible didn't open the package file and then threw errors for not seeing choco.exe
+* * Solved through manual installation
 # Commands
 * sudo mkhomedir-helper (user): makes a home directory for the given user
 
