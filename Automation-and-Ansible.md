@@ -12,6 +12,9 @@
 ### Ansible on Controller
 * sudo apt install ansible sshpass python3-paramiko
 ### Sudoers file
+* Create /etc/sudoers.d/sys265 on all linux systems (controller, ansible1, ansible2) and configure the file as such
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/44396e75-ef11-4be0-bbb4-7d2a2a2f40f6)
 
 ### SSH
 
