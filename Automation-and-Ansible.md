@@ -3,6 +3,7 @@
 ### Network Configs
 #### Controller
 * The controller is ubuntu so follow [this guide from earlier](https://github.com/eamonstackpole/my-tech-journal/wiki/Docker#configuring-ubuntu)
+* Create two sudo users deployer and yourname
 #### Ansible1
 
 #### Ansbible2
