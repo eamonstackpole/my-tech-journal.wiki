@@ -2,7 +2,7 @@
 ## Controller & Ansibles
 ### Network Configs
 #### Controller
-
+* The controller is ubuntu so follow [this guide from earlier](https://github.com/eamonstackpole/my-tech-journal/wiki/Docker#configuring-ubuntu)
 #### Ansible1
 
 #### Ansbible2
