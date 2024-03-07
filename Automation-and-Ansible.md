@@ -8,7 +8,7 @@
 * Ansible1 is Centos so use the [following guide](https://github.com/eamonstackpole/my-tech-journal/wiki/Docker#configuring-ubuntu)
 * Create a sudo user named deployer with the same password as Controller
 #### Ansbible2
-
+* Ansible2 is Rocky which is based on Centos, so follow the same guide as above
 ### Ansible on Linux
 
 ### SSH
