@@ -42,7 +42,13 @@
 * Go to Services to see if SSH is running
 * Make sure Windows Update is enabled to download SSH if needed.
 * Go to "manage optional features" to install OpenSSH client and server
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/a4c380af-15d3-4e92-838c-57c9d9b6b6c3)
+
 * Go to "Services" to start OpenSSH server and set it to automatic
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/a7d90572-8b70-4e78-9fba-fb358614a4b7)
+
 #### Configure Firewall
 * On both WKS01 and MGMT01 create inbound and outbound rules that opens TCP on port 22, which is used for SSH
 ### Chocolatey
