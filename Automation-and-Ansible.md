@@ -29,11 +29,11 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/03665a86-5d72-4866-8241-37973dc438a2)
 
-### Creating a Role
-
 ### Ansible-Galaxy & Playbook Installations
-
-
+* ansible-galaxy install (target role) -p /roles  (-p = path) to install the wanted role
+* ansible-galaxy role remove (target role) to remove or uninstall a role. 
+### Ansible Playbook Runs
+* ansible-playbook -i (inventory file) (playbook path) to "play" the playbook
 ## Ansible on Windows
 ### Configure OpenSSH
 * Go to Services to see if SSH is running
