@@ -27,3 +27,4 @@
 * [DNS Solution](https://askubuntu.com/questions/1402116/netplan-dns-nameserver-setting-not-being-applied)
 * [NGinx Role](https://galaxy.ansible.com/ui/standalone/roles/geerlingguy/nginx/)
 * [Change Default](https://learn.microsoft.com/en-us/windows-server/administration/openssh/openssh_server_configuration#configuring-the-default-shell-for-openssh-in-windows)
+* [Powershell Chocolatey](https://docs.chocolatey.org/en-us/choco/setup)
