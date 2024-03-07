@@ -17,7 +17,9 @@
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/44396e75-ef11-4be0-bbb4-7d2a2a2f40f6)
 
 ### SSH
-
+* Generate a RSA keypair with a passphrase using ssh-keygen -t rsa -C "sys265"
+* Share the keys using ssh-copy-id -i (path of key) (target machine)
+* Use ssh-add -t 14400 so you only have to use the passphrase once for the next 4 hours
 
 ## Ansible Use
 ### Creating a Role
