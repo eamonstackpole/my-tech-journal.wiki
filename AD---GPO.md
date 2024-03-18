@@ -2,9 +2,15 @@
 
 ## Creating & Removing OUs
 
+### Creating OU
+* New-ADOrganizationalUnit -Name "Software Deploy" -Path "DC=eamon,DC=local"
+* * -ProtectedFromAccidentalDeletion $False to disable accidental deletion prevention
+
 ### Removing OU
 * Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=eamon,DC=local"
 
+### Moving an Object to an OU
+* Move-ADObject -Identity "CN=eamon.stackpole,OU=Users,DC=eamon,DC=local" -TargetPath "OU=Software Deploy,DC=eamon,DC=local"
 
 
 
@@ -14,3 +20,4 @@
 # Sources
 * https://learn.microsoft.com/en-us/powershell/module/activedirectory/remove-adorganizationalunit?view=windowsserver2022-ps
 * https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-adorganizationalunit?view=windowsserver2022-ps
+* https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adorganizationalunit?view=windowsserver2022-ps
