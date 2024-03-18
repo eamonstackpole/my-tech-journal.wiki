@@ -10,7 +10,7 @@
 * Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=eamon,DC=local"
 
 * If it is accidental deletion protected, you must run the following command first:
-* Get-ADOrganizationalUnit -identity "OU=Test OU,DC=eamon,DC=local" | Set-ADObject -ProtectedFromAccidentalDeletion:$false
+* * Get-ADOrganizationalUnit -identity "OU=Test OU,DC=eamon,DC=local" | Set-ADObject -ProtectedFromAccidentalDeletion:$false
 ### Moving an Object to an OU
 #### Moving a User
 * Move-ADObject -Identity "CN=eamon.stackpole,OU=Users,DC=eamon,DC=local" -TargetPath "OU=Software Deploy,DC=eamon,DC=local"
