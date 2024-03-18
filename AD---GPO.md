@@ -10,8 +10,10 @@
 * Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=eamon,DC=local"
 
 ### Moving an Object to an OU
+#### Moving a User
 * Move-ADObject -Identity "CN=eamon.stackpole,OU=Users,DC=eamon,DC=local" -TargetPath "OU=Software Deploy,DC=eamon,DC=local"
-
+#### Moving a Computer
+* Move-ADObject -Identity "CN=WKS01-eamon,CN=Computers,DC=eamon,DC=local" -TargetPath "OU=Software Deploy,DC=eamon,DC=local"
 
 
 # Notes
