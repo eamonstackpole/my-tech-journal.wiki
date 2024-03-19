@@ -18,6 +18,7 @@
 * Move-ADObject -Identity "CN=WKS01-eamon,CN=Computers,DC=eamon,DC=local" -TargetPath "OU=Software Deploy,DC=eamon,DC=local"
 
 ## Checking Event Logs
+### Finding an Event Log in Powershell
 
 # Notes
 * Get-ADOrganizationalUnit -Filter 'Name -like "*"' | Format-Table Name, DistinguishedName -A
