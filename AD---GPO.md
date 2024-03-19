@@ -17,6 +17,7 @@
 #### Moving a Computer
 * Move-ADObject -Identity "CN=WKS01-eamon,CN=Computers,DC=eamon,DC=local" -TargetPath "OU=Software Deploy,DC=eamon,DC=local"
 
+## Checking Event Logs
 
 # Notes
 * Get-ADOrganizationalUnit -Filter 'Name -like "*"' | Format-Table Name, DistinguishedName -A
