@@ -18,8 +18,9 @@
 * Move-ADObject -Identity "CN=WKS01-eamon,CN=Computers,DC=eamon,DC=local" -TargetPath "OU=Software Deploy,DC=eamon,DC=local"
 
 ## Checking Event Logs
-### Finding an Event Log in Powershell
-
+### Finding an Event Log in Powershell using the EventID
+* Get-EventLog -LogName (category) -InstanceId (code number)
+* * Use Select-Object -Property (Property) to print specific details/properties about the log
 # Notes
 * Get-ADOrganizationalUnit -Filter 'Name -like "*"' | Format-Table Name, DistinguishedName -A
 * * Lists all OUs on the domain
