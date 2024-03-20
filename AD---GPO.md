@@ -13,9 +13,9 @@
 * * Get-ADOrganizationalUnit -identity "OU=Test OU,DC=eamon,DC=local" | Set-ADObject -ProtectedFromAccidentalDeletion:$false
 ### Moving an Object to an OU
 #### Moving a User
-* Move-ADObject -Identity "CN=eamon.stackpole,OU=Users,DC=eamon,DC=local" -TargetPath "OU=Software Deploy,DC=eamon,DC=local"
+* Move-ADObject -Identity "d5f93e63-8da0-4c41-b53a-a69b48bb4d85"  -TargetPath "OU=Software Deploy,DC=eamon,DC=local"
 #### Moving a Computer
-* Move-ADObject -Identity "CN=WKS01-eamon,CN=Computers,DC=eamon,DC=local" -TargetPath "OU=Software Deploy,DC=eamon,DC=local"
+* Move-ADObject -Identity "7b9d3462-de65-42fb-89e9-1408d9475f4f" -TargetPath "OU=Software Deploy,DC=eamon,DC=local"
 
 ## Checking Event Logs
 ### Finding an Event Log in Powershell using the EventID
