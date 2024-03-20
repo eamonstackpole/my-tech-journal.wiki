@@ -24,6 +24,7 @@
 # Notes
 * Get-ADOrganizationalUnit -Filter 'Name -like "*"' | Format-Table Name, DistinguishedName -A
 * * Lists all OUs on the domain
+* Use notepad.exe command to launch notepad to write a .ps1 script
 # Issues
 * Powershell didn't recognize Distinguished names
 * * Solved by using GUIDs
