@@ -47,6 +47,15 @@
   
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/40641c9e-285c-4c4d-9e0d-956819ebef16)
 
+### Namespace Folder Creation
+* Select "New Folder", name it "SYS265", and then add the paths for the two share folders made for DFS1 and DFS2
+* Select Yes for creating a replication group for the folder targets
+* A Replication Group wizard will appear, and make sure that the names and target folders are in the configurations
+* Make the Primary Member of the group DFS1 (Go to Notes to learn more about Primary members)
+* Make it a Full Mesh topology, then complete its creation
+* If done correctly you will see this:
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/fb7d6aa6-9a31-40a6-b651-ff366466732d)
 
 # Notes
 * DFS Replication
