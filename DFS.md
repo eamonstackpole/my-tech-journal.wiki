@@ -45,6 +45,8 @@
 * Go to Edit Settings to Give all users read and write permissions
 * Once Completed it should look like this:
   
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/40641c9e-285c-4c4d-9e0d-956819ebef16)
+
 
 # Notes
 * DFS Replication
