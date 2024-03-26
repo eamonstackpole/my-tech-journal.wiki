@@ -25,7 +25,11 @@
 
 # Server Manager
 ## Roles & Features
-
+* MGMT
+* * Roles: DFS Namespace & DFS Replication
+* * Features: DFS Management Tools (Role Adminstration Tools\File Services Tools)
+* DFS01 & DFS02
+* * Roles: File Server, Storage Services, DFS Replication
 ## Computer Management & Share Creation
 * To enable Computer Management on the Core servers, run the powershell command **Enable-NetFirewallRule -DisplayGroup "Remote Service Management"**
 
