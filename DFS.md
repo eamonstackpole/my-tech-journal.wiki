@@ -39,6 +39,12 @@
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/aef8f4cf-9767-43f8-af5c-ae034558d0a6)
 
 ## DFS Management & Namespace Creation
+* Right click on MGMT and open DFS Management, then right click on DFS Management and select "New Namespace"
+* Choose MGMT as the namespace server
+* Name it "dfsshare" with the path C:\DFSRoots\dfsshare
+* Go to Edit Settings to Give all users read and write permissions
+* Once Completed it should look like this:
+  
 
 # Notes
 * DFS Replication
