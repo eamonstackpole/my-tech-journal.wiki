@@ -31,9 +31,13 @@
 * DFS01 & DFS02
 * * Roles: File Server, Storage Services, DFS Replication
 ## Computer Management & Share Creation
-* To enable Computer Management on the Core servers, run the powershell command **Enable-NetFirewallRule -DisplayGroup "Remote Service Management"**
+* To enable Computer Management on the Core servers, run the powershell command **Enable-NetFirewallRule -DisplayGroup "Remote Service Management"** on both DFS1 & DFS2
+* Then use Computer Management and Create a new Share Folder
+* * Path is C:\dfs#, the name is dfs#, and give admins full access and others are read only
 
-## DFS Management
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/aef8f4cf-9767-43f8-af5c-ae034558d0a6)
+
+## DFS Management & Namespace Creation
 
 # Notes
 * DFS Replication
