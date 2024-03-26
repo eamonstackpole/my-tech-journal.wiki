@@ -1,5 +1,5 @@
-# WIP
-
+# Overview
+* In this lab we learned how to set up Share Folders, Namespaces, and Namespace Folders.
 # Setting up Server Core
 
 ## Sconfig & Joining AD
