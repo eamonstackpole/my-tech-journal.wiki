@@ -2,6 +2,8 @@
 
 # Setting up Server Core
 
+## Sconfig & Joining AD
+
 # Computer Management & Share Creation
 * To enable Computer Management on the Core servers, run the powershell command **Enable-NetFirewallRule -DisplayGroup "Remote Service Management"**
 
