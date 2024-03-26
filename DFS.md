@@ -23,7 +23,10 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/ea5e19a8-4af0-40f3-9c0c-d9eb7c4a906a)
 
-# Computer Management & Share Creation
+# Server Manager
+## Roles & Features
+
+## Computer Management & Share Creation
 * To enable Computer Management on the Core servers, run the powershell command **Enable-NetFirewallRule -DisplayGroup "Remote Service Management"**
 
 ## DFS Management
