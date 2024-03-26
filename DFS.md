@@ -11,7 +11,16 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/2da201f9-9abb-4e38-9c5e-bd3bb65ab9ce)
 
-*
+* Return to the Main Menu using the 4th option
+### Joining AD
+* Enter 1 for the Domain/Workgroup
+* Enter D for Domain
+* Enter the name of the domain (eamon.local)
+* Enter the administrator account to authorize its entry (eamon\eamon.stackpole-adm)
+* Enter the password, then when prompted Change the device name to DFS01-eamon
+* Then restart the machine
+* If you configured it correctly the sconfig page should look like this:
+
 # Computer Management & Share Creation
 * To enable Computer Management on the Core servers, run the powershell command **Enable-NetFirewallRule -DisplayGroup "Remote Service Management"**
 
