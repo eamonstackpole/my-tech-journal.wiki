@@ -49,6 +49,9 @@
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/e97e84e7-a198-4032-a0cf-182622508035)
 
 * Then you can go to a web browser and access the file through it
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/08166aeb-3131-41a1-b1e5-07873cd19a78)
+
 #### CID
 * On the node with the file, go to the three dots and select "Copy CID"
 * Then go to the other node and select "Import" and then "From IPFS"
