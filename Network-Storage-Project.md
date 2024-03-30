@@ -66,11 +66,23 @@
 
 ## Centralization with Pinata
 * You can use the Pinning Service Pinata to centralize your CIDs into one management system rather than managing them on each individual node
+### Account Creation
 * Go to [Pinata](https://www.pinata.cloud/) and create a free account
 * Login and select "I'm not a developer, I'll use the web app", select the free plan, select 'Other" for the questions and select "Build on"
 * The initial page should look something like this:
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/c148f82c-d4ef-4988-be81-5100fbc84e4d)
+
+### Connecting Pinata to the IPFS Nodes
+* To connect your IPFS nodes to the Pinata API, you need to create an API key for the node and allow their IP addresses through
+#### API key
+
+#### IP Addresses
+* In Pinata, go to the "Access Controls" tab under "Developers" and then select "Set IP Address"
+* Enter the IP Address for the device you want to have access to Pinata and then select "Set IP Address"
+* Repeat this process for each node's IP address
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/89980cff-400a-4e6f-80a9-dd2485b59cb0)
 
 ## Reflection
 
