@@ -50,7 +50,12 @@
 
 * Then you can go to a web browser and access the file through it
 #### CID
-* On 
+* On the node with the file, go to the three dots and select "Copy CID"
+* Then go to the other node and select "Import" and then "From IPFS"
+* Through some means copy the CID to the import screen and you may choose a name for the file, if you don't the name will be the CID
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/e1aaa4e6-e83d-43fa-95ac-992b3436af92)
+
 ## Centralization with Pinata
 
 
