@@ -22,7 +22,16 @@
 
 
 ## Uploading and Pinning Files
+* First Create a new text file that you want to upload using notepad.exe for Windows and vi/nano for Linux (**Remember its filepath**)
 
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/9fd0dc42-ce97-483e-a2ad-d1460145c2c9)
+
+### Windows
+* To Upload a File or Folder to IPFS, go to the Files tab and then select Import:
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/63e365ed-4912-499f-9be1-60cda08c7e0a)
+
+* 
 ## Sharing Files 
 
 ## Centralization with Pinata
