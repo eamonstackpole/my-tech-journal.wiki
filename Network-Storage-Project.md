@@ -65,7 +65,12 @@
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/345a8dd9-50eb-4fbf-8fa9-2e7257c85381)
 
 ## Centralization with Pinata
+* You can use the Pinning Service Pinata to centralize your CIDs into one management system rather than managing them on each individual node
+* Go to [Pinata](https://www.pinata.cloud/) and create a free account
+* Login and select "I'm not a developer, I'll use the web app", select the free plan, select 'Other" for the questions and select "Build on"
+* The initial page should look something like this:
 
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/c148f82c-d4ef-4988-be81-5100fbc84e4d)
 
 ## Reflection
 
