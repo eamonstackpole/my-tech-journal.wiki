@@ -101,6 +101,15 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/fb7f2710-844a-4e15-a910-b6a0cc130cb2)
 
+* Now if you go back to the file you created, go to the three dots and select "Set Pinning", you should now see Pinata as an option :
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/74082be2-95a1-4962-aec2-2e6d395200c8)
+
+* Now if you check Pinata, you should see the File there along with the Log of the Pinning Process at the bottom
+
+
+
+* **Note:** the file may be pinned without a name or the name becomes the CID, I would recommend changing the name to the file name
 ## Reflection
 
 ## Sources
