@@ -76,6 +76,12 @@
 ### Connecting Pinata to the IPFS Nodes
 * To connect your IPFS nodes to the Pinata API, you need to create an API key for the node and allow their IP addresses through
 #### API key
+* In Pinata, go to 'API keys" tab under "Developers" and then select "New Key"
+* Create an admin key with unlimited uses, name it "SYS265", then generate the key
+* A window will pop up with an API key, API Secret, and Secret Access Token (JWT) **MAKE SURE TO TAKE NOTE OF THE INFORMATION AND COPY THE SECRET TOKEN BEFORE CLOSING THAT TAB, IT ONLY APPEARS ONCE PER KEY CREATION**
+* You should now see the key in your API keys tab:
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/46d3fcd4-c4ab-4bd9-ac9c-ac5d55c13640)
 
 #### IP Addresses
 * In Pinata, go to the "Access Controls" tab under "Developers" and then select "Set IP Address"
