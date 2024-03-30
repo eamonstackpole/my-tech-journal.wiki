@@ -35,6 +35,11 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/5ce8083c-4cc2-4607-89b7-1ed449763789)
 
+* Once the file has been uploaded, click on the three dots and select "Set Pinning" and choose to Pin it on the local node then hit "Apply":
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/9cd5c5a5-016b-4e98-809d-19550dca852d)
+
+
 ## Sharing Files 
 
 ## Centralization with Pinata
