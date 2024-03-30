@@ -31,7 +31,10 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/63e365ed-4912-499f-9be1-60cda08c7e0a)
 
-* 
+* Go to the File Path of the file you just created and then select open:
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/5ce8083c-4cc2-4607-89b7-1ed449763789)
+
 ## Sharing Files 
 
 ## Centralization with Pinata
