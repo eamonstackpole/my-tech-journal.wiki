@@ -41,7 +41,11 @@
 
 
 ## Sharing Files 
+### Windows
+* There are two ways to share a file: One is through a link and the other its content identifiers (CID)
+#### Link
 
+#### CID
 ## Centralization with Pinata
 
 
