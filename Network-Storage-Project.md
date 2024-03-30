@@ -109,6 +109,17 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/26cb4aca-9974-4d8c-bfb2-68c65b7dddbd)
 
+### Automatic Updates
+* You can configure the Pinata Pinning Service on IPFS to automatically update Pinata on all the pinned files located on that node
+* Go to Settings and go to "Pinning Services"
+* Find Pinata and go to the three dots, then select "Enable Auto Upload"
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/79103fb3-02e9-4898-9df1-207a499d9cfb)
+
+* Once completed it will look like this
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/7bb999b1-7243-4b27-99c8-b0ea184647c2)
+
 
 ## Reflection
 
