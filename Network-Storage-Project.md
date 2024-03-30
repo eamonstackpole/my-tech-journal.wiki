@@ -56,6 +56,14 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/e1aaa4e6-e83d-43fa-95ac-992b3436af92)
 
+* Import the File and you should see it in the files section:
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/f96445bb-6e05-40a1-a34e-62bf0aa257f2)
+
+* You can now go to the three dots and select "Download" to download the file and view its contents
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/345a8dd9-50eb-4fbf-8fa9-2e7257c85381)
+
 ## Centralization with Pinata
 
 
