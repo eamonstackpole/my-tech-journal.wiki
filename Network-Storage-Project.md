@@ -120,6 +120,8 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/7bb999b1-7243-4b27-99c8-b0ea184647c2)
 
+* Create a new file and upload it to IPFS and it should automatically be pinned at Pinata
+* The File will be named "policy/..." so I would recommend changing the name afterwards 
 
 ## Reflection
 
