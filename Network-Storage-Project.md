@@ -90,6 +90,13 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/89980cff-400a-4e6f-80a9-dd2485b59cb0)
 
+#### Connecting them together
+* Now go to the IPFS node and go to "Settings" and find "Pinning Services"
+* Select "Add Service" and then choose Pinata
+* Paste the Secret Access Token from earlier and then select "Save"
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/aebf1e08-34c2-4e57-8d01-0287b51f0bb4)
+
 ## Reflection
 
 ## Sources
