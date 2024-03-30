@@ -107,6 +107,8 @@
 
 * Now if you check Pinata, you should see the File there along with the Log of the Pinning Process at the bottom
 
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/26cb4aca-9974-4d8c-bfb2-68c65b7dddbd)
+
 
 ## Reflection
 
