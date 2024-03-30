@@ -97,6 +97,10 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/aebf1e08-34c2-4e57-8d01-0287b51f0bb4)
 
+* It should now be listed under Pinning Services
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/fb7f2710-844a-4e15-a910-b6a0cc130cb2)
+
 ## Reflection
 
 ## Sources
