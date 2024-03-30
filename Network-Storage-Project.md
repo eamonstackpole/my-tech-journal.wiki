@@ -44,8 +44,13 @@
 ### Windows
 * There are two ways to share a file: One is through a link and the other its content identifiers (CID)
 #### Link
+* Go to the three dots and select "Share Link", then copy the URL given
 
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/e97e84e7-a198-4032-a0cf-182622508035)
+
+* Then you can go to a web browser and access the file through it
 #### CID
+* On 
 ## Centralization with Pinata
 
 
