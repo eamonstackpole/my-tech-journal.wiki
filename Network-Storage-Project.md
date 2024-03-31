@@ -128,6 +128,14 @@
 
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/26c707af-742e-49be-aeb7-751b722913fd)
 
+## Test Script
+* After configuring IPFS, do the following:
+* * Create a folder on one of the devices named SYS265
+* * Insert an Image file and text file into the folder
+* * Upload the folder to its IPFS Node
+* * Copy the CID of the folder and use it to acquire the folder on the other node
+* * Download from the other node and check the files
+* * Check Pinata for the Automatically uploaded folder and download it as well, checking the contents
 
 ## Reflection
 
