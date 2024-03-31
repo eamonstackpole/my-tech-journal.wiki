@@ -134,7 +134,7 @@
 * * Insert an Image file and text file into the folder
 * * Upload the folder to its IPFS Node
 * * Copy the CID of the folder and use it to acquire the folder on the other node
-* * Download from the other node and check the files
+* * Download from the other node, extract the download file, and check the folder and files within
 * * Check Pinata for the Automatically uploaded folder and download it as well, checking the contents
 
 ## Reflection
