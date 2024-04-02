@@ -28,7 +28,30 @@
 
 * * Then Finally Install the program
 ### Linux (Ubuntu)
-* 
+* Go to [IPFS Kubo download page](https://docs.ipfs.tech/install/command-line/)
+* First grab the latest wget package:
+* * The one used in the Installation demo was `wget https://dist.ipfs.tech/kubo/v0.27.0/kubo_v0.27.0_linux-amd64.tar.gz`
+* With the file downloaded to the system it should look something like this:
+
+<img width="821" alt="image" src="https://github.com/dpzrz/SYS-265/assets/112894794/3393d54f-61e9-4af7-ae9e-159a2e60ee05">
+
+* To unzip the file you can use the tar command: `tar -xvzf kubo_v0.27.0_linux-amd64.tar.gz`
+* After this is done a folder titled `kubo` should be extracted and you must then `cd` into tthat folder.
+* You'll have to run the install script once inside the kubo directory. This command is `sudo bash install.sh`:
+
+<img width="821" alt="image" src="https://github.com/dpzrz/SYS-265/assets/112894794/796c0163-3eeb-44e9-94a5-1885f45e4a35">
+
+* You can check version number by executing the command `ipfs --version` inside the kubo directory.
+* To initialize the server you have to run two commands `ipfs init`, this command will generate the RSA keys adn perform other validation. The output of this command wll look something like this:
+```
+> initializing ipfs node at /Users/diego/.ipfs
+> generating 2048-bit RSA keypair...done
+> peer identity: Qmcpo2iLBikrdf1d6QU6vXuNb6P7hwrbNPW9kLAH8eG67z
+> to get started, enter:
+>
+>   ipfs cat /ipfs/QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG/readme
+```
+* Once this is done you can run the daemon in the kubo directory by executing `ipfs daemon`. This will start youre IPFS server and provide you with running logs and detailed info.
 
 ## Uploading and Pinning Files
 * First Create a new text file that you want to upload using notepad.exe for Windows and vi/nano for Linux (**Remember its filepath**)
