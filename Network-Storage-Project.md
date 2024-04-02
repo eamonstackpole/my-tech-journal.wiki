@@ -19,8 +19,8 @@
 ![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/2548253c-3632-4db0-bc22-5e53e2f17d45)
 
 * * Then Finally Install the program
-### Linux
-
+### Linux (Ubuntu)
+* 
 
 ## Uploading and Pinning Files
 * First Create a new text file that you want to upload using notepad.exe for Windows and vi/nano for Linux (**Remember its filepath**)
