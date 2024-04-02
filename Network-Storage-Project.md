@@ -6,8 +6,12 @@
 ## Networking
 * We will be using the follow machines:
 * * MGMT01-name (10.0.5.10)
-* * WKS-name (10.0.5.100)
-* * Docker-name (10.0.5.12)
+* * WKS01-name (10.0.5.100)
+* * Docker01-name (10.0.5.12)
+### Topology
+
+![image](https://github.com/eamonstackpole/my-tech-journal/assets/113706361/1e079388-2b6f-4858-b1f8-c58b9909fd68)
+
 
 ## Download IPFS
 ### Windows
