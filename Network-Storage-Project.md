@@ -4,7 +4,10 @@
 * IPFS (InterPlanetary File System) is a decentralized protocol designed to create a peer-to-peer method of storing and sharing hypermedia in a distributed file system.
 * It aims to make the web faster, safer, and more open by replacing the traditional client-server model with a distributed one.
 ## Networking
-
+* We will be using the follow machines:
+* * MGMT01-name (10.0.5.10)
+* * WKS-name (10.0.5.100)
+* * Docker-name (10.0.5.12)
 
 ## Download IPFS
 ### Windows
