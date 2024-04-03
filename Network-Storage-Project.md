@@ -170,6 +170,6 @@
 * * Check Pinata for the Automatically uploaded folder
 
 ## Reflection
-* This project 
+* This project was a great experience to me. I learned a lot about IPFS, IPFS cluster, and Peer-to-Peer file sharing. Although we couldn't get IPFS cluster to work, I got a better understanding of how the swarm works and the configuration of IPFS cluster. The Windows IPFS was nice to use taught me about CIDs. The Pinata service took some time to set up, but through it I learned about APIs and gateways. 
 ## Sources
 * [IPFS Documentation](https://docs.ipfs.tech/install/)
