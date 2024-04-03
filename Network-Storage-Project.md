@@ -170,6 +170,6 @@
 * * Check Pinata for the Automatically uploaded folder
 
 ## Reflection
-
+* This project 
 ## Sources
 * [IPFS Documentation](https://docs.ipfs.tech/install/)
