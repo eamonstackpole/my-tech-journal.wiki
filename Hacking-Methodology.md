@@ -2,3 +2,4 @@
 * [[Cross Site Scripting (XSS)]]
 * [[Cross Site Request Forgery (CSRF)]]
 * [[Server Side Request Forgery (SSRF)]]
+* [[Insecure Direct Object Reference (IDOR)]] 
