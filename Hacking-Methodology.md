@@ -4,3 +4,4 @@
 * [[Server Side Request Forgery (SSRF)]]
 * [[Insecure Direct Object Reference (IDOR)]] 
 * [[SQL Injection]]
+* [[Access Controls]]
