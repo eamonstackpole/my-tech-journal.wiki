@@ -5,7 +5,7 @@
 * #erase startup-config
 * #reload (say no to changes!)
 ## Configure Hostname
-* (config)# hostname "hostname"
+* (config)# hostname (hostname)
 ## Disable DNS lookup
 
 ## Configure Passwords
