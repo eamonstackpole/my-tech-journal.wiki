@@ -9,6 +9,8 @@
 
 ## Configure Passwords
 
-###
+### Privileged EXEC mode
+
+### console & VTY connections
 
 ## Banners
