@@ -24,3 +24,6 @@
 * (config-line)# exit
 ## Banners
 * (config)# banner motd &
+
+## Saving the Configuration
+* #copy running-config startup-config
