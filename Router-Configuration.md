@@ -7,7 +7,7 @@
 ## Configure Hostname
 * (config)# hostname (hostname)
 ## Disable DNS lookup
-* (config)# no ip-domain lookup
+* (config)# no ip domain-lookup
 ## Configure Passwords
 ### Privileged EXEC mode
 * (config)# enable secret (password)
