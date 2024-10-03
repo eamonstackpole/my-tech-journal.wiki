@@ -3,7 +3,7 @@
 
 ## Erase Current Configuration
 * #erase startup-config
-
+* #reload (say no to changes!)
 ## Configure Hostname
 
 ## Disable DNS lookup
