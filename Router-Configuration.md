@@ -2,6 +2,7 @@
 
 
 ## Erase Current Configuration
+* erase startup-config
 
 ## Configure Hostname
 
