@@ -1,6 +1,7 @@
 # Authentication
 
+## Cookie & Session Hijacking
 
-## Cookie Hijacking
+## SQL Injection to Bypass Authentication
 
 ## Cross Site Request Forgery (CSRF)
