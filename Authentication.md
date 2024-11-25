@@ -6,3 +6,4 @@
 
 ## Cross Site Request Forgery (CSRF)
 
+## Insecure Direct Object Reference (IDOR)
