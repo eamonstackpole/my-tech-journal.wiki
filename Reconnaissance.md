@@ -4,5 +4,5 @@
 * Spidering via OWASP
 
 ## Testing App Functionality
-* Login to WebApp
+* Login to Web App
 * Testing all functionalities
