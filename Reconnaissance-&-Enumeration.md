@@ -10,6 +10,8 @@
 
 ## Examine robots.txt
 
+## Examine sitemaps.xml
+
 ## Examine HTTP Headers
 
 ## Testing App Functionality
