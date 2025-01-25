@@ -1,6 +1,7 @@
 # Routing and DMZ
 # Configuration
-## Rw01
+## Rw01 (xubuntu)
+* SEC350-WAN
 
 ## Fw01
 
