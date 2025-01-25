@@ -1,0 +1,4 @@
+# syslog
+## Introduction
+
+## Configuration
