@@ -1,7 +1,7 @@
 # Routing and DMZ
 # Configuration
 ## Rw01 (xubuntu)
-* SEC350-WAN
+* Set Network Adapter to SEC350-WAN
 
 ## Fw01
 
