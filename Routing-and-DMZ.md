@@ -1,7 +1,6 @@
 # Routing and DMZ
-* 
+* In this lab we configured the 
 # Configuration
-*
 ## Rw01
 
 ## Fw01
