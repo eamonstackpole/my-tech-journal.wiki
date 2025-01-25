@@ -5,7 +5,7 @@
 * Set Network Adapter to SEC350-WAN
 * Use ``nmtui`` Network Manager to give the following network configurations
 
-![image](https://github.com/user-attachments/assets/77c04ec2-71c5-4fdc-ac76-505dbd49075e)
+![image](https://github.com/user-attachments/assets/98dac5fc-315c-41bb-bd5f-c12792396359)
 
 ### User Accounts
 * Change the default passwords of the default accounts using the ``passwd`` command
