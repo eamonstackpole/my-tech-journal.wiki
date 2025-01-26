@@ -24,11 +24,17 @@
 * ``show interfaces`` - Prints all the current interfaces on the device
 * ``delete interfaces ethernet eth# address dhcp`` - Deletes DHCP on the given Ethernet Interface
 * ``set interfaces ethernet [eth#] description [description]`` - Sets the description for the given Ethernet Interface
-* ``set interfaces ethernet [eth#] address [IPADDRESS/MASK]`` - Sets the IP address and subnet mask for the given Ethernet Interface
+* ``set interfaces ethernet [eth#] address [ip-address/mask]`` - Sets the IP address and subnet mask for the given Ethernet Interface
+### Routing
+* ``set protocols static route [ip-address/mask] next-hop [hop-ip-address]`` - Creates a static route for all traffic from [ip-address] to be forwarded to [hop-ip-address]
+* * 0.0.0.0/0 - Used to indicate all traffic
 ### NAT
-
+* ``set nat source rule 10 description "[Description]"`` - Changes the description for the NAT rule 10 (Address Forwarding)
+* ``set nat source rule 10 outbound-interface [interface]`` - Assigns the given interface to translate the NAT addresses for traffic going out the network
+* ``set nat source rule 10 source address [network-address/mask]`` - Assigns the given network address to be translated via the NAT rule
+* ``set nat source rule 10 translation address masquerade`` - Sets the NAT to masquerade, which hides the private IP addresses from the public
 ### DNS
-
+* ``set system name-server [dns-ip-address] - Sets the default DNS server for the device to be [dns-ip-address].
 
 # Sources
 * https://vyos.io/
