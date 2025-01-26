@@ -15,7 +15,9 @@
 ### Hostname
 * Use the ``hostnamectl set-hostname Rw01-eamon`` to change the hostname to "Rw01-eamon"
 ## Fw01
+### Networking
 
+### ?
 ## Web01
 
 ## Log01
