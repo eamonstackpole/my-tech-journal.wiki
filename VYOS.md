@@ -21,10 +21,14 @@
 * ``set system login user [username] authentication plaintext-password [password]`` - changes the password for the user named [username] to [password]
 * ``set system login user [username] disable`` - Locks the account named [username]
 ### Address & Interfaces
-
+* ``show interfaces`` - Prints all the current interfaces on the device
+* ``delete interfaces ethernet eth# address dhcp`` - Deletes DHCP on the given Ethernet Interface
+* ``set interfaces ethernet [eth#] description [description]`` - Sets the description for the given Ethernet Interface
+* ``set interfaces ethernet [eth#] address [IPADDRESS/MASK]`` - Sets the IP address and subnet mask for the given Ethernet Interface
 ### NAT
 
-### 
+### DNS
+
 
 # Sources
 * https://vyos.io/
