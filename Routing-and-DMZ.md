@@ -73,10 +73,18 @@
 ## Log01 (CentOS)
 ### Networking
 * Set Network Adapter to SEC-350-DMZ-eamon.stackpole (for now)
+* Use ``nmtui`` Network Manager to give the following network configurations
+
+![image](https://github.com/user-attachments/assets/268fdb24-081b-4700-b384-fbe0db79b8e0)
+
+* Use ``nmtui`` to also change the hostname of the device to "Log01-eamon"
+
 ### User Accounts
+* Change the default passwords of the default accounts using the ``passwd`` command
+* Use the ``adduser eamon`` to create a new user account named "eamon"
+* * use the ``usermod -aG wheel eamon`` command to give the user account sudo permissions
 
-
-
+### Configuring HTTPD
 
 
 # Sources
