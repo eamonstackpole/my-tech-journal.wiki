@@ -40,6 +40,7 @@
 
 #### Routing
 * Use the ``set protocols static route 0.0.0.0/0 next-hop 10.0.17.2`` configuration to set the default gateway to the Firewall
+* * 0.0.0.0/0 indicates all traffic
 * Use the ``set system name-server 10.0.17.2`` to set the default DNS server to the Firewall
 
 ## Web01
