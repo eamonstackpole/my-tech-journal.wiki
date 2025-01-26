@@ -10,7 +10,7 @@
 
 ### User Accounts
 * Change the default passwords of the default accounts using the ``passwd`` command
-* Use the ``adduser`` to create a new user account
+* Use the ``adduser eamon`` to create a new user account named "eamon"
 * * use the ``usermod -aG sudo eamon`` command to give the user account sudo permissions
 ### Hostname
 * Use the ``hostnamectl set-hostname Rw01-eamon`` to change the hostname to "Rw01-eamon"
@@ -54,7 +54,9 @@
 
 * Use ``nmtui`` to also change the hostname of the device to "Web01-eamon"
 ### User Accounts
-
+* Change the default passwords of the default accounts using the ``passwd`` command
+* Use the ``adduser eamon`` to create a new user account named "eamon"
+* * use the ``usermod -aG wheel eamon`` command to give the user account sudo permissions
 ### Configuration
 
 ## Log01
