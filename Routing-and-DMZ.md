@@ -6,7 +6,7 @@
 * Use ``nmtui`` Network Manager to give the following network configurations
 
 ![image](https://github.com/user-attachments/assets/98dac5fc-315c-41bb-bd5f-c12792396359)
-* (This makes the firewall WAN interface (10.0.17.2) the default gateway and DNS for Rw01)
+* (This makes the firewall (10.0.17.2) the default gateway and DNS for Rw01)
 
 ### User Accounts
 * Change the default passwords of the default accounts using the ``passwd`` command
@@ -21,7 +21,25 @@
 * * Network Adapter 2: DMZ
 * * Network Adapter 3: LAN
 ### Configuration
+* **Note:** all the following configurations  need to be commited & saved. Check [[vyos]] for more information.
+#### Hostname
+* Use the ``set system host-name fw1-eamon`` configuration to set the hostname to "fw1-eamon"
+#### Interface Configuration
+* Use the ``show interfaces`` command and note each of the interface names, matching them to Network Adapters we configured earlier
+* Use the ``delete interfaces ethernet eth# address dhcp`` configuration if any of the interfaces have DHCP enabled
+* Use the ``set interfaces ethernet eth# description (description)`` configuration to label the interface with its corresponding Network:
+* * ``set interfaces ethernet eth0 description SEC350-WAN``
+* * ``set interfaces ethernet eth1 description EAMON-DMZ``
+* * ``set interfaces ethernet eth2 description EAMON-LAN``
+* Use the ``set interfaces ethernet ethX address IPADDRESS/MASK`` configuration to assign IP addresses and subnet masks to the interfaces:
+* * ``set interfaces ethernet eth0 address 10.0.17.125/24``
+* * ``set interfaces ethernet eth1 address 172.16.50.2/29``
+* * ``set interfaces ethernet eth2 address 172.16.150.2/24``
 
+![image](https://github.com/user-attachments/assets/36721988-72ce-4d8f-a7e5-63f92799cdab)
+
+* Use the ``set protocols static route 0.0.0.0/0 next-hop 10.0.17.2`` configuration to set the default gateway to the Firewall
+* Use the ``set system name-server 10.0.17.2`` to set the default DNS server to the Fifewall
 ## Web01
 
 ## Log01
