@@ -6,6 +6,7 @@
 * Use ``nmtui`` Network Manager to give the following network configurations
 
 ![image](https://github.com/user-attachments/assets/98dac5fc-315c-41bb-bd5f-c12792396359)
+* (This makes the firewall WAN interface (10.0.17.2) the default gateway and DNS for Rw01)
 
 ### User Accounts
 * Change the default passwords of the default accounts using the ``passwd`` command
