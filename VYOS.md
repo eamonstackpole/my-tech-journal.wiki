@@ -35,7 +35,7 @@
 * ``set nat source rule 10 source address [network-address/mask]`` - Assigns the given network address to be translated via the NAT rule
 * ``set nat source rule 10 translation address masquerade`` - Sets the NAT to masquerade, which hides the private IP addresses from the public
 ### DNS
-* ``set system name-server [dns-ip-address] - Sets the default DNS server for the device to be [dns-ip-address].
+* ``set system name-server [dns-ip-address]`` - Sets the default DNS server for the device to be [dns-ip-address].
 #### Forwarding
 * * ``set service dns forwarding listen-address [ip-address]`` - Assigns the given ip address as the DNS forwarder/listener
 * * ``set service dns forwarding allow-from [network-address/mask]`` - Allows the given network address to perform recursive DNS
