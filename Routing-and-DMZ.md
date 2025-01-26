@@ -50,6 +50,7 @@
 
 ![image](https://github.com/user-attachments/assets/55e60a92-c9c9-4ac1-b5ff-c12a7d16399b)
 
+* (This makes the DMZ firewall interface (172.16.50.2) the default gateway and DNS for Web01)
 ### User Accounts
 
 ### Configuration
