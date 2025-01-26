@@ -9,6 +9,10 @@
 * (This makes the firewall (10.0.17.2) the default gateway and DNS for Rw01)
 
 * To Allow the device to connect to Web01, a static route must be added:
+* * Go to the Network Tab and select "Edit Connections"
+* * Select the Interface and click on the settings button on the bottom left
+* * Go to "IPv4 Settings" and select "Routes"
+* * Configure similar to below:
 
 ![image](https://github.com/user-attachments/assets/1c2cc56a-03db-4805-9df0-0a711a741a93)
 
