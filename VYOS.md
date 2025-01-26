@@ -6,8 +6,12 @@
 * Username: vyos
 * Password: vyos
 ## Commands
+* The command line structure is very similar to the CLI found in Cisco. 
 ### Configure, Commit, Save, Exit
-*
+* To make any changes to the system, the ``configure`` command must be used to enter the configure terminal.
+* After the configuration has been made, the ``commit`` command must be used to make the change for the current running configuration
+* To make the configuration change permanent and on boot, the ``save`` command must be used. 
+* Finally, once all configurations are complete, use the ``exit`` command to leave the configure terminal.
 
 
 
