@@ -16,7 +16,10 @@
 * Use the ``hostnamectl set-hostname Rw01-eamon`` to change the hostname to "Rw01-eamon"
 ## Fw01
 ### Networking
-
+* Configure to have three Network Adapters
+* * Network Adapter 1: WAN
+* * Network Adapter 2: DMZ
+* * Network Adapter 3: LAN
 ### ?
 ## Web01
 
