@@ -76,6 +76,9 @@
 * * ``firewall-cmd --permanent --add-service=http``/``firewall-cmd --permanent --add-service=https`` - Allows the HTTP/HTTPS services
 * * ``firewall-cmd --permanent --add-port=80/tcp``/``firewall-cmd --permanent --add-port=443/tcp`` - Allows the default ports for HTTP/HTTPS (80/443)
 * * ``firewall-cmd --reload`` - saves the changes
+### Configuring syslog
+
+
 
 ## Log01 (CentOS)
 ### Networking
@@ -90,7 +93,7 @@
 * Change the default passwords of the default accounts using the ``passwd`` command
 * Use the ``adduser eamon`` to create a new user account named "eamon"
 * * use the ``usermod -aG wheel eamon`` command to give the user account sudo permissions
-
+### Configuring syslog
 
 
 
