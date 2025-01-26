@@ -1,6 +1,6 @@
 # syslog
 ## Introduction
-
+* syslog is the standard logging system for unix-like systems. 
 ## Configuration
 ### Server
 * Configure the local Firewall to allow for syslog traffic
