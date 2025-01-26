@@ -17,8 +17,9 @@
 ### Hostname
 * ``set system host-name [name]`` - Changes the hostname of the device to [name]
 ### User Accounts
+* ``set system login user [username]`` - creates a new user account with the name [username]
 * ``set system login user [username] authentication plaintext-password [password]`` - changes the password for the user named [username] to [password]
-* * Be careful as the password will be saved in the configuration in plaintext
+* ``set system login user [username] disable`` - Locks the account named [username]
 ### Address & Interfaces
 
 ### NAT
