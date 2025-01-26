@@ -56,9 +56,9 @@
 #### NAT Forwarding
 * Use the following Configurations to allow for NAT Forwarding:
 * * ``set nat source rule 10 description "NAT FROM DMZ to WAN"`` - Creates the description for the NAT rule
-* * ``set nat source rule 10 outbound-interface eth0`` - 
-* * ``set nat source rule 10 source address 172.16.50.0/29`` -
-* * ``set nat source rule 10 translation address masquerade`` -
+* * ``set nat source rule 10 outbound-interface eth0`` - Assigns the eth0 interface to translate the NAT addresses for traffic going out the network
+* * ``set nat source rule 10 source address 172.16.50.0/29`` - Assigns the DMZ network to be translated via the NAT rule
+* * ``set nat source rule 10 translation address masquerade`` - Sets the NAT to masquerade, which hides the private IP addresses from the public
 #### DNS Forwarding
 * Use the following Configurations to allow for DNS Forwarding:
 * * ``set service dns forwarding listen-address 172.16.50.2`` -
