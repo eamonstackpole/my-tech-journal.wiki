@@ -29,13 +29,17 @@
 * ``set protocols static route [ip-address/mask] next-hop [hop-ip-address]`` - Creates a static route for all traffic from [ip-address] to be forwarded to [hop-ip-address]
 * * 0.0.0.0/0 - Used to indicate all traffic
 ### NAT
+#### Forwarding
 * ``set nat source rule 10 description "[Description]"`` - Changes the description for the NAT rule 10 (Address Forwarding)
 * ``set nat source rule 10 outbound-interface [interface]`` - Assigns the given interface to translate the NAT addresses for traffic going out the network
 * ``set nat source rule 10 source address [network-address/mask]`` - Assigns the given network address to be translated via the NAT rule
 * ``set nat source rule 10 translation address masquerade`` - Sets the NAT to masquerade, which hides the private IP addresses from the public
 ### DNS
 * ``set system name-server [dns-ip-address] - Sets the default DNS server for the device to be [dns-ip-address].
-
+#### Forwarding
+* * ``set service dns forwarding listen-address 172.16.50.2`` -
+* * ``set service dns forwarding allow-from 172.16.50.0/29`` -
+* * ``set service dns forwarding system`` -
 # Sources
 * https://vyos.io/
 * https://en.wikipedia.org/wiki/VyOS
