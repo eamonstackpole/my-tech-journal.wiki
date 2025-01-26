@@ -17,7 +17,8 @@
 ### Hostname
 * ``set system host-name [name]`` - Changes the hostname of the device to [name]
 ### User Accounts
-
+* ``set system login user [username] authentication plaintext-password [password]`` - changes the password for the user named [username] to [password]
+* * Be careful as the password will be saved in the configuration in plaintext
 ### Address & Interfaces
 
 ### NAT
@@ -28,3 +29,4 @@
 * https://vyos.io/
 * https://en.wikipedia.org/wiki/VyOS
 * https://support.vyos.io/support/solutions/articles/103000096301-set-change-the-password-of-a-user
+* https://docs.vyos.io/en/latest/configuration/system/login.html
