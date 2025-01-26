@@ -37,8 +37,8 @@
 ### DNS
 * ``set system name-server [dns-ip-address] - Sets the default DNS server for the device to be [dns-ip-address].
 #### Forwarding
-* * ``set service dns forwarding listen-address 172.16.50.2`` -
-* * ``set service dns forwarding allow-from 172.16.50.0/29`` -
+* * ``set service dns forwarding listen-address [ip-address]`` -
+* * ``set service dns forwarding allow-from [network-address/mask]`` -
 * * ``set service dns forwarding system`` -
 # Sources
 * https://vyos.io/
