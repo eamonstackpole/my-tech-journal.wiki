@@ -45,3 +45,4 @@
 * https://en.wikipedia.org/wiki/VyOS
 * https://support.vyos.io/support/solutions/articles/103000096301-set-change-the-password-of-a-user
 * https://docs.vyos.io/en/latest/configuration/system/login.html
+* https://docs.vyos.io/en/latest/configuration/service/dns.html
