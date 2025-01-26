@@ -104,6 +104,16 @@
 * Use the ``adduser eamon`` to create a new user account named "eamon"
 * * use the ``usermod -aG wheel eamon`` command to give the user account sudo permissions
 ### Configuring syslog
+* Configure the local Firewall to allow for syslog traffic
+* * ``firewall-cmd --permanent --add-port=514/tcp`` and ``firewall-cmd --permanent --add-port=514/udp`` - Allows the ports used for syslog traffic
+* Use ``vi /etc/rsyslog.conf`` to enable TCP & UDP syslog reception:
+
+![image](https://github.com/user-attachments/assets/f7b8f9b9-9ce5-4a83-954b-33d8895d937e)
+
+* Use the ``systemctl restart syslog`` command to restart the service
+* Use the ``netstat -tupan | grep 514`` command to make sure that the ports are properly listening: 
+
+![image](https://github.com/user-attachments/assets/3a1b5544-2d55-4819-8f75-95a7c5100de1)
 
 
 
