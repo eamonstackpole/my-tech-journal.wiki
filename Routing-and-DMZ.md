@@ -46,7 +46,8 @@
 ## Web01 (Rocky)
 ### Networking
 * Set Network Adapter to SEC-350-DMZ-eamon.stackpole
-* 
+### User Accounts
+
 ### Configuration
 
 ## Log01
