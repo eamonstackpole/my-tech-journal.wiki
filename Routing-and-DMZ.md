@@ -43,6 +43,18 @@
 * * 0.0.0.0/0 indicates all traffic
 * Use the ``set system name-server 10.0.17.2`` to set the default DNS server to the Firewall
 
+#### NAT Forwarding
+* Use the following Configurations to allow for NAT Forwarding:
+* * ``set nat source rule 10 description "NAT FROM DMZ to WAN"`` - Creates the description for the NAT rule
+* * ``set nat source rule 10 outbound-interface eth0`` - 
+* * ``set nat source rule 10 source address 172.16.50.0/29`` -
+* * ``set nat source rule 10 translation address masquerade`` -
+#### DNS Forwarding
+* Use the following Configurations to allow for DNS Forwarding:
+* * set service dns forwarding listen-address 172.16.50.2 -
+* * set service dns forwarding allow-from 172.16.50.0/29 -
+* * set service dns forwarding system -
+
 ## Web01 (Rocky)
 ### Networking
 * Set Network Adapter to SEC-350-DMZ-eamon.stackpole
