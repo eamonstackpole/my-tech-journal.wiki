@@ -20,7 +20,8 @@
 * * Network Adapter 1: WAN
 * * Network Adapter 2: DMZ
 * * Network Adapter 3: LAN
-### ?
+### Configuration
+
 ## Web01
 
 ## Log01
