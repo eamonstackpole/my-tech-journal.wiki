@@ -69,9 +69,11 @@
 * Change the default passwords of the default accounts using the ``passwd`` command
 * Use the ``adduser eamon`` to create a new user account named "eamon"
 * * use the ``usermod -aG wheel eamon`` command to give the user account sudo permissions
-### Configuration
 
-## Log01
+## Log01 (CentOS)
+### Networking
+* Set Network Adapter to SEC-350-DMZ-eamon.stackpole (for now)
+### User Accounts
 
 
 
