@@ -4,3 +4,5 @@
 ## Configuration
 
 ## Commands
+### Configure, Commit, Save, Exit
+* 
