@@ -61,9 +61,9 @@
 * * ``set nat source rule 10 translation address masquerade`` -
 #### DNS Forwarding
 * Use the following Configurations to allow for DNS Forwarding:
-* * set service dns forwarding listen-address 172.16.50.2 -
-* * set service dns forwarding allow-from 172.16.50.0/29 -
-* * set service dns forwarding system -
+* * ``set service dns forwarding listen-address 172.16.50.2`` -
+* * ``set service dns forwarding allow-from 172.16.50.0/29`` -
+* * ``set service dns forwarding system`` -
 
 ## Web01 (Rocky)
 ### Networking
