@@ -87,7 +87,13 @@
 * * ``firewall-cmd --permanent --add-port=80/tcp``/``firewall-cmd --permanent --add-port=443/tcp`` - Allows the default ports for HTTP/HTTPS (80/443)
 * * ``firewall-cmd --reload`` - saves the changes
 ### Configuring syslog
-
+* Use the ``yum install syslog`` command to install syslog
+* Use the ``vi /etc/rsyslog.d/sec350.conf`` command to create a new configuration file named "sec350.conf" 
+* Enter the line ``user.notice @172.16.50.5`` and save the file
+* * user= syslog facility
+* * notice = syslog priority
+* * @ = UDP, @@ = TCP
+* * Remote Syslog Server Address
 
 
 ## Log01 (CentOS)
