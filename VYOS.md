@@ -14,6 +14,8 @@
 * Finally, once all configurations are complete, use the ``exit`` command to leave the configure terminal.
 
 ## List of Commands
+### Hostname
+* ``set system host-name [name]`` - Changes the hostname of the device to [name]
 ### User Accounts
 
 ### Address & Interfaces
