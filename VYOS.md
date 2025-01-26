@@ -37,9 +37,9 @@
 ### DNS
 * ``set system name-server [dns-ip-address] - Sets the default DNS server for the device to be [dns-ip-address].
 #### Forwarding
-* * ``set service dns forwarding listen-address [ip-address]`` -
-* * ``set service dns forwarding allow-from [network-address/mask]`` -
-* * ``set service dns forwarding system`` -
+* * ``set service dns forwarding listen-address [ip-address]`` - Assigns the given ip address as the DNS forwarder/listener
+* * ``set service dns forwarding allow-from [network-address/mask]`` - Allows the given network address to perform recursive DNS
+* * ``set service dns forwarding system`` - Forwards all DNS queries to the address configured under ``name-server``
 # Sources
 * https://vyos.io/
 * https://en.wikipedia.org/wiki/VyOS
