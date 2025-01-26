@@ -46,6 +46,10 @@
 ## Web01 (Rocky)
 ### Networking
 * Set Network Adapter to SEC-350-DMZ-eamon.stackpole
+* Use ``nmtui`` Network Manager to give the following network configurations
+
+![image](https://github.com/user-attachments/assets/55e60a92-c9c9-4ac1-b5ff-c12a7d16399b)
+
 ### User Accounts
 
 ### Configuration
