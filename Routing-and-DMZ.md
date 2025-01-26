@@ -38,8 +38,10 @@
 
 ![image](https://github.com/user-attachments/assets/36721988-72ce-4d8f-a7e5-63f92799cdab)
 
+#### Routing
 * Use the ``set protocols static route 0.0.0.0/0 next-hop 10.0.17.2`` configuration to set the default gateway to the Firewall
-* Use the ``set system name-server 10.0.17.2`` to set the default DNS server to the Fifewall
+* Use the ``set system name-server 10.0.17.2`` to set the default DNS server to the Firewall
+
 ## Web01
 
 ## Log01
