@@ -14,12 +14,12 @@
 * * use the ``usermod -aG sudo eamon`` command to give the user account sudo permissions
 ### Hostname
 * Use the ``hostnamectl set-hostname Rw01-eamon`` to change the hostname to "Rw01-eamon"
-## Fw01
+## Fw01 (VYOS)
 ### Networking
 * Configure to have three Network Adapters
-* * Network Adapter 1: WAN
-* * Network Adapter 2: DMZ
-* * Network Adapter 3: LAN
+* * Network Adapter 1: SEC350-WAN
+* * Network Adapter 2: SEC-350-DMZ-eamon.stackpole
+* * Network Adapter 3: SEC-350-LAN-eamon.stackpole
 ### Configuration
 * **Note:** all the following configurations  need to be commited & saved. Check [[vyos]] for more information.
 #### Hostname
@@ -43,7 +43,11 @@
 * * 0.0.0.0/0 indicates all traffic
 * Use the ``set system name-server 10.0.17.2`` to set the default DNS server to the Firewall
 
-## Web01
+## Web01 (Rocky)
+### Networking
+* Set Network Adapter to SEC-350-DMZ-eamon.stackpole
+* 
+### Configuration
 
 ## Log01
 
