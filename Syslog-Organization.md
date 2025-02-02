@@ -24,3 +24,8 @@
 * Configuration for the server (log01): [[syslog#custom-rsyslog-drop-in-file]]
 ## Authpriv Logging & Forwarding
 [[syslog#authpriv-logging--forwarding]]
+
+## Difficulties
+### Installing Tree
+* Ensure that the Repos have been changed from "mirror" to "vault" 
+* Ensure that the baseurls for the different repositories are **NOT** commented
