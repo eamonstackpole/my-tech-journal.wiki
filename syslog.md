@@ -13,7 +13,7 @@
 
 * Use the ``systemctl restart syslog`` command to restart the service
 * Use the ``netstat -tupan | grep 514`` command to make sure that the ports are properly listening: 
-* **NOTE:** Once the drop-in file has been configured, recomment these lines!
+* **NOTE: Once the drop-in file has been configured, recomment these lines! **
 #### Custom rsyslog Drop-in file
  
 
