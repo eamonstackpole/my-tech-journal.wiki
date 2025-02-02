@@ -22,6 +22,5 @@
 * How to create and copy an SSH key can be found at [[Git & Linux SSH Script#ssh]]
 * Custom Drop-In File
 * Configuration for the server (log01): [[syslog#custom-rsyslog-drop-in-file]]
-## Authpriv Logging
-[[syslog#authpriv-logging]]
-## Authentication Event Forwarding
+## Authpriv Logging & Forwarding
+[[syslog#syslog#authpriv-logging--forwarding]]
