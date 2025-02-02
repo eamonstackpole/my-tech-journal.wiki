@@ -13,12 +13,12 @@
 
 * Use the ``systemctl restart syslog`` command to restart the service
 * Use the ``netstat -tupan | grep 514`` command to make sure that the ports are properly listening: 
-* **NOTE: Once the drop-in file has been configured, recomment these lines!**
-#### Custom rsyslog Drop-in file
- 
-
 
 ![image](https://github.com/user-attachments/assets/3a1b5544-2d55-4819-8f75-95a7c5100de1)
+
+* **NOTE: Once the drop-in file has been configured, recomment these lines!**
+#### Custom rsyslog Drop-in file
+
 ### Client
 * Use the ``yum install syslog`` command to install syslog on the client device
 * Use the ``vi /etc/rsyslog.d/name.conf`` command to create a new configuration file named "name.conf" 
