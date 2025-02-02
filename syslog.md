@@ -9,6 +9,8 @@
 
 ![image](https://github.com/user-attachments/assets/f7b8f9b9-9ce5-4a83-954b-33d8895d937e)
 
+* **NOTE:** Once the drop-in file has been configured, recomment these lines!
+
 * Use the ``systemctl restart syslog`` command to restart the service
 * Use the ``netstat -tupan | grep 514`` command to make sure that the ports are properly listening: 
 
