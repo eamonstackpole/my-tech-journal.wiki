@@ -35,7 +35,7 @@
 * * @ = UDP, @@ = TCP
 * * Remote Syslog Server Address
 
-### Authpriv Logging
+### Authpriv Logging & Forwarding
 #### Client
 
 #### Firewall
