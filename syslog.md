@@ -41,3 +41,5 @@
 * * ``authpriv.* @[server-address]``
 * Then restart rsyslog using the ``sudo systemctl restart rsyslog`` command
 #### Firewall
+* To configure Authpriv Forwarding on the firewall, the following configuration must be made, committed, and saved:
+* * ``set system syslog host [server-address] facility authpriv level info``
