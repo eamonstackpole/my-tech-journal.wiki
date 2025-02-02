@@ -3,10 +3,14 @@
 ## Introduction
 
 ## Ubuntu
+* To change the timestamp from a traditional timestamp to a high precision timestamp, use the ``sudo nano /etc/rsyslog.conf`` command to comment the following configuration out in the rsyslog configuration file:
 
 ![Screenshot 2025-02-02 144827](https://github.com/user-attachments/assets/be3046ce-2fd7-4097-af63-7248b7314703)
 
+* After saving these changes to the file, restart rsyslog using the ``sudo systemctl restart rsyslog`` command
+
 ## Rocky Linux
+* To change the timestamp from a traditional timestamp to a high precision timestamp, use the ``sudo nano /etc/rsyslog.conf`` command to comment the following configuration out in the rsyslog configuration file:
 
 ![Screenshot 2025-02-02 145304](https://github.com/user-attachments/assets/b983a5ba-aad9-48ee-b6e6-9485358faf0c)
 
