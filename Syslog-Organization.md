@@ -20,7 +20,8 @@
 * The commands to secure SSH against certain users or groups can be found here: [[Securing SSH]]
 ## SSH Keygen
 * How to create and copy an SSH key can be found at [[Git & Linux SSH Script#ssh]]
-
+* Custom Drop-In File
+* Configuration for the server (log01): [[syslog#custom-rsyslog-drop-in-file]]
 ## Authpriv Logging
 
 ## Authentication Event Forwarding
