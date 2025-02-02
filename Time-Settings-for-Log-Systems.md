@@ -8,4 +8,6 @@
 
 ## Rocky Linux
 
+![Screenshot 2025-02-02 145304](https://github.com/user-attachments/assets/b983a5ba-aad9-48ee-b6e6-9485358faf0c)
+
 ## CentOS
