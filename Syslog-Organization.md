@@ -28,4 +28,4 @@
 ## Difficulties
 ### Installing Tree
 * Ensure that the Repos have been changed from "mirror" to "vault" 
-* Ensure that the baseurls for the different repositories are **NOT** commented
+* Ensure that the baseurls for the different repositories are **NOT** commented (check them all carefully)
