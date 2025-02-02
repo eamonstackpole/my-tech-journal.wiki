@@ -2,7 +2,7 @@
 
 ## Introduction
 * While traditional timestamps contain the day, month, hour, minute, and seconds an event occurred, it does not include the year. It also uses the system's timezone for the stamp, which makes it difficult to standardize.
-* High Precision timestamps use the ISO standard 
+* High Precision timestamps use the ISO standard, which account accounts up to fractions of a second on an event and uses the standard UTC time zone format, which makes it easier to standardize.
 
 ![ISO Standard Format](https://support.thoughtindustries.com/hc/article_attachments/16108386632727)
 
