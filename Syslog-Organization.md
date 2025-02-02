@@ -2,6 +2,17 @@
 ## Introduction
 
 ## Chrome Remote Desktop
+* To configure Chrome Remote Desktop, first navigate to https://remotedesktop.google.com/headless on the device you want to remote to later.
+* Begin the process to set up the computer
+* Install Chrome Desktop Remote desktop using one of the downloads listed below:
+ 
+![image](https://github.com/user-attachments/assets/9c21bad7-c93a-4bd8-9542-51753c574e4f)
+
+* Chrome Remote Desktop must then be authorized on the host computer.
+* Finally, copy the following command to run on the remote computer to complete the process
+![image](https://github.com/user-attachments/assets/7a130d47-5b78-4484-b1d0-d97ecd597c7c)
+
+* After this the device will be available for remote connection
 
 ## SSH KeyGen
 * [[Git & Linux SSH Script#ssh]]
