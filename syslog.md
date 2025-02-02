@@ -18,6 +18,13 @@
 
 * **NOTE: Once the drop-in file has been configured, recomment these lines!**
 #### Custom rsyslog Drop-in file
+* Use the ``cd /etc/rsyslog.d/`` command to navigate to the rsyslog directory
+* Use the ``wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf`` command to download the drop-in file located at that address off the internet
+* Use the ``cat`` command to ensure the file was successfully downloaded:
+
+![image](https://github.com/user-attachments/assets/d3e04fa7-aeca-4434-893f-5ec82a901e89)
+
+* Finally, use the ``sudo systemctl restart rsyslog`` command to restart rsyslog to enact the changes.
 
 ### Client
 * Use the ``yum install syslog`` command to install syslog on the client device
