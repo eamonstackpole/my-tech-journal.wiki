@@ -15,7 +15,10 @@
 
 * After this the device will be available for remote connection
 
-## SSH KeyGen
+## SSH
+## Securing SSH
+* The commands to secure SSH against certain users or groups can be found here: [[Securing SSH]]
+## SSH Keygen
 * How to create and copy an SSH key can be found at [[Git & Linux SSH Script#ssh]]
 
 ## Authpriv Logging
