@@ -16,7 +16,7 @@
 * After this the device will be available for remote connection
 
 ## SSH KeyGen
-* [[Git & Linux SSH Script#ssh]]
+* How to create and copy an SSH key can be found at [[Git & Linux SSH Script#ssh]]
 
 ## Authpriv Logging
 
