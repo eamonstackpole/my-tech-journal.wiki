@@ -23,5 +23,5 @@
 * Custom Drop-In File
 * Configuration for the server (log01): [[syslog#custom-rsyslog-drop-in-file]]
 ## Authpriv Logging
-
+[[syslog#authpriv-logging]]
 ## Authentication Event Forwarding
