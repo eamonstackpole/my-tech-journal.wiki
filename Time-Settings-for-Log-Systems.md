@@ -11,12 +11,13 @@
 ![Screenshot 2025-02-02 145304](https://github.com/user-attachments/assets/b983a5ba-aad9-48ee-b6e6-9485358faf0c)
 
 ## CentOS
+* To change the timestamp from a traditional timestamp to a high precision timestamp, use the ``sudo nano /etc/rsyslog.conf`` command to comment the following configuration out in the rsyslog configuration file:
 
 ![Screenshot 2025-02-02 145441](https://github.com/user-attachments/assets/982a717d-63a4-427e-8665-61c1bb3d9e19)
 
 ## Windows
 * All of Windows "event" logs are stored in UTC, which is then converted to the machine's local time zone for readability. By changing the time settings on the windows machine, you change the time setting for the event logs when displayed.
 ## VyOS
-
+* VyOS default time setting for logs is UTC.
 # Sources
 * https://learn.microsoft.com/en-us/answers/questions/409485/event-viewer-entries-timestamp
