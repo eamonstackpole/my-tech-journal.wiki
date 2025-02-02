@@ -13,3 +13,7 @@
 ## CentOS
 
 ![Screenshot 2025-02-02 145441](https://github.com/user-attachments/assets/982a717d-63a4-427e-8665-61c1bb3d9e19)
+
+## Windows
+
+## VyOS
