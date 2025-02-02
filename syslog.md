@@ -34,3 +34,8 @@
 * * notice = syslog priority
 * * @ = UDP, @@ = TCP
 * * Remote Syslog Server Address
+
+### Authpriv Logging
+#### Client
+
+#### Firewall
