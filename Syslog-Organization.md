@@ -1,6 +1,7 @@
 # Syslog Organization
 ## Introduction
-
+## VyOS default password
+* The command to change a user's account password can be found in [[VYOS#user-accounts]]
 ## Chrome Remote Desktop
 * To configure Chrome Remote Desktop, first navigate to https://remotedesktop.google.com/headless on the device you want to remote to later.
 * Begin the process to set up the computer
