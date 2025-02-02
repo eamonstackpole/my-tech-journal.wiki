@@ -15,7 +15,7 @@
 ![Screenshot 2025-02-02 145441](https://github.com/user-attachments/assets/982a717d-63a4-427e-8665-61c1bb3d9e19)
 
 ## Windows
-* All of Windows "event" logs are stored in UTC, which is then converted to the machine's local time zone for readability.
+* All of Windows "event" logs are stored in UTC, which is then converted to the machine's local time zone for readability. By changing the time settings on the windows machine, you change the time setting for the event logs when displayed.
 ## VyOS
 
 # Sources
