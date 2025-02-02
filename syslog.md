@@ -25,6 +25,10 @@
 ![image](https://github.com/user-attachments/assets/d3e04fa7-aeca-4434-893f-5ec82a901e89)
 
 * Finally, use the ``sudo systemctl restart rsyslog`` command to restart rsyslog to enact the changes.
+* Afterwards you can use the ``tree command`` on the "remote-syslog" directory to see the different organized log folders:
+
+![image](https://github.com/user-attachments/assets/7c232593-150c-4cff-95ad-bcba350a2a9a)
+
 
 ### Client
 * Use the ``yum install syslog`` command to install syslog on the client device
