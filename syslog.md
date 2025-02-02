@@ -39,4 +39,5 @@
 #### Client
 * To send all Authpriv logs to the server, add the following line to the /etc/rsyslog.d/name.conf file and save the file:
 * * ``authpriv.* @[server-address]``
+* Then restart rsyslog using the ``sudo systemctl restart rsyslog`` command
 #### Firewall
