@@ -1,10 +1,11 @@
 # Syslog Organization
 ## Introduction
 
-## Remote Desktop
+## Chrome Remote Desktop
 
 ## SSH KeyGen
 * [[Git & Linux SSH Script#ssh]]
+
 ## Authpriv Logging
 
 ## 
