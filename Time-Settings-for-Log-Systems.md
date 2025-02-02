@@ -1,7 +1,8 @@
 # Time Settings for Log Systems
 
 ## Introduction
-
+* While traditional timestamps contain the day, month, hour, minute, and seconds an event occurred, it does not include the year. It also uses the system's timezone for the stamp, which makes it difficult to standardize.
+* High Precision timestamps use the ISO standard 
 ## Ubuntu
 * To change the timestamp from a traditional timestamp to a high precision timestamp, use the ``sudo nano /etc/rsyslog.conf`` command to comment the following configuration out in the rsyslog configuration file:
 
@@ -29,3 +30,4 @@
 * VyOS default time setting for logs is UTC.
 # Sources
 * https://learn.microsoft.com/en-us/answers/questions/409485/event-viewer-entries-timestamp
+* https://en.wikipedia.org/wiki/ISO_8601
