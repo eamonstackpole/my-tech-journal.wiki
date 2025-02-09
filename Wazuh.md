@@ -8,5 +8,13 @@
 * Run the following command on the Wazuh Server:
 * * ``curl -sO https://packages.wazuh.com/4.7/wazuh-install.sh && sudo bash ./wazuh-install.sh -a -i``
 * * * **NOTE:** Wazuh version may vary
+
+* Once its finished downloading, it will show credentials for the admin wazuh account
+* * **WRITE THIS DOWN AS IT ONLY APPEARS ONCE**
+
+* Navigate to the wazuh server's IP address and login using those credentials to access the main panel
+
+![image](https://github.com/user-attachments/assets/dead0986-e73a-4e4a-80bc-35b898674ecf)
+
 ### Agents
 ![image](https://github.com/user-attachments/assets/49f01107-afa4-4bd5-9430-86666aee55df)
