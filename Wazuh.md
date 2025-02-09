@@ -28,7 +28,13 @@
 ![image](https://github.com/user-attachments/assets/177dacb3-2e5c-4969-9c4e-f847097309ec)
 
 ## Agent Files
+### Introduction
 ### Location
 * On Windows devices the default path for agent files is ``C:\Program Files (x86)\ossec-agent\ossec.conf``
 * On Linux devices the default path for agent files is ``/var/ossec/etc/ossec.conf``
+#### ossec.conf
+* This is an example of what the configuration file would look like:
+
+![image](https://github.com/user-attachments/assets/0517eadb-fea0-4be9-85d0-f23389271bc6)
+
 
