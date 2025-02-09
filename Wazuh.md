@@ -17,10 +17,13 @@
 ![image](https://github.com/user-attachments/assets/dead0986-e73a-4e4a-80bc-35b898674ecf)
 
 ### Agents
-* On the main panel, navigate to to the downward arrow near the Wazuh logo and select "Groups"
-* 
+* On the main panel, navigate to to the downward arrow near the Wazuh logo and select "Groups" and create as Many groups as necessary for organization
+* Then in the same menu select "Agents" and fill in corresponding information about the system and add it to the Group you created
+* A command will be provided at the end of the process which when ran on the Agent's machine will install the agent similar to the one shown below:
+
 ![image](https://github.com/user-attachments/assets/49f01107-afa4-4bd5-9430-86666aee55df)
 
-*
+* Once completed the Agent will appear under the Agents tab, as shown below:
+
 ![image](https://github.com/user-attachments/assets/177dacb3-2e5c-4969-9c4e-f847097309ec)
 
