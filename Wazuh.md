@@ -17,4 +17,10 @@
 ![image](https://github.com/user-attachments/assets/dead0986-e73a-4e4a-80bc-35b898674ecf)
 
 ### Agents
+* On the main panel, navigate to to the downward arrow near the Wazuh logo and select "Groups"
+* 
 ![image](https://github.com/user-attachments/assets/49f01107-afa4-4bd5-9430-86666aee55df)
+
+*
+![image](https://github.com/user-attachments/assets/177dacb3-2e5c-4969-9c4e-f847097309ec)
+
