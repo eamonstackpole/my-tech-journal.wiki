@@ -27,3 +27,7 @@
 
 ![image](https://github.com/user-attachments/assets/177dacb3-2e5c-4969-9c4e-f847097309ec)
 
+## Agent Files
+### Location
+* On Windows devices the default path for agent files is ``C:\Program Files (x86)\ossec-agent``
+
