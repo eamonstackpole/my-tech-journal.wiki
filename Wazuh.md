@@ -2,7 +2,7 @@
 
 ## Introduction
 * Wazuh is a free open source SIEM that can detect threats, monitor environments and events, and organizes data into readable formats.
-## Configuration
+## Installation
 
 ### Server
 * Run the following command on the Wazuh Server:
