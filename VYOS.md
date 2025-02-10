@@ -40,6 +40,9 @@
 * * ``set service dns forwarding listen-address [ip-address]`` - Assigns the given ip address as the DNS forwarder/listener
 * * ``set service dns forwarding allow-from [network-address/mask]`` - Allows the given network address to perform recursive DNS
 * * ``set service dns forwarding system`` - Forwards all DNS queries to the address configured under ``name-server``
+
+### Zones
+
 # Sources
 * https://vyos.io/
 * https://en.wikipedia.org/wiki/VyOS
