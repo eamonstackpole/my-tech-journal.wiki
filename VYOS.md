@@ -44,12 +44,14 @@
 ### Zones
 *
 #### Rules
+##### Outbound Traffic
 * ``set firewall name (name) rule (#) action accept``
 * ``set firewall name (name) rule (#) description "(Description here)"``
 * ``set firewall name (name) rule (#) destination address (ip-address)``
 * ``set firewall name (name) rule (#) destination port (#)`` 
 * ``set firewall name (name) rule (#) protocol (tcp/udp)``
-
+##### Inbound Traffic
+*
 
 
 # Sources
