@@ -39,9 +39,12 @@
 ![image](https://github.com/user-attachments/assets/0517eadb-fea0-4be9-85d0-f23389271bc6)
 
 # Dashboard Issue
-* To Solve any issues with the dashboard not loading, run the following commands on the wazuh server:
+* To Solve any issues with the dashboard not loading/being ready, run the following commands on the wazuh server:
 * * ``sudo systemctl start wazuh-manager``
 * * ``sudo systemctl start wazuh-dashboard``
 * * ``sudo systemctl start wazuh-indexer``
+
+# Source
+* https://www.reddit.com/r/Wazuh/comments/17nlhed/wazuh_dashboard_server_is_not_ready_yet_resolved/
 
 
