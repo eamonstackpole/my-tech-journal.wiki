@@ -51,7 +51,8 @@
 * ``set firewall name (name) rule (#) destination port (#)`` 
 * ``set firewall name (name) rule (#) protocol (tcp/udp)``
 ##### Inbound Traffic
-*
+* ``set firewall name (name) rule (#) action accept``
+* ``set firewall name (name) rule (#) state established enable``
 
 
 # Sources
