@@ -42,7 +42,11 @@
 * * ``set service dns forwarding system`` - Forwards all DNS queries to the address configured under ``name-server``
 
 ### Zones
-*
+#### Creating Firewall
+* ``set firewall name [name] default-action drop``
+* ``set firewall name [name] enable-default-log``
+#### Applying Firewall to Zone
+* ``set zone-policy zone [policy name] firewall name [firewall name]``
 #### Rules
 ##### Outbound Traffic
 * ``set firewall name (name) rule (#) action accept``
