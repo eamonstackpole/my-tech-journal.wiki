@@ -26,8 +26,12 @@
 * ``set interfaces ethernet [eth#] description [description]`` - Sets the description for the given Ethernet Interface
 * ``set interfaces ethernet [eth#] address [ip-address/mask]`` - Sets the IP address and subnet mask for the given Ethernet Interface
 ### Routing
+#### Static Routing
 * ``set protocols static route [ip-address/mask] next-hop [hop-ip-address]`` - Creates a static route for all traffic from [ip-address] to be forwarded to [hop-ip-address]
 * * 0.0.0.0/0 - Used to indicate all traffic
+#### RIP
+* ``set protocols rip interface [eth#]`` - Enables RIP on the following Interface
+* ``set protocols rip network [network address/subnet] - Advertises the given network address on the ethernet interface provided earlier
 ### NAT
 #### Forwarding
 * ``set nat source rule 10 description "[Description]"`` - Changes the description for the NAT rule 10 (Address Forwarding)
