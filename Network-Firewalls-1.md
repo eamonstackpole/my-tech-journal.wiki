@@ -50,9 +50,9 @@
 ###### Rule 1
 * Allow established connections
 ###### Rule 10
-*
+* Allow MGMT to initiate any connection to the LAN
 ###### Rule 20
-*
+* Allow MGMT to initiate any connection to the DMZ
 
 ### Associating Rules to Zones
 * Format: Zone --> Firewall name
