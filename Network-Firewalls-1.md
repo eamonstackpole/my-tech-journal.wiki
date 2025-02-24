@@ -40,17 +40,19 @@
 ###### Rule 1
 * Allow established connections
 ###### Rule 10
-* 
+* Allows Agent Traffic from MGMT01 to Wazuh
 ###### Rule 20
-*
+* Allows Web Traffic from MGMT01 to Wazuh
 ###### Rule 30
-*
+* Allows SSH Traffic from MGMT01 to Wazuh
 
 ##### MGMT-to-LAN
 ###### Rule 1
 * Allow established connections
 ###### Rule 10
+*
 ###### Rule 20
+*
 
 ### Associating Rules to Zones
 * Format: Zone --> Firewall name
