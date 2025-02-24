@@ -35,16 +35,22 @@
 ###### Rule 1
 * Allow established connections
 ###### Rule 10
-*
+* Wazuh agent communications with Wazuh server
 ##### DMZ-to-WAN
 ###### Rule 1
 * Allow established connections
 ##### LAN-to-DMZ
 ###### Rule 1
 * Allow established connections
+###### Rule 10
+* Allow HTTP traffic to web01
+###### Rule 20
+* Allow SSH traffic to mgmt01
 ##### WAN-to-DMZ
 ###### Rule 1
 * Allow established connections
+###### Rule 10
+* Allow HTTP traffic from WAN to DMZ
 ##### WAN-to-LAN
 ###### Rule 1
 * Allow established connections
