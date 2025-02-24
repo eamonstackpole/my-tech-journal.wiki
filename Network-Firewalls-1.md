@@ -5,5 +5,8 @@
 
 ### Firewall Rulesets
 * [[https://github.com/eamonstackpole/my-tech-journal/wiki/VYOS#rules]]
-*
+
+### Exporting Configurations
+* [[https://github.com/eamonstackpole/my-tech-journal/wiki/VYOS#exporting-configuration]]
+
 ## Reflection
