@@ -31,9 +31,11 @@
 
 ### Firewall Rulesets
 #### FW01
-#####
-#####
-#####
+##### DMZ-to-LAN
+##### DMZ-to-WAN
+##### LAN-to-DMZ
+##### WAN-to-DMZ
+##### WAN-to-LAN
 
 #### FW-MGMT
 ##### LAN-to-MGMT
