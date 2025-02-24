@@ -33,14 +33,21 @@
 #### FW01
 ##### DMZ-to-LAN
 ###### Rule 1
+* Allow established connections
+###### Rule 10
+*
 ##### DMZ-to-WAN
 ###### Rule 1
+* Allow established connections
 ##### LAN-to-DMZ
 ###### Rule 1
+* Allow established connections
 ##### WAN-to-DMZ
 ###### Rule 1
+* Allow established connections
 ##### WAN-to-LAN
 ###### Rule 1
+* Allow established connections
 
 #### FW-MGMT
 ##### LAN-to-MGMT
