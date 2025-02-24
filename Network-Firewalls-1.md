@@ -7,7 +7,8 @@
 * [[https://github.com/eamonstackpole/my-tech-journal/wiki/VYOS#zones]]
 
 ### Firewall Rulesets
-* Firewall Rulesets 
+* Firewall Rulesets determine which traffic is allowed on a network.
+* The VyOS commands for configuring firewall rulesets can be found below:
 * [[https://github.com/eamonstackpole/my-tech-journal/wiki/VYOS#rules]]
 
 ### Exporting Configurations
