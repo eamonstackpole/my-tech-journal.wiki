@@ -32,10 +32,15 @@
 ### Firewall Rulesets
 #### FW01
 ##### DMZ-to-LAN
+###### Rule 1
 ##### DMZ-to-WAN
+###### Rule 1
 ##### LAN-to-DMZ
+###### Rule 1
 ##### WAN-to-DMZ
+###### Rule 1
 ##### WAN-to-LAN
+###### Rule 1
 
 #### FW-MGMT
 ##### LAN-to-MGMT
