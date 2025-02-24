@@ -30,7 +30,22 @@
 * * ETH1: MGMT
 
 ### Firewall Rulesets
+#### FW01
+#####
+#####
+#####
 
+#### FW-MGMT
+##### LAN-to-MGMT
+###### Rule 1
+###### Rule 10
+###### Rule 20
+###### Rule 30
+
+##### MGMT-to-LAN
+###### Rule 1
+###### Rule 10
+###### Rule 20
 
 ### Associating Rules to Zones
 * Format: Zone --> Firewall name
