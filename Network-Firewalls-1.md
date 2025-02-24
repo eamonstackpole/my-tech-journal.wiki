@@ -38,12 +38,17 @@
 #### FW-MGMT
 ##### LAN-to-MGMT
 ###### Rule 1
+* Allow established connections
 ###### Rule 10
+* 
 ###### Rule 20
+*
 ###### Rule 30
+*
 
 ##### MGMT-to-LAN
 ###### Rule 1
+* Allow established connections
 ###### Rule 10
 ###### Rule 20
 
