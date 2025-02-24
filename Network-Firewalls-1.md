@@ -13,10 +13,21 @@
 ### Exporting Configurations
 * [[https://github.com/eamonstackpole/my-tech-journal/wiki/VYOS#exporting-configuration]]
 
+
 ## Process
 ### Zones
+* First we configured zones on FW01 for each interface on the router:
+* * ETH0: WAN
+* * ETH1: DMZ
+* * ETH2: LAN
+
+* We also configured zones on FW-MGMT for each interface on its router:
+* * ETH0: LAN
+* * ETH1: MGMT
 
 ### Firewall Rulesets
+
+### Associating Rules to Zones
 
 
 ## Reflection
