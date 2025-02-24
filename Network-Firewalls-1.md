@@ -11,6 +11,7 @@
 * [[https://github.com/eamonstackpole/my-tech-journal/wiki/VYOS#rules]]
 
 ### Exporting Configurations
+* For easy configuration and also ensuring a backup, firewall configurations can be exported using the commands below:
 * [[https://github.com/eamonstackpole/my-tech-journal/wiki/VYOS#exporting-configuration]]
 * [FW01 Configurations](https://github.com/eamonstackpole/my-tech-journal/blob/main/SEC-350/FW01/fw01.config.week4.txt)
 * [FW-MGMT Configurations](https://github.com/eamonstackpole/my-tech-journal/blob/main/SEC-350/FW-MGMT/fw-mgmt.week4.txt)
