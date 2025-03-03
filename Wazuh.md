@@ -44,6 +44,8 @@
 * * ``sudo systemctl start wazuh-dashboard``
 * * ``sudo systemctl start wazuh-indexer``
 
+# Troubleshooting Wazuh Agent Connection
+
 # Source
 * https://www.reddit.com/r/Wazuh/comments/17nlhed/wazuh_dashboard_server_is_not_ready_yet_resolved/
 
