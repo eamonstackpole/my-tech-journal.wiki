@@ -21,4 +21,5 @@
 
 # Sources
 * https://docs.vyos.io/en/equuleus/configuration/service/ssh.html
+* https://serverfault.com/questions/63764/create-home-directories-after-create-users
  
