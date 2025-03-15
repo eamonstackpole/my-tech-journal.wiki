@@ -11,6 +11,8 @@
 ## Configure Jump Box
 ### 
 ### Create Jump User
+* ``useradd jump-eamon
+* ``mkhomedir_helper jump-eamon``
 ## Firewalls & SSH
 
 ### Jump SSH Key
