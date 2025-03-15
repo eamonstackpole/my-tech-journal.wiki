@@ -13,6 +13,9 @@
 ### Create Jump User
 ## Firewalls & SSH
 
+### Jump SSH Key
+![image](https://github.com/user-attachments/assets/a38cc0af-e519-49e4-9d9e-ffb8fb9da5b7)
+
 ## Wazuh Agent on Jump
 
 
