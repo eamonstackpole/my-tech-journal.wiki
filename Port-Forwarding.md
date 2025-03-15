@@ -18,6 +18,10 @@
 ### Jump SSH Key
 ![image](https://github.com/user-attachments/assets/a38cc0af-e519-49e4-9d9e-ffb8fb9da5b7)
 
+### Copying Key to Jump
+* First move to MGMT01
+* Use MGMT01's ssh abilit to use the scp command
+
 ## Wazuh Agent on Jump
 
 
