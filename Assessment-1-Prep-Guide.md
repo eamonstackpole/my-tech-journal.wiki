@@ -28,10 +28,23 @@
 # Configurations
 
 ## Firewall Configuration (edge02)
+### Interface Configuration
+
+### Firewall Load
 
 ## Web Server Configuration (nginx02)
+### Network Configuration
+
+### Nginx Installation
+
+### Nginx Configuration
 
 ## DHCP Configuration (dhcp02)
+### Network Configuration
+
+### DHCP Installation
+
+### DHCP Configuration
 
 ## Workstation Configuration 1 (traveler02)
 ### Network Configuration
