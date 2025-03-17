@@ -43,7 +43,7 @@
 ### Network Configuration
 
 ### DHCP Installation
-
+* ``sudo apt-get install isc-dhcp-server``
 ### DHCP Configuration
 
 ## Workstation Configuration 1 (traveler02)
