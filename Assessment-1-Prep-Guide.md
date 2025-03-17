@@ -17,6 +17,10 @@
 * Do firewall last so it doesn't mess with things
 
 
-## Firewall Configuration
+## Firewall Configuration (edge02)
 
-## 
+## Web Server Configuration (nginx02)
+
+## DHCP Configuration (dhcp02)
+
+## Workstation Configuration (traveller02)
