@@ -1,4 +1,6 @@
 # Assessment 1 Prep Guide
+## Topology
+
 ## Requirements
 * All systems should have an accurate hostname.
 * All Linux systems should have a named sudo or administrator user.
@@ -16,6 +18,7 @@
 # Tips
 * Do firewall last so it doesn't mess with things
 
+# Configurations
 
 ## Firewall Configuration (edge02)
 
