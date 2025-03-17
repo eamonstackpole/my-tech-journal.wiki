@@ -1,6 +1,6 @@
 # Assessment 1 Prep Guide
 ## New Devices
-* traveller02 - WAN workstation
+* traveler02 - WAN workstation
 * edge02 - LAN,WAN,DMZ firewall
 * nginx02 - DMZ web server
 * dhcp02 - LAN DHCP
