@@ -39,6 +39,7 @@
 * About PC -> Rename this PC -> traveler01-eamon -> Restart now
 
 ### User Configuration
-
+* lusrmgr.msc --> create user
+* Properties --> Member of --> Add --> Administrators
 ## Workstation Configuration 2 (wks01)
 ### DHCP configuration
