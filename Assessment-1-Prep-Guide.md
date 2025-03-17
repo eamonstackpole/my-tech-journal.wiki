@@ -36,7 +36,7 @@
 ![image](https://github.com/user-attachments/assets/a582c366-32b0-488a-a003-afce49104b23)
 
 ### Hostname Configuration
-* About PC -> Rename this PC
+* About PC -> Rename this PC -> traveler01-eamon -> Restart now
 
 ### User Configuration
 
