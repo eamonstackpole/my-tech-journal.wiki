@@ -30,8 +30,13 @@
 ## DHCP Configuration (dhcp02)
 
 ## Workstation Configuration 1 (traveller02)
+### Network Configuration
 * Network & Settings 0 -> Change adapter settings -> Ethernet0 -> IPv4 
 
 ![image](https://github.com/user-attachments/assets/a582c366-32b0-488a-a003-afce49104b23)
+
+### Hostname Configuration
+
+### User Configuration
 
 ## Workstation Configuration 2 (wks01)
