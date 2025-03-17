@@ -1,9 +1,9 @@
 # Assessment 1 Prep Guide
 ## Topology
-* traveller02 - WAN
-* edge02 - LAN,WAN,DMZ
-* nginx02 - DMZ
-* dhcp02 - LAN
+* traveller02 - WAN workstation
+* edge02 - LAN,WAN,DMZ firewall
+* nginx02 - DMZ web server
+* dhcp02 - LAN DHCP
 ## Requirements
 * All systems should have an accurate hostname.
 * All Linux systems should have a named sudo or administrator user.
