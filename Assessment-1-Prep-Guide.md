@@ -29,4 +29,6 @@
 
 ## DHCP Configuration (dhcp02)
 
-## Workstation Configuration (traveller02)
+## Workstation Configuration 1 (traveller02)
+
+## Workstation Configuration 2 (wks01)
