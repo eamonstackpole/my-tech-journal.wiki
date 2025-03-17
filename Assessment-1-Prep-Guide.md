@@ -40,3 +40,4 @@
 ### User Configuration
 
 ## Workstation Configuration 2 (wks01)
+### DHCP configuration
