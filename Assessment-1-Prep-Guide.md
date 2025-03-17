@@ -1,4 +1,8 @@
 # Assessment 1 Prep Guide
+## Topology
+
+![image](https://github.com/user-attachments/assets/05166d27-650d-4dae-9548-642f6070fc52)
+
 ## New Devices
 * traveler02 - WAN workstation
 * edge02 - LAN,WAN,DMZ firewall
