@@ -28,9 +28,12 @@
 # Configurations
 
 ## Firewall Configuration (edge02)
-### Interface Configuration
-
-### Firewall Load
+### Network & Interface Configuration
+* Initialize the interfaces using [[vyos]] commands
+* SCP the network configuration to edge02 and ``load [filename]``
+### Firewall Rulesets & Zones 
+* **Ensure everything is set up before applying rulesets!**
+* SCP the rulesets configuration to edge02 and ``load [filename]``
 
 ## Web Server Configuration (nginx02)
 ### Network Configuration
