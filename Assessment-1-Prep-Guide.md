@@ -81,6 +81,8 @@
 * Check via ipconfig /all
 * If it hasn't released old IP address, do ``ipconfig /release`` then ``ipconfig /renew``
 
+![image](https://github.com/user-attachments/assets/769be161-f0fb-4abc-a8e9-ff76b9017c34)
+
 
 # Sources
 * https://nginx.org/en/docs/beginners_guide.html
