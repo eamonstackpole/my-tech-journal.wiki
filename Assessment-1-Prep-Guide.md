@@ -92,6 +92,10 @@
 
 ![image](https://github.com/user-attachments/assets/bb235d33-0034-44a1-ae11-972742bcf7e3)
 
+* Then SCP the public key to the .ssh directory on the linux device and name the file "authorized_keys"
+
+![image](https://github.com/user-attachments/assets/b532ba6a-d3a8-4906-9878-743bc5c2e8b7)
+
 
 
 # Sources
