@@ -52,9 +52,15 @@
 ### Network Configuration
 * edit using ``sudo nano /etc/netplan/00-installer-config.yaml``
 ### DHCP Installation
+* ``sudo apt-get update``
 * ``sudo apt-get install isc-dhcp-server``
 ### DHCP Configuration
+* ``sudo nano /etc/dhcp/dhcpd.conf``
+* Add the following configuration:
 
+![image](https://github.com/user-attachments/assets/55648d40-2ef1-47ba-8ccb-80ac73609104)
+
+* Save the file and use ``systemctl restart isc-dhcp-server``
 ### Wazuh Agent Configuration
 
 ## Workstation Configuration 1 (traveler02)
