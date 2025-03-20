@@ -77,6 +77,9 @@
 * Properties --> Member of --> Add --> Administrators
 ## Workstation Configuration 2 (wks01)
 ### DHCP configuration
+* Go to network adapter --> IPv4 --> Automatically get IP address
+* Check via ipconfig /all
+* If it hasn't released old IP address, do ``ipconfig /release`` then ``ipconfig /renew``
 
 
 # Sources
