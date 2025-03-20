@@ -63,3 +63,7 @@
 * Properties --> Member of --> Add --> Administrators
 ## Workstation Configuration 2 (wks01)
 ### DHCP configuration
+
+
+# Sources
+* https://nginx.org/en/docs/beginners_guide.html
