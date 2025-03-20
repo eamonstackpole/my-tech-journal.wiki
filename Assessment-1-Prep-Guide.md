@@ -41,10 +41,12 @@
 ### Nginx Installation
 * ``sudo apt-get update``
 * ``sudo apt-get install nginx``
+### Nginx Configuration
 * ``sudo nano /var/www/html/index.html`` and make the page
 * ``sudo nano /etc/nginx/sites-enabled/default`` and change the index section to ``index index.html``
 * save the file and restart nginx 
-### Nginx Configuration
+
+### Wazuh Agent Configuration
 
 ## DHCP Configuration (dhcp02)
 ### Network Configuration
@@ -52,6 +54,8 @@
 ### DHCP Installation
 * ``sudo apt-get install isc-dhcp-server``
 ### DHCP Configuration
+
+### Wazuh Agent Configuration
 
 ## Workstation Configuration 1 (traveler02)
 ### Network Configuration
