@@ -37,7 +37,7 @@
 
 ## Web Server Configuration (nginx02)
 ### Network Configuration
-
+* edit using ``sudo nano /etc/netplan/00-installer-config.yaml``
 ### Nginx Installation
 
 ### Nginx Configuration
