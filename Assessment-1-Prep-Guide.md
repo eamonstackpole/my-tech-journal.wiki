@@ -96,6 +96,9 @@
 
 ![image](https://github.com/user-attachments/assets/b532ba6a-d3a8-4906-9878-743bc5c2e8b7)
 
+* Then attempt an SSH from wks01 to the linux machine using the -i to specify the key authentication:
+
+![image](https://github.com/user-attachments/assets/4341a635-a030-4925-842c-de1a7ca166a5)
 
 
 # Sources
