@@ -39,7 +39,11 @@
 ### Network Configuration
 * edit using ``sudo nano /etc/netplan/00-installer-config.yaml``
 ### Nginx Installation
-
+* ``sudo apt-get update``
+* ``sudo apt-get install nginx``
+* ``sudo nano /var/www/html/index.html`` and make the page
+* ``sudo nano /etc/nginx/sites-enabled/default`` and change the index section to ``index index.html``
+* save the file and restart nginx 
 ### Nginx Configuration
 
 ## DHCP Configuration (dhcp02)
