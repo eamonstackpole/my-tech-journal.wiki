@@ -83,6 +83,16 @@
 
 ![image](https://github.com/user-attachments/assets/769be161-f0fb-4abc-a8e9-ff76b9017c34)
 
+### passwordless Windows SSH Key Generation
+* Open Powershell and run the command ``ssh-keygen`` and fill out the following information to create the keypair:
+
+![image](https://github.com/user-attachments/assets/a896d32c-cf46-483b-8e93-74a08cf1c007)
+
+* Navigate to the Location to ensure they are there:
+
+![image](https://github.com/user-attachments/assets/bb235d33-0034-44a1-ae11-972742bcf7e3)
+
+
 
 # Sources
 * https://nginx.org/en/docs/beginners_guide.html
