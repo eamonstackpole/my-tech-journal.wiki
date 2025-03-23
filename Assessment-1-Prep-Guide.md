@@ -100,6 +100,8 @@
 
 ![image](https://github.com/user-attachments/assets/4341a635-a030-4925-842c-de1a7ca166a5)
 
+# Troubleshooting
+* If you are having issues connecting to wazuh and networking seems right, use firefox as the browser.
 
 # Sources
 * https://nginx.org/en/docs/beginners_guide.html
