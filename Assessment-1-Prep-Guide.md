@@ -46,6 +46,9 @@
 * ``sudo nano /etc/nginx/sites-enabled/default`` and change the index section to ``index index.html``
 * save the file and restart nginx 
 
+![image](https://github.com/user-attachments/assets/d3ecc2c2-b099-4204-8118-4b819e1ac4ab)
+
+
 ### Wazuh Agent Configuration
 * Use the Wazuh dashboard and go to "Deploy Agent"
 * Fill in the information **(SERVER IP ADDRESS IS FOR THE WAZUH SERVER, NOT AGENT)**
@@ -70,6 +73,9 @@
 * Fill in the information **(SERVER IP ADDRESS IS FOR THE WAZUH SERVER, NOT AGENT)**
 * * If you misconfigure, go to /var/ossec/etc/ossec.conf to fix it manually
 * Run the commands & Refresh the agent dashboard
+
+![image](https://github.com/user-attachments/assets/65e4ab25-e01b-4b97-91cf-aad740f405ff)
+
 
 ## Workstation Configuration 1 (traveler02)
 ### Network Configuration
