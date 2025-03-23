@@ -47,6 +47,10 @@
 * save the file and restart nginx 
 
 ### Wazuh Agent Configuration
+* Use the Wazuh dashboard and go to "Deploy Agent"
+* Fill in the information **(SERVER IP ADDRESS IS FOR THE WAZUH SERVER, NOT AGENT)**
+* * If you misconfigure, go to /var/ossec/etc/ossec.conf to fix it manually
+* Run the commands & Refresh the agent dashboard
 
 ## DHCP Configuration (dhcp02)
 ### Network Configuration
@@ -62,6 +66,10 @@
 
 * Save the file and use ``systemctl restart isc-dhcp-server``
 ### Wazuh Agent Configuration
+* Use the Wazuh dashboard and go to "Deploy Agent"
+* Fill in the information **(SERVER IP ADDRESS IS FOR THE WAZUH SERVER, NOT AGENT)**
+* * If you misconfigure, go to /var/ossec/etc/ossec.conf to fix it manually
+* Run the commands & Refresh the agent dashboard
 
 ## Workstation Configuration 1 (traveler02)
 ### Network Configuration
