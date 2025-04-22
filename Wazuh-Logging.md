@@ -16,5 +16,6 @@
 
 
 ### MGMT02
-
+* Download the MSI installer on MGMT01
+* SCP it over to MGMT02
 
