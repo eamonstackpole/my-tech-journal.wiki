@@ -1,5 +1,5 @@
 # Wazuh Logging
 
-# Domain Creation
+## Domain Creation
 
-# Domain Join
+## Domain Join
