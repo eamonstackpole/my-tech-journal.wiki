@@ -12,6 +12,9 @@
 ## Wazuh Installation
 ### WKS01
 
+![image](https://github.com/user-attachments/assets/bd522747-4ef1-4b31-b775-0b8527b4c02c)
+
+
 ### MGMT02
 
 
