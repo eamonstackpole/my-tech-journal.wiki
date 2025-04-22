@@ -19,3 +19,6 @@
 * Download the MSI installer on MGMT01
 * SCP it over to MGMT02
 
+![image](https://github.com/user-attachments/assets/645d85fa-d1c4-4d7e-80e1-0d17867e61de)
+
+
