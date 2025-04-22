@@ -21,4 +21,9 @@
 
 ![image](https://github.com/user-attachments/assets/645d85fa-d1c4-4d7e-80e1-0d17867e61de)
 
+* Manually do the installation and Configuration
+
+![image](https://github.com/user-attachments/assets/8de5ca23-3c14-4f10-a151-5eaec9896f19)
+
+
 
