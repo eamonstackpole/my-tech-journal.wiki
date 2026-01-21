@@ -4,6 +4,10 @@
 Installation Complete
 <img width="797" height="602" alt="image" src="https://github.com/user-attachments/assets/869c3705-9528-4101-b33c-792e5b766170" />
 
+Main Page
+<img width="803" height="595" alt="image" src="https://github.com/user-attachments/assets/9a2a7a33-42fb-4cf5-928e-59038ea507d4" />
+
+
 Change Password
 <img width="882" height="656" alt="image" src="https://github.com/user-attachments/assets/28bd3146-3fea-469a-8ecb-66995d596854" />
 
