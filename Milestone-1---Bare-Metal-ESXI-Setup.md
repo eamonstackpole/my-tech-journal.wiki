@@ -91,6 +91,13 @@ Under "CD/DVD Drive 1", ensure that the Media path is for the xubuntu ISO filepa
 
 #### Configuration
 
+##### Xubuntu Installation
+
+
+##### Script Setup & Network Configuration
+
+
+## Results
 
 The final result should show two virtual machines under the ESXI Client:
 
