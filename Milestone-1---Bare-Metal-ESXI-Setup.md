@@ -89,6 +89,7 @@ The basic configuration file can be found [here](https://github.com/eamonstackpo
 #### Creation
 
 Configure the operating system settings to match the ones seen in the screenshot below. Xubuntu is a flavor of Ubuntu, so we will select that as the OS under the Linux OS family.
+
 <img width="620" height="405" alt="image" src="https://github.com/user-attachments/assets/a47eaff5-69c4-4f50-aecb-01848f3b714a" />
 
 Just like with 480-FW, select the datastore as the storage type. If you have multiple datastores, select the drive that the ESXI installation is not on to help prevent any damage if something occurs when configuring the virtual machines.
@@ -110,11 +111,11 @@ Under "CD/DVD Drive 1", ensure that the Media path is for the xubuntu ISO filepa
 #### Configuration
 
 ##### Xubuntu Installation
-Chose default options until you reach the applications section, where you should select the Minimal installation for Xubuntu
+Upon installation of Xubuntu, you will be given an Ubuntu desktop UI with a file called "Xubuntu Installer". Run the file and a menu like the one in the screenshot below should appear. Chose default options until you reach the applications section, where you should select the Minimal installation for Xubuntu.
 
 <img width="625" height="416" alt="image" src="https://github.com/user-attachments/assets/ac7360f3-a5e1-4a3b-a6d4-5291827c4f33" />
 
-Create a new account for the device, creating a new user account and naming the host device.
+Then create a new account for the device, creating a new user account and naming the host device.
 
 <img width="622" height="445" alt="image" src="https://github.com/user-attachments/assets/aaff59e7-3db0-4080-b65e-5315c39aefeb" />
 
@@ -122,7 +123,7 @@ Review the configurations on the last page to ensure it is correct before finish
 
 <img width="632" height="438" alt="image" src="https://github.com/user-attachments/assets/aaf466ef-e4a2-4931-8411-aec1c586c4a7" />
 
-**Once the device has turned off, make sure to go into the virtual machine's settings and change the CD/DVD Drive 1 from the ISO file to the host device**
+**Once the device has turned off, make sure to go into the virtual machine's settings and change the CD/DVD Drive 1 from the ISO file to the host device.**
 
 ##### Script Setup & Network Configuration
 
