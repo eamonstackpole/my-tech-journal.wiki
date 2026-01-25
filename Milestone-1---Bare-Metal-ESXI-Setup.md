@@ -1,7 +1,10 @@
 # Milestone 1 - Bare Metal ESXI Setup
 
 ## ESXI Installation
-Installation Complete
+To install ESXI, a bootable USB with ESXI on it needs to be plugged into the server. Using software such as [Rufus](https://rufus.ie/en/) or [Ventoy](https://www.ventoy.net/en/index.html), turn a copy of the ESXI ISO on the X Drive into a bootable system on the USB drive. Then plug the USB drive into the server, then access the server via IPMI on your respective address. On IPMI, go under Remote Control and select "IKVM/HTML5" to access the terminal of the server. While the system is booting, press F11 on the virtual keyboard to enter the BIOS menu. In the BIOS menu have the server boot from the plugged in USB and it will start the installation of ESXI.
+
+When the installation is complete, the following screen will be shown:
+
 <img width="797" height="602" alt="image" src="https://github.com/user-attachments/assets/869c3705-9528-4101-b33c-792e5b766170" />
 
 Main Page
