@@ -54,6 +54,7 @@ Change CDROM to Host Device
 #### Creation
 
 <img width="620" height="405" alt="image" src="https://github.com/user-attachments/assets/a47eaff5-69c4-4f50-aecb-01848f3b714a" />
+
 Chose the datastore as the storage type
 
 <img width="622" height="395" alt="image" src="https://github.com/user-attachments/assets/991e2fa4-bba8-4498-92c1-89ca3a408829" />
