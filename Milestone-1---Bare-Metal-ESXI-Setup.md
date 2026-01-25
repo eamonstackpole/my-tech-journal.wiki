@@ -42,7 +42,25 @@ Virtual Networks upon Completion:
 
 ### 480-FW-Eamon Setup & Configuration
 #### Creation
+Configure the operating system settings to match the ones seen int he screenshot below. vyOS is based on Debian, so we will select that as the OS under the Linux OS family.
 
+<img width="626" height="399" alt="image" src="https://github.com/user-attachments/assets/16682786-4d3e-4d25-be34-097850c88c3a" />
+
+Select the datastore as the storage type
+
+When customizing settings, make sure to add an additional network interface so the router can have an interface for both the Freeman WAN and the 480-Internal LAN
+
+<img width="621" height="391" alt="image" src="https://github.com/user-attachments/assets/dddfaa7d-59c6-48bb-9501-7075110637da" />
+
+Under "Hard Disk 1", ensure that the disk is provisioned thin, as _____
+
+<img width="624" height="169" alt="image" src="https://github.com/user-attachments/assets/b42969aa-711f-4ca8-b3d8-410518ca1192" />
+
+Under "CD/DVD Drive 1", ensure that the Media path is for the xubuntu ISO filepath
+
+<img width="624" height="150" alt="image" src="https://github.com/user-attachments/assets/51855408-8947-41b8-ae4b-3f7e65926362" />
+
+ 
 
 Change CDROM to Host Device
 <img width="798" height="603" alt="image" src="https://github.com/user-attachments/assets/cd353c8d-69fb-4c0b-91e2-128174e0bd18" />
@@ -72,6 +90,12 @@ Under "CD/DVD Drive 1", ensure that the Media path is for the xubuntu ISO filepa
 <img width="623" height="198" alt="image" src="https://github.com/user-attachments/assets/56ad9156-14e3-4aba-a029-ae88ff52b033" />
 
 #### Configuration
+
+
+The final result should show two virtual machines under the ESXI Client:
+
+<img width="621" height="98" alt="image" src="https://github.com/user-attachments/assets/dd98709f-cf11-4645-9fa9-00ca2e79bf7c" />
+
 
 # Sources
 * [VyOS image installation](https://www.flackbox.com/vyos-router-installation-configuration-tutorial#:~:text=Install%20the%20VyOS%20image%20on%20the%20virtual,(it%20boots%20from%20virtual%20CD%20by%20default.))
