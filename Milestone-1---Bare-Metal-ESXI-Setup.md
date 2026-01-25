@@ -23,10 +23,12 @@ Once you have configured everything, reboot the server and try to connect to ESX
 
 ## ESXI Host Client Configurations
 ### ESXI Host Client
+Once you have accessed the IP address, login to ESXI using the root user and the password created during the installation step. Once logged in, you should see a main page similar to the screenshot below:
+
 <img width="1024" height="887" alt="image" src="https://github.com/user-attachments/assets/e3f72479-7932-44a9-be84-52dbd95854bb" />
 
 ### Datastores & Isos
-In my case, I only have one drive on my server so I will only have one datastore. 
+Go to the "Storage" tab and select "New Datastore". If a drive is available to select, create a new datastore. If, like in my case, your server only has one drive on it, you can ignore this step.
 
 <img width="1006" height="195" alt="image" src="https://github.com/user-attachments/assets/fa1c290a-4878-43ef-b046-13ef514c720a" />
 
