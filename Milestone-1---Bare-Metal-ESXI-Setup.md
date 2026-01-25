@@ -108,6 +108,10 @@ Review the configurations on the last page to ensure it is correct before finish
 
 ##### Script Setup & Network Configuration
 
+Edit the IPv4 settings under Wired Connection 1 to give it the 10.0.17.100 address and have its gateway and DNS server point towards 480-FW-Eamon:
+
+<img width="591" height="524" alt="image" src="https://github.com/user-attachments/assets/3268086b-6540-4b5a-a118-a3a395859726" />
+
 
 ## Results
 
