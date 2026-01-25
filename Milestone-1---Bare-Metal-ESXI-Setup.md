@@ -40,12 +40,18 @@ Virtual Networks upon Completion:
 
 ## Creating Virtual Machines
 
+### 480-FW-Eamon Setup & Configuration
+#### Creation
+
+
 Change CDROM to Host Device
 <img width="798" height="603" alt="image" src="https://github.com/user-attachments/assets/cd353c8d-69fb-4c0b-91e2-128174e0bd18" />
 
-### VYOS Configuration
+#### VYOS Configuration
 * ``install image`` command
 
+### 480-MGMT-Eamon Setup & Configuration
+#### Creation
 
 # Sources
 * [VyOS image installation](https://www.flackbox.com/vyos-router-installation-configuration-tutorial#:~:text=Install%20the%20VyOS%20image%20on%20the%20virtual,(it%20boots%20from%20virtual%20CD%20by%20default.))
