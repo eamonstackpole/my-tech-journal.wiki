@@ -3,6 +3,10 @@
 ## ESXI Installation
 To install ESXI, a bootable USB with ESXI on it needs to be plugged into the server. Using software such as [Rufus](https://rufus.ie/en/) or [Ventoy](https://www.ventoy.net/en/index.html), turn a copy of the ESXI ISO on the X Drive into a bootable system on the USB drive. Then plug the USB drive into the server, then access the server via IPMI on your respective address. On IPMI, go under Remote Control and select "IKVM/HTML5" to access the terminal of the server. While the system is booting, press F11 on the virtual keyboard to enter the BIOS menu. In the BIOS menu have the server boot from the plugged in USB and it will start the installation of ESXI.
 
+During installation you will configure the following:
+* Select the drive that ESXI will be installed and formatted on (select a high-storage SSD)
+* Create a root password (**WRITE THE PASSWORD DOWN BECAUSE IF YOU FORGET IT YOU HAVE TO REINSTALL**)
+
 When the installation is complete, the following screen will be shown:
 
 <img width="797" height="602" alt="image" src="https://github.com/user-attachments/assets/869c3705-9528-4101-b33c-792e5b766170" />
