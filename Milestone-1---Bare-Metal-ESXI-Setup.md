@@ -88,9 +88,10 @@ The basic configuration file can be found [here](https://github.com/eamonstackpo
 ### 480-MGMT-Eamon Setup & Configuration
 #### Creation
 
+Configure the operating system settings to match the ones seen in the screenshot below. Xubuntu is a flavor of Ubuntu, so we will select that as the OS under the Linux OS family.
 <img width="620" height="405" alt="image" src="https://github.com/user-attachments/assets/a47eaff5-69c4-4f50-aecb-01848f3b714a" />
 
-Chose the datastore as the storage type
+Just like with 480-FW, select the datastore as the storage type. If you have multiple datastores, select the drive that the ESXI installation is not on to help prevent any damage if something occurs when configuring the virtual machines.
 
 <img width="622" height="395" alt="image" src="https://github.com/user-attachments/assets/991e2fa4-bba8-4498-92c1-89ca3a408829" />
 
@@ -98,11 +99,11 @@ Ensure that the virtual machine has the following settings configured:
 
 <img width="620" height="447" alt="image" src="https://github.com/user-attachments/assets/1ac07ee3-bf32-42ea-ba02-c2fb9e927bf0" />
 
-Under "Hard Disk 1", ensure that the disk is provisioned thin, as _____
+Similar to 480-FW, under "Hard Disk 1", ensure that the disk is provisioned thin, as this allows for flexibility with the amount of storage used by the virtual machine, leading to better allocation and potential future expansion.
 
 <img width="623" height="219" alt="image" src="https://github.com/user-attachments/assets/99bbd2c3-d2d7-40c7-a5b9-4e2fbef1f481" />
 
-Under "CD/DVD Drive 1", ensure that the Media path is for the xubuntu ISO filepath
+Under "CD/DVD Drive 1", ensure that the Media path is for the xubuntu ISO filepath  so that the virtual machine will boot with Xubuntu.
 
 <img width="623" height="198" alt="image" src="https://github.com/user-attachments/assets/56ad9156-14e3-4aba-a029-ae88ff52b033" />
 
