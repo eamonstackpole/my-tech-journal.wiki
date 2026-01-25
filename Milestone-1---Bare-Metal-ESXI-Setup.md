@@ -54,6 +54,23 @@ Change CDROM to Host Device
 #### Creation
 
 <img width="620" height="405" alt="image" src="https://github.com/user-attachments/assets/a47eaff5-69c4-4f50-aecb-01848f3b714a" />
+Chose the datastore as the storage type
+
+<img width="622" height="395" alt="image" src="https://github.com/user-attachments/assets/991e2fa4-bba8-4498-92c1-89ca3a408829" />
+
+Ensure that the virtual machine has the following settings configured:
+
+<img width="620" height="447" alt="image" src="https://github.com/user-attachments/assets/1ac07ee3-bf32-42ea-ba02-c2fb9e927bf0" />
+
+Under "Hard Disk 1", ensure that the disk is provisioned thin, as _____
+
+<img width="623" height="219" alt="image" src="https://github.com/user-attachments/assets/99bbd2c3-d2d7-40c7-a5b9-4e2fbef1f481" />
+
+Under "CD/DVD Drive 1", ensure that the Media path is for the xubuntu ISO filepath
+
+<img width="623" height="198" alt="image" src="https://github.com/user-attachments/assets/56ad9156-14e3-4aba-a029-ae88ff52b033" />
+
+#### Configuration
 
 # Sources
 * [VyOS image installation](https://www.flackbox.com/vyos-router-installation-configuration-tutorial#:~:text=Install%20the%20VyOS%20image%20on%20the%20virtual,(it%20boots%20from%20virtual%20CD%20by%20default.))
