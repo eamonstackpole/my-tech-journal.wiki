@@ -72,7 +72,7 @@ Under "CD/DVD Drive 1", ensure that the Media path is for the vyOS ISO filepath 
 
 <img width="624" height="150" alt="image" src="https://github.com/user-attachments/assets/51855408-8947-41b8-ae4b-3f7e65926362" />
 
-Once the [text]() is completed, go back into the virtual machine's settings and change CDROM to the host device so that it will boot from the virtual machine's hard drive rather than the installer ISO again.
+Once the [vyOS configuration](https://github.com/eamonstackpole/my-tech-journal/wiki/Milestone-1---Bare-Metal-ESXI-Setup#480-mgmt-eamon-setup--configuration) is completed, go back into the virtual machine's settings and change CDROM to the host device so that it will boot from the virtual machine's hard drive rather than the installer ISO again.
 <img width="798" height="603" alt="image" src="https://github.com/user-attachments/assets/cd353c8d-69fb-4c0b-91e2-128174e0bd18" />
 
 #### VYOS Configuration
