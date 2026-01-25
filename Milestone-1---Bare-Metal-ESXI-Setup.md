@@ -104,7 +104,7 @@ Review the configurations on the last page to ensure it is correct before finish
 
 <img width="632" height="438" alt="image" src="https://github.com/user-attachments/assets/aaf466ef-e4a2-4931-8411-aec1c586c4a7" />
 
-** Once the device has turned off, make sure to go into the virtual machine's settings and change the CD/DVD Drive 1 from the ISO file to the host device **
+**Once the device has turned off, make sure to go into the virtual machine's settings and change the CD/DVD Drive 1 from the ISO file to the host device**
 
 ##### Script Setup & Network Configuration
 
