@@ -27,6 +27,10 @@ Creating the Port Group
 
 <img width="477" height="477" alt="image" src="https://github.com/user-attachments/assets/c8351780-b332-4e16-87c8-4dfded14ff3b" />
 
+Virtual Networks upon Completion:
+
+<img width="622" height="136" alt="image" src="https://github.com/user-attachments/assets/604cf2f3-d5ee-4b86-a881-665b422d0d8c" />
+
 
 ## Creating Virtual Machines
 
