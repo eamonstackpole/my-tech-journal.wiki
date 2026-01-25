@@ -37,11 +37,11 @@ Use the Datastore Browser to create a new folder on the datastore for the ISOs t
 <img width="547" height="199" alt="image" src="https://github.com/user-attachments/assets/b61d40e2-7693-4f5c-9fe9-35e18f8c0810" />
 
 ### 480-Internal 
-Creating the virtual switch
+Next we need to create a virtual network for our virtual machines to exist on. First we need to create a virtual switch to allow for network access between the virtual machines and other networks. Select the "Networking" tab, switch to the "Virtual switches section", and select "Add standard virtual switch". Configure the virtual switch as shown in the screenshot below. 
 
 <img width="622" height="310" alt="image" src="https://github.com/user-attachments/assets/1208518f-0aba-4a45-8e59-7be70a7a2ed4" />
 
-Creating the Port Group
+Next, we need to create a port group that allows our virtual machines to connect to the virtual switch we just created on the 480-Internal virtual network. Switch to the "Port groups" section and select "Add port group". Configure it so that it inherits the everything from the vSwitch, as shown in the screenshot below. 
 
 <img width="477" height="477" alt="image" src="https://github.com/user-attachments/assets/c8351780-b332-4e16-87c8-4dfded14ff3b" />
 
