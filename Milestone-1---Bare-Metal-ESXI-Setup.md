@@ -15,9 +15,11 @@ After the reboot, remove the USB drive from the server and have the server boot 
 
 <img width="803" height="595" alt="image" src="https://github.com/user-attachments/assets/9a2a7a33-42fb-4cf5-928e-59038ea507d4" />
 
-After pressing F2, a configuration page should appear. First, ensure that the network interface selected is correct, otherwise 
+After pressing F2, a configuration page should appear. First, ensure that the network interface selected is correct. If the interface does not say "connected", change it to the connected interface. Next, configure the hostname and IPv4 addresses to their respective values.
 
 <img width="882" height="656" alt="image" src="https://github.com/user-attachments/assets/28bd3146-3fea-469a-8ecb-66995d596854" />
+
+Once you have configured everything, reboot the server and try to connect to ESXI using the given IP address.
 
 ## ESXI Host Client Configurations
 ### ESXI Host Client
