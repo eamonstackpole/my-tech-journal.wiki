@@ -12,11 +12,16 @@ Change Password
 <img width="882" height="656" alt="image" src="https://github.com/user-attachments/assets/28bd3146-3fea-469a-8ecb-66995d596854" />
 
 ## ESXI Host Client Configurations
-ESXI Host Client
+### ESXI Host Client
 <img width="1024" height="887" alt="image" src="https://github.com/user-attachments/assets/e3f72479-7932-44a9-be84-52dbd95854bb" />
 
-Datastores
+### Datastores
 <img width="1006" height="195" alt="image" src="https://github.com/user-attachments/assets/fa1c290a-4878-43ef-b046-13ef514c720a" />
+
+### 480-Internal 
+Creating the virtual switch
+<img width="622" height="310" alt="image" src="https://github.com/user-attachments/assets/1208518f-0aba-4a45-8e59-7be70a7a2ed4" />
+
 
 ## Creating Virtual Machines
 
