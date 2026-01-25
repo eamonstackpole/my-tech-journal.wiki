@@ -76,7 +76,14 @@ Once the [vyOS configuration](https://github.com/eamonstackpole/my-tech-journal/
 <img width="798" height="603" alt="image" src="https://github.com/user-attachments/assets/cd353c8d-69fb-4c0b-91e2-128174e0bd18" />
 
 #### VYOS Configuration
-* ``install image`` command
+After configuring the virtual machine, power it on and login into vyOS using the default credentials vyos:vyos. When in the terminal, use the ``install image`` to install vyOS on the virtual machine's drive. Select the default values throughout the installer and reboot the VM. Before turning the VM back on, make sure the boot drive is changed from the ISO file to the virtual machine's hard drive. Afterwards, make the following configurations on the firewall:
+* Assign IP addresses and descriptions to the two interfaces
+* Assign DNS servers and configure DNS settings to allow for the 480-Internal to send DNS queries through the gateway
+* Configure network translation to allow the virtual machines to access physical networks
+* Configure the next hop for all internal network traffic to be the Freeman gateway
+* Assign the hostname and change the vyos account password
+
+The basic configuration file can be found [here](https://github.com/eamonstackpole/my-tech-journal/blob/main/SEC480/vyOS%20configs/Command%20Config/base-config.txt). To export the configuration into a text file, use the [following command](https://github.com/eamonstackpole/my-tech-journal/wiki/VYOS#exporting-configuration).
 
 ### 480-MGMT-Eamon Setup & Configuration
 #### Creation
