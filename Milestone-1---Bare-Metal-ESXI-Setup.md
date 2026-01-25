@@ -16,7 +16,13 @@ Change Password
 <img width="1024" height="887" alt="image" src="https://github.com/user-attachments/assets/e3f72479-7932-44a9-be84-52dbd95854bb" />
 
 ### Datastores & Isos
+In my case, I only have one drive on my server so I will only have one datastore. 
+
 <img width="1006" height="195" alt="image" src="https://github.com/user-attachments/assets/fa1c290a-4878-43ef-b046-13ef514c720a" />
+
+Use the Datastore Browser to create a new folder on the datastore for the ISOs that are going to be used for the virtual machines. In this case, we will install three isos, one for vyos, xubuntu, and windows server, from the shared X drive to the ISO folder.
+ 
+<img width="547" height="199" alt="image" src="https://github.com/user-attachments/assets/b61d40e2-7693-4f5c-9fe9-35e18f8c0810" />
 
 ### 480-Internal 
 Creating the virtual switch
