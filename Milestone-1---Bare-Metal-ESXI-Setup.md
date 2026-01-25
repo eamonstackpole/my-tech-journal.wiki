@@ -20,7 +20,12 @@ Change Password
 
 ### 480-Internal 
 Creating the virtual switch
+
 <img width="622" height="310" alt="image" src="https://github.com/user-attachments/assets/1208518f-0aba-4a45-8e59-7be70a7a2ed4" />
+
+Creating the Port Group
+
+<img width="477" height="477" alt="image" src="https://github.com/user-attachments/assets/c8351780-b332-4e16-87c8-4dfded14ff3b" />
 
 
 ## Creating Virtual Machines
