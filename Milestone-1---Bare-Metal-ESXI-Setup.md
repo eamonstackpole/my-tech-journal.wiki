@@ -126,13 +126,15 @@ Review the configurations on the last page to ensure it is correct before finish
 **Once the device has turned off, make sure to go into the virtual machine's settings and change the CD/DVD Drive 1 from the ISO file to the host device.**
 
 ##### Script Setup & Network Configuration
-
-Edit the IPv4 settings under Wired Connection 1 to give it the 10.0.17.100 address and have its gateway and DNS server point towards 480-FW-Eamon:
+After rebooting and logging into Xubuntu using the account you made, click on the ethernet port icon on the top right of the screen. and select "Edit Connections". Edit the IPv4 settings under Wired Connection 1 to give it the 10.0.17.100 address and have its gateway and DNS server point towards 480-FW-Eamon:
 
 <img width="591" height="524" alt="image" src="https://github.com/user-attachments/assets/3268086b-6540-4b5a-a118-a3a395859726" />
 
-
+After testing to ensure that you have internet connection, use the ``wget`` command to install a script[2] from the CyberRange that will do some configurations to allow for connections and also install google chrome. After the script is finished running, delete the leftover files made and reboot the system. **If your internet connection or DNS did not work properly, try restarting the NetworkManager service.
 ## Results
+If both virtual machines are configured correctly, you can use a ``tracepath`` command on 480-MGMT to connect to champlain.edu through 480-FW, as shown in the screenshot below.
+
+<img width="543" height="125" alt="image" src="https://github.com/user-attachments/assets/f93d1dba-d396-48c8-8fa9-0f7d88aaa016" />
 
 The final result should show two virtual machines under the ESXI Client:
 
@@ -140,5 +142,5 @@ The final result should show two virtual machines under the ESXI Client:
 
 
 # Sources
-* [VyOS image installation](https://www.flackbox.com/vyos-router-installation-configuration-tutorial#:~:text=Install%20the%20VyOS%20image%20on%20the%20virtual,(it%20boots%20from%20virtual%20CD%20by%20default.))
-* [CyberRange Ubuntu VM Setup Script](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-desktop.sh)
+* 1.[VyOS image installation](https://www.flackbox.com/vyos-router-installation-configuration-tutorial#:~:text=Install%20the%20VyOS%20image%20on%20the%20virtual,(it%20boots%20from%20virtual%20CD%20by%20default.))
+* 2.[CyberRange Ubuntu VM Setup Script](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-desktop.sh)
