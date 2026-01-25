@@ -11,18 +11,21 @@ Main Page
 Change Password
 <img width="882" height="656" alt="image" src="https://github.com/user-attachments/assets/28bd3146-3fea-469a-8ecb-66995d596854" />
 
-# ESXI Host Client Configurations
+## ESXI Host Client Configurations
 ESXI Host Client
 <img width="1024" height="887" alt="image" src="https://github.com/user-attachments/assets/e3f72479-7932-44a9-be84-52dbd95854bb" />
 
 Datastores
 <img width="1006" height="195" alt="image" src="https://github.com/user-attachments/assets/fa1c290a-4878-43ef-b046-13ef514c720a" />
 
-# Creating Virtual Machines
+## Creating Virtual Machines
 
 Change CDROM to Host Device
 <img width="798" height="603" alt="image" src="https://github.com/user-attachments/assets/cd353c8d-69fb-4c0b-91e2-128174e0bd18" />
 
-# VYOS Configuration
+### VYOS Configuration
 * ``install image`` command
 
+
+# Sources
+* [VyOS image installation](https://www.flackbox.com/vyos-router-installation-configuration-tutorial#:~:text=Install%20the%20VyOS%20image%20on%20the%20virtual,(it%20boots%20from%20virtual%20CD%20by%20default.))
