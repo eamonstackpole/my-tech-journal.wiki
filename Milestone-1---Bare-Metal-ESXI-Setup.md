@@ -41,11 +41,11 @@ Next we need to create a virtual network for our virtual machines to exist on. F
 
 <img width="622" height="310" alt="image" src="https://github.com/user-attachments/assets/1208518f-0aba-4a45-8e59-7be70a7a2ed4" />
 
-Next, we need to create a port group that allows our virtual machines to connect to the virtual switch we just created on the 480-Internal virtual network. Switch to the "Port groups" section and select "Add port group". Configure it so that it inherits the everything from the vSwitch, as shown in the screenshot below. 
+Next, we need to create a port group that allows our virtual machines to connect to the virtual switch we just created on the 480-Internal virtual network. Switch to the "Port groups" section and select "Add port group". Configure it so that it inherits the everything from the vSwitch, as shown in the screenshot below. This allows for more consistent configurations when more virtual machines are added to the port group.
 
 <img width="477" height="477" alt="image" src="https://github.com/user-attachments/assets/c8351780-b332-4e16-87c8-4dfded14ff3b" />
 
-Virtual Networks upon Completion:
+Once finished, your networking page should look similar to the screenshot below:
 
 <img width="622" height="136" alt="image" src="https://github.com/user-attachments/assets/604cf2f3-d5ee-4b86-a881-665b422d0d8c" />
 
