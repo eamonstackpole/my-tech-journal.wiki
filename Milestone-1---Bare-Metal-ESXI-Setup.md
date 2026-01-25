@@ -54,27 +54,25 @@ Once finished, your networking page should look similar to the screenshot below:
 
 ### 480-FW-Eamon Setup & Configuration
 #### Creation
-Configure the operating system settings to match the ones seen int he screenshot below. vyOS is based on Debian, so we will select that as the OS under the Linux OS family.
+To create the virtual machines, go to the "Virtual Machines" tab and select "Create / Register VM". Configure the operating system settings to match the ones seen in the screenshot below. VyOS is based on Debian, so we will select that as the OS under the Linux OS family.
 
 <img width="626" height="399" alt="image" src="https://github.com/user-attachments/assets/16682786-4d3e-4d25-be34-097850c88c3a" />
 
-Select the datastore as the storage type
+Select the datastore as the storage type. If you have multiple datastores, select the drive that the ESXI installation is not on to help prevent any damage if something occurs when configuring the virtual machines. 
 
-When customizing settings, make sure to add an additional network interface so the router can have an interface for both the Freeman WAN and the 480-Internal LAN
+When customizing settings, make sure to add an additional network interface so the router can have an interface for both the Freeman WAN and the 480-Internal LAN.
 
 <img width="621" height="391" alt="image" src="https://github.com/user-attachments/assets/dddfaa7d-59c6-48bb-9501-7075110637da" />
 
-Under "Hard Disk 1", ensure that the disk is provisioned thin, as _____
+Under "Hard Disk 1", ensure that the disk is provisioned thin, as this allows for flexibility with the amount of storage used by the virtual machine, leading to better allocation and potential future expansion. 
 
 <img width="624" height="169" alt="image" src="https://github.com/user-attachments/assets/b42969aa-711f-4ca8-b3d8-410518ca1192" />
 
-Under "CD/DVD Drive 1", ensure that the Media path is for the xubuntu ISO filepath
+Under "CD/DVD Drive 1", ensure that the Media path is for the vyOS ISO filepath so that the virtual machine will boot with VyOS 
 
 <img width="624" height="150" alt="image" src="https://github.com/user-attachments/assets/51855408-8947-41b8-ae4b-3f7e65926362" />
 
- 
-
-Change CDROM to Host Device
+Once the [[VYOS Configuration]] is completed, go back into the virtual machine's settings and change CDROM to the host device so that it will boot from the virtual machine's hard drive rather than the installer ISO again.
 <img width="798" height="603" alt="image" src="https://github.com/user-attachments/assets/cd353c8d-69fb-4c0b-91e2-128174e0bd18" />
 
 #### VYOS Configuration
