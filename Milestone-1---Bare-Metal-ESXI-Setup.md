@@ -145,4 +145,4 @@ The final result should show two virtual machines under the ESXI Client:
 * 1.[VyOS image installation](https://www.flackbox.com/vyos-router-installation-configuration-tutorial#:~:text=Install%20the%20VyOS%20image%20on%20the%20virtual,(it%20boots%20from%20virtual%20CD%20by%20default.))
 * 2.[CyberRange Ubuntu VM Setup Script](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-desktop.sh)
 
-# [Video](https://drive.google.com/file/d/1fFXhoHkBMSNQBIea6CKrkuBK3YizZawX/view?usp=sharing)
+# [Proof Video](https://drive.google.com/file/d/1fFXhoHkBMSNQBIea6CKrkuBK3YizZawX/view?usp=sharing)
