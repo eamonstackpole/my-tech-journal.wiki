@@ -48,9 +48,9 @@ On this page press CTRL+SHIFT+F3
 
 Ignore the sysprep prompt, go to powershell and run ``sconfig``
 Do the following configurations
-* Press 5
-* Press 9
-* Press #
+* Press 5 and change it to manual update download
+* Press 9 and change timezone to eastern
+* Press 6 and install all updates
 
 Download all updates
 
