@@ -21,7 +21,16 @@ New VM
 
 <img width="999" height="113" alt="image" src="https://github.com/user-attachments/assets/bb968fc0-3e40-48af-8d87-3f213b34c516" />
 
-##
+On boot hold DEL to open windows boot menu, boot is really fast (?)
+
+## Windows Server 2019 Installation
+Timezone
+
+<img width="613" height="450" alt="image" src="https://github.com/user-attachments/assets/2fdde9ff-2c21-4666-9fe1-d643e69b6b24" />
+
+Select Standard- Desktop Experience
+
+<img width="638" height="473" alt="image" src="https://github.com/user-attachments/assets/72f6bbda-68b9-4281-abc8-993cd92099fc" />
 
 
 ## Configuring AD through SSH
