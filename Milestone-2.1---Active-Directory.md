@@ -1,5 +1,22 @@
 # Milestone 2.1 - Active Directory
 
+## Virtual Machine Creation
+Name & Version
+
+<img width="934" height="595" alt="image" src="https://github.com/user-attachments/assets/43a41717-26e2-4e5b-afad-363ab5cf43b4" />
+
+Config
+
+<img width="683" height="485" alt="image" src="https://github.com/user-attachments/assets/9bc04955-5124-4cc8-a3b9-83e99c3c933e" />
+
+Thin provision
+
+<img width="626" height="215" alt="image" src="https://github.com/user-attachments/assets/8155c043-b18c-4dea-ad8c-517f0688942b" />
+
+Iso
+
+<img width="667" height="218" alt="image" src="https://github.com/user-attachments/assets/a981e4e4-3189-4f2b-9dd2-2ea57c2a06b2" />
+
 
 
 ## Configuring AD through SSH
