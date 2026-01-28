@@ -17,6 +17,11 @@ Iso
 
 <img width="667" height="218" alt="image" src="https://github.com/user-attachments/assets/a981e4e4-3189-4f2b-9dd2-2ea57c2a06b2" />
 
+New VM
+
+<img width="999" height="113" alt="image" src="https://github.com/user-attachments/assets/bb968fc0-3e40-48af-8d87-3f213b34c516" />
+
+##
 
 
 ## Configuring AD through SSH
