@@ -42,6 +42,11 @@ select the VM's 90 GB drive
 
 <img width="634" height="475" alt="image" src="https://github.com/user-attachments/assets/83275c0e-d1c6-43e2-889b-92c66990eed4" />
 
+On this page press CTRL+SHIFT+F3
+
+<img width="994" height="795" alt="image" src="https://github.com/user-attachments/assets/ababbcc2-82d3-4400-b30f-58d133400f5f" />
+
+
 
 
 ## Configuring AD through SSH
