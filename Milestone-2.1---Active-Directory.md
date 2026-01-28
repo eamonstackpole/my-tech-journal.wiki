@@ -34,9 +34,14 @@ Select Standard- Desktop Experience
 
 Agree to the license terms
 
-Do custom install and select the VM's 90 GB drive
+Do custom install
 
 <img width="637" height="477" alt="image" src="https://github.com/user-attachments/assets/c6f004e6-c42b-48bb-90ad-49c3aa934b67" />
+
+select the VM's 90 GB drive
+
+<img width="634" height="475" alt="image" src="https://github.com/user-attachments/assets/83275c0e-d1c6-43e2-889b-92c66990eed4" />
+
 
 
 ## Configuring AD through SSH
