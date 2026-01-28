@@ -46,6 +46,15 @@ On this page press CTRL+SHIFT+F3
 
 <img width="994" height="795" alt="image" src="https://github.com/user-attachments/assets/ababbcc2-82d3-4400-b30f-58d133400f5f" />
 
+Ignore the sysprep prompt, go to powershell and run ``sconfig``
+Do the following configurations
+* Press 5
+* Press 9
+* Press #
+
+Download all updates
+
+<img width="957" height="461" alt="image" src="https://github.com/user-attachments/assets/0c7c10c4-1f05-492e-a32d-c9f259691695" />
 
 
 
