@@ -88,6 +88,7 @@ After device shuts down, remove the ISO from the device. Check the network adapt
 
 ## Configuring AD through SSH
 
+In order to SSH, we must first configure the network adapter and settings on domain controller so it can be SSH'd to. 
 
 
 
