@@ -60,7 +60,7 @@ Install VmWare Tools
 
 <img width="450" height="258" alt="Screenshot 2026-01-31 152557" src="https://github.com/user-attachments/assets/18223491-7b59-4026-8d56-259760ef17e8" />
 
-
+It will mount a drive on the device, and run the setup64.exe file on the drive. Once the installer is finished, restart the device.
 
 
 ## Configuring AD through SSH
