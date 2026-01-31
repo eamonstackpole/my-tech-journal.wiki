@@ -88,9 +88,14 @@ After device shuts down, remove the ISO from the device. Check the network adapt
 
 ## Configuring AD through SSH
 
-In order to SSH, we must first configure the network adapter and settings on domain controller so it can be SSH'd to. Also make sure to rename the device before configuring AD and creating a local forest.
+In order to SSH, we must first configure the network adapter and settings on domain controller so it can be SSH'd to. 
 
 <img width="401" height="455" alt="image" src="https://github.com/user-attachments/assets/dd1b082a-2f63-4fe3-8d05-13ae4df7df16" />
+
+Also make sure to rename the device before configuring AD and creating a local forest.
+
+<img width="857" height="241" alt="image" src="https://github.com/user-attachments/assets/a0c80408-cf51-4229-a6b2-8f938513f2ed" />
+
 
 
 
