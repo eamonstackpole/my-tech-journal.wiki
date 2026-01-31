@@ -96,11 +96,17 @@ Also make sure to rename the device before configuring AD and creating a local f
 
 <img width="857" height="241" alt="image" src="https://github.com/user-attachments/assets/a0c80408-cf51-4229-a6b2-8f938513f2ed" />
 
-Install AD Domain Services
+### Install AD Domain Services & Create Forest
+
+Install Domain-Services
 
 <img width="836" height="198" alt="image" src="https://github.com/user-attachments/assets/e9917d8c-f8f3-4728-941d-7e060000d6a5" />
 
 
+
+### Install DNS
+
+### Install DHCP
 
 # Notes
 * Sysprep - removes identifiers and prepares the system to be mass cloned/copied in the future
