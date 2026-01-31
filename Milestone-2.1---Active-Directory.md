@@ -56,6 +56,11 @@ Download all updates
 
 <img width="957" height="461" alt="image" src="https://github.com/user-attachments/assets/0c7c10c4-1f05-492e-a32d-c9f259691695" />
 
+Install VmWare Tools
+
+<img width="450" height="258" alt="Screenshot 2026-01-31 152557" src="https://github.com/user-attachments/assets/18223491-7b59-4026-8d56-259760ef17e8" />
+
+
 
 
 ## Configuring AD through SSH
