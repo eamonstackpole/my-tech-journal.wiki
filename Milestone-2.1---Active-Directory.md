@@ -96,7 +96,9 @@ Also make sure to rename the device before configuring AD and creating a local f
 
 <img width="857" height="241" alt="image" src="https://github.com/user-attachments/assets/a0c80408-cf51-4229-a6b2-8f938513f2ed" />
 
+Install AD Domain Services
 
+<img width="844" height="134" alt="image" src="https://github.com/user-attachments/assets/c8b67906-c049-4ffd-adc6-af5e5d8a9fc1" />
 
 
 
