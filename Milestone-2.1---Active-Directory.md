@@ -77,6 +77,9 @@ Run the following commands from the script (Do not run them at the same time!)
 
 REBOOT DEVICE BEFORE THE FOLLOWING COMMAND
 * ``C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml`` -
+
+<img width="856" height="487" alt="image" src="https://github.com/user-attachments/assets/7a08209a-2aee-4a88-af25-3967d1fb92a2" />
+
 * ``powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c`` - Sets power to high performance (Not Neccessary)
 ## Configuring AD through SSH
 
