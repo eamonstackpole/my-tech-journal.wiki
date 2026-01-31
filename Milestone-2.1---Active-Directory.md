@@ -84,7 +84,7 @@ REBOOT DEVICE BEFORE THE FOLLOWING COMMAND
 
 ### Snapshot
 
-
+After device shuts down, remove the ISO from the device. Check the network adapter for a MAC address, if it has one remove the network adapter and add a new one. Finally, change the CDROM to the host device, and create a snapshot.
 
 ## Configuring AD through SSH
 
