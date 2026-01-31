@@ -74,6 +74,7 @@ Run the following commands from the script (Do not run them at the same time!)
 * ``New-LocalUser -Name deployer -Password $pw -AccountNeverExpires -PasswordNeverExpires:$true`` - Creates the deployer user using the secured string password from before
 * ``Add-LocalGroupMember -Group Administrators -Member deployer`` -
 * ``wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/unattend.xml -Outfile C:\Unattend.xml`` -
+
 REBOOT DEVICE BEFORE THE FOLLOWING COMMAND
 * ``C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml`` -
 * ``powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c`` - Sets power to high performance
