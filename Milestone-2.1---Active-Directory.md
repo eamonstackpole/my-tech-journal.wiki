@@ -68,14 +68,14 @@ Run the following commands from the script (Do not run them at the same time!)
 * ``Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`` - Adds the SSH service to the devce
 * ``Start-Service sshd`` - Starts the SSH service
 * ``Set-Service -Name sshd -StartupType 'Automatic'`` -Configures the SSH service to start on boot automatically
-* ``Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true``
-* ``New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force``
-* ``New-LocalUser -Name deployer -Password (put your password) -AccountNeverExpires -PasswordNeverExpires:$true``
-* ``Add-LocalGroupMember -Group Administrators -Member deployer``
-* ``wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/unattend.xml -Outfile C:\Unattend.xml``
+* ``Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true`` - 
+* ``New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`` -
+* ``New-LocalUser -Name deployer -Password (put your password) -AccountNeverExpires -PasswordNeverExpires:$true`` -
+* ``Add-LocalGroupMember -Group Administrators -Member deployer`` -
+* ``wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/unattend.xml -Outfile C:\Unattend.xml`` -
 REBOOT DEVICE BEFORE THE FOLLOWING COMMAND
-* ``C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml``
-* ``powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c``
+* ``C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml`` -
+* ``powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c`` - Sets power to high performance
 ## Configuring AD through SSH
 
 
