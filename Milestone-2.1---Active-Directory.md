@@ -139,6 +139,16 @@ PTR Records
 
 ### Install DHCP
 
+Install the Windows Feature
+
+<img width="707" height="118" alt="image" src="https://github.com/user-attachments/assets/dd0cd0ce-4592-4611-96e1-e08ed141b5e9" />
+
+Create Security Groups for DHCP and restart the service
+
+<img width="648" height="125" alt="image" src="https://github.com/user-attachments/assets/039258e5-2689-4625-b813-bbc63191f90a" />
+
+
+
 # Notes
 * Sysprep - removes identifiers and prepares the system to be mass cloned/copied in the future
 
