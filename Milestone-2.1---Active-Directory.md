@@ -106,10 +106,10 @@ Run ``Install-ADDSForest -DomainName "domain.local" to create a New Forest, crea
 
 <img width="700" height="167" alt="image" src="https://github.com/user-attachments/assets/0615299d-3f72-4d06-9c8e-b2bbfbddb948" />
 
-
-
-
 ### Install DNS
+
+According to Microsoft's documentation, the DNS functionality is already installed if you used the ``Install-ADDSForest`` command. 
+
 
 ### Install DHCP
 
