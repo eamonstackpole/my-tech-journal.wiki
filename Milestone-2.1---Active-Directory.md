@@ -116,6 +116,15 @@ Create a reverse lookup zone for the 10.0.17.0 network to allow for PTR records 
 
 Use the command ``Add-DnsServerResourceRecordA -Name "name" -ZoneName "yourname.local" -IPv4Address "X.X.X.X" -CreatePTR`` to make the majority of the records.
 
+A Records
+
+<img width="1122" height="223" alt="image" src="https://github.com/user-attachments/assets/c1292858-e8c9-409d-a70a-b9db86615462" />
+
+PTR Records
+
+<img width="1106" height="187" alt="image" src="https://github.com/user-attachments/assets/8cf0e1b1-2d60-4f52-a30f-075cb84d091b" />
+
+
 ### Remote Desktop
 
 ### Install DHCP
