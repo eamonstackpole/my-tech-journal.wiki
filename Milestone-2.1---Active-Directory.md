@@ -149,6 +149,7 @@ Create Security Groups for DHCP and restart the service
 
 * ``Add-DHCPServerv4Scope -Name "480-Internal Scope" -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active`` -
 * ``Set-DhcpServerv4Scope -ScopeID 10.0.17.0 -LeaseDuration 1.00:00:00`` - Sets the lease duration to a day
+* ``Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain eamon.local -DnsServer 10.0.17.4 -Router 10.0.17.2`` -
 
 # Notes
 * Sysprep - removes identifiers and prepares the system to be mass cloned/copied in the future
