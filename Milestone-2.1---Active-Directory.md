@@ -127,6 +127,11 @@ PTR Records
 
 ### Remote Desktop
 
+* ``Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -name "fDenyTSConnections" -value 0`` - Enables RDP
+* ``Enable-NetFirewallRule -DisplayGroup "Remote Desktop"`` - Enables the default Firewall Ruleset to allow for RDP
+* ``Set-ItemProperty -Path 'HKLM:\SYSTEM\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp' -Name “UserAuthentication” -Value 1`` - Requires User Authentication/Login before they can use RDP
+
+
 ### Install DHCP
 
 # Notes
