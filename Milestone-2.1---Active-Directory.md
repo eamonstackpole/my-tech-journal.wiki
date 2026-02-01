@@ -147,7 +147,8 @@ Create Security Groups for DHCP and restart the service
 
 <img width="648" height="125" alt="image" src="https://github.com/user-attachments/assets/039258e5-2689-4625-b813-bbc63191f90a" />
 
-
+* ``Add-DHCPServerv4Scope -Name "480-Internal Scope" -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active`` -
+* ``Set-DhcpServerv4Scope -ScopeID 10.0.17.0 -LeaseDuration 1.00:00:00`` - Sets the lease duration to a day
 
 # Notes
 * Sysprep - removes identifiers and prepares the system to be mass cloned/copied in the future
