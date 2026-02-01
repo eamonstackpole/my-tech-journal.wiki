@@ -151,6 +151,9 @@ Create Security Groups for DHCP and restart the service
 * ``Set-DhcpServerv4Scope -ScopeID 10.0.17.0 -LeaseDuration 1.00:00:00`` - Sets the lease duration to a day
 * ``Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain eamon.local -DnsServer 10.0.17.4 -Router 10.0.17.2`` -
 
+<img width="876" height="165" alt="image" src="https://github.com/user-attachments/assets/0b271fa9-5d23-4dfb-a0a6-a7aed1dfb96b" />
+
+
 * ``Add-DhcpServerInDC -DnsName eamon.local -IpAddress 10.0.17.4`` -
 * ``Get-DhcpServerInDC`` - Checks
 
