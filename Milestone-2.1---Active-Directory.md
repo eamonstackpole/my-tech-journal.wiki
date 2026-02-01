@@ -110,6 +110,7 @@ Run ``Install-ADDSForest -DomainName "domain.local" to create a New Forest, crea
 
 According to Microsoft's documentation, the DNS functionality is already installed if you used the ``Install-ADDSForest`` command. 
 
+### Remote Desktop
 
 ### Install DHCP
 
