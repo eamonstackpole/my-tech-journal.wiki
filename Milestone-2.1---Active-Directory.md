@@ -131,6 +131,11 @@ PTR Records
 * ``Enable-NetFirewallRule -DisplayGroup "Remote Desktop"`` - Enables the default Firewall Ruleset to allow for RDP
 * ``Set-ItemProperty -Path 'HKLM:\SYSTEM\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp' -Name “UserAuthentication” -Value 1`` - Requires User Authentication/Login before they can use RDP
 
+### Admin User Creation
+* ``
+
+<img width="1240" height="430" alt="image" src="https://github.com/user-attachments/assets/5ead6963-639a-4724-8a9f-d94296bb47e5" />
+
 
 ### Install DHCP
 
@@ -140,3 +145,4 @@ PTR Records
 # Sources
 * https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/install-active-directory-domain-services--level-100-
 * https://learn.microsoft.com/en-us/powershell/module/dnsserver/add-dnsserverresourcerecorda?view=windowsserver2025-ps
+* https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-aduser?view=windowsserver2025-ps
