@@ -116,3 +116,7 @@ According to Microsoft's documentation, the DNS functionality is already install
 
 # Notes
 * Sysprep - removes identifiers and prepares the system to be mass cloned/copied in the future
+
+# Sources
+* https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/deploy/install-active-directory-domain-services--level-100-
+* https://learn.microsoft.com/en-us/powershell/module/dnsserver/add-dnsserverresourcerecorda?view=windowsserver2025-ps
