@@ -102,6 +102,11 @@ Install Domain-Services
 
 <img width="836" height="198" alt="image" src="https://github.com/user-attachments/assets/e9917d8c-f8f3-4728-941d-7e060000d6a5" />
 
+Run ``Install-ADDSForest -DomainName "domain.local" to create a New Forest, create a DSRM password (MAKE SURE TO REMEMBER THIS PASSWORD ASWELL), press enter or Y to start the install. After the installation the SSH connection should break due to the device rebooting, similar to below:
+
+<img width="700" height="167" alt="image" src="https://github.com/user-attachments/assets/0615299d-3f72-4d06-9c8e-b2bbfbddb948" />
+
+
 
 
 ### Install DNS
