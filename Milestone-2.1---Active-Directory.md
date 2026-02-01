@@ -110,6 +110,12 @@ Run ``Install-ADDSForest -DomainName "domain.local" to create a New Forest, crea
 
 According to Microsoft's documentation, the DNS functionality is already installed if you used the ``Install-ADDSForest`` command. 
 
+Create a reverse lookup zone for the 10.0.17.0 network to allow for PTR records to be created.
+
+<img width="1007" height="205" alt="image" src="https://github.com/user-attachments/assets/742ad77d-f0ee-475a-9856-16923e45c427" />
+
+Use the command ``Add-DnsServerResourceRecordA -Name "name" -ZoneName "yourname.local" -IPv4Address "X.X.X.X" -CreatePTR`` to make the majority of the records.
+
 ### Remote Desktop
 
 ### Install DHCP
