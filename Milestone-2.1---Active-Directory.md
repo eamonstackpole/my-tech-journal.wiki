@@ -110,17 +110,17 @@ Run ``Install-ADDSForest -DomainName "domain.local" to create a New Forest, crea
 
 According to Microsoft's documentation, the DNS functionality is already installed if you used the ``Install-ADDSForest`` command. 
 
-Create a reverse lookup zone for the 10.0.17.0 network to allow for PTR records to be created.
+Create a reverse lookup zone for the 10.0.17.0 network to allow for PTR records to be created. By using the ``Add-DnsServerPrimaryZone`` command, a reverse lookup zone can be created, which should be named "17.0.10.in-addr.arpa", as shown in the screenshot below.
 
 <img width="1007" height="205" alt="image" src="https://github.com/user-attachments/assets/742ad77d-f0ee-475a-9856-16923e45c427" />
 
-Use the command ``Add-DnsServerResourceRecordA -Name "name" -ZoneName "yourname.local" -IPv4Address "X.X.X.X" -CreatePTR`` to make the majority of the records.
+Use the command ``Add-DnsServerResourceRecordA -Name "name" -ZoneName "yourname.local" -IPv4Address "X.X.X.X" -CreatePTR`` to make the majority of the records. The ``-CreatePTR`` option will automatically create the respective PTR record for each A record generated. 
 
-A Records
+Using the ``Get-DnsServerResourceRecord`` command we can see the newly created A records under the "eamon.local" zone.
 
 <img width="1122" height="223" alt="image" src="https://github.com/user-attachments/assets/c1292858-e8c9-409d-a70a-b9db86615462" />
 
-PTR Records
+Using the ``Get-DnsServerResourceRecord`` command we can see the newly created PTR records under the "17.0.10.in-addr.arpa" reverse lookup zone.
 
 <img width="1106" height="187" alt="image" src="https://github.com/user-attachments/assets/8cf0e1b1-2d60-4f52-a30f-075cb84d091b" />
 
