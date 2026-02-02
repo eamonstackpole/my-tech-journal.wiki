@@ -150,9 +150,9 @@ Create Security Groups for DHCP and restart the service
 
 <img width="648" height="125" alt="image" src="https://github.com/user-attachments/assets/039258e5-2689-4625-b813-bbc63191f90a" />
 
-* ``Add-DHCPServerv4Scope -Name "480-Internal Scope" -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active`` -
+* ``Add-DHCPServerv4Scope -Name "480-Internal Scope" -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active`` - Creates a new DHCP scope for our 480-Internal network
 * ``Set-DhcpServerv4Scope -ScopeID 10.0.17.0 -LeaseDuration 1.00:00:00`` - Sets the lease duration to a day
-* ``Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain eamon.local -DnsServer 10.0.17.4 -Router 10.0.17.2`` -
+* ``Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain eamon.local -DnsServer 10.0.17.4 -Router 10.0.17.2`` - Configures IPv4 options such as the DHCP scope, domain, dns and gateway addresses
 
 By running the ``Get-DhcpServer4Scope`` command, we can see the configuration for the DHCP server, showing the correct network address, subnet mask, IP ranges, and lease duration. This means that we have successfully configured the DHCP server's leasing settings.
 
