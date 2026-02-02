@@ -1,15 +1,17 @@
 # Milestone 2.1 - Active Directory
 
 ## Virtual Machine Creation
-Name & Version
+
+Before installing Active Directory on the network, we need to create a Domain Controller which the Active Directory and the devices within it can be managed and controlled from. Create a new virtual machine named 480-DC and have the Guest OS be Windows Server 2019, as shown below.
 
 <img width="934" height="595" alt="image" src="https://github.com/user-attachments/assets/43a41717-26e2-4e5b-afad-363ab5cf43b4" />
 
-Config
+Configure the virtual machine to have the following resources shown in the screenshot below. Since this device will be housing multiple functionalities such as DNS, DHCP, and logging, the virtual machine needs more storage and computing power than normal. 
 
 <img width="683" height="485" alt="image" src="https://github.com/user-attachments/assets/9bc04955-5124-4cc8-a3b9-83e99c3c933e" />
 
-Thin provision
+Like always, Under "Hard Disk 1", ensure that the disk is provisioned thin, as this allows for flexibility with the amount of storage used by the virtual machine, leading to better allocation and potential future expansion.
+
 
 <img width="626" height="215" alt="image" src="https://github.com/user-attachments/assets/8155c043-b18c-4dea-ad8c-517f0688942b" />
 
