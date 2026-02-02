@@ -19,32 +19,29 @@ Under "CD/DVD Drive 1", ensure that the Media path is for the Windows Server ISO
 
 <img width="667" height="218" alt="image" src="https://github.com/user-attachments/assets/a981e4e4-3189-4f2b-9dd2-2ea57c2a06b2" />
 
-New VM
+Once you are done with the configuration and creating the virtual machine, it should appear under the "Virtual Machines" tab, as shown below.
 
 <img width="999" height="113" alt="image" src="https://github.com/user-attachments/assets/bb968fc0-3e40-48af-8d87-3f213b34c516" />
 
-On boot hold DEL to open windows boot menu, boot is really fast (?)
 
 ## Windows Server 2019 Installation
-Timezone
+After turning on the virtual machine, hold DEL to open BIOS, as the boot window is extremely short on Windows Server. A Windows Setup window similar to the one below should appear, and this will begin the Installer process.
 
 <img width="613" height="450" alt="image" src="https://github.com/user-attachments/assets/2fdde9ff-2c21-4666-9fe1-d643e69b6b24" />
 
-Select Standard- Desktop Experience
+Select Standard Desktop Experience as you cannot enter Audit mode on Server Core. 
 
 <img width="638" height="473" alt="image" src="https://github.com/user-attachments/assets/72f6bbda-68b9-4281-abc8-993cd92099fc" />
 
-Agree to the license terms
-
-Do custom install
+Agree to the license terms and select the custom install for Windows.
 
 <img width="637" height="477" alt="image" src="https://github.com/user-attachments/assets/c6f004e6-c42b-48bb-90ad-49c3aa934b67" />
 
-select the VM's 90 GB drive
+Select the VM's 90 GB drive for the location to install Windows on.
 
 <img width="634" height="475" alt="image" src="https://github.com/user-attachments/assets/83275c0e-d1c6-43e2-889b-92c66990eed4" />
 
-On this page press CTRL+SHIFT+F3
+On this page press CTRL+SHIFT+F3 to enter Audit Mode and create a password for the Administrator account on the device. **Make sure you write this password down and do not forget it**
 
 <img width="994" height="795" alt="image" src="https://github.com/user-attachments/assets/ababbcc2-82d3-4400-b30f-58d133400f5f" />
 
