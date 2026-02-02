@@ -15,7 +15,7 @@ Like always, Under "Hard Disk 1", ensure that the disk is provisioned thin, as t
 
 <img width="626" height="215" alt="image" src="https://github.com/user-attachments/assets/8155c043-b18c-4dea-ad8c-517f0688942b" />
 
-Iso
+Under "CD/DVD Drive 1", ensure that the Media path is for the Windows Server ISO filepath so that the virtual machine will boot with Windows Server.
 
 <img width="667" height="218" alt="image" src="https://github.com/user-attachments/assets/a981e4e4-3189-4f2b-9dd2-2ea57c2a06b2" />
 
