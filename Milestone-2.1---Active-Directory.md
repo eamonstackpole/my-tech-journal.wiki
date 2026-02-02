@@ -61,7 +61,7 @@ Install VmWare Tools on the virtual machine by navigating to the VM's page on ES
 
 It will mount a drive on the device, and run the setup64.exe file on the drive. Once the installer is finished, restart the device.
 
-Sysprep Script
+### Sysprep Script
 
 Run the following commands from the script (Do not run them at the same time!)
 * ``Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`` - Adds the SSH service to the devce
@@ -132,7 +132,7 @@ Using the ``Get-DnsServerResourceRecord`` command we can see the newly created P
 * ``Set-ItemProperty -Path 'HKLM:\SYSTEM\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp' -Name “UserAuthentication” -Value 1`` - Requires User Authentication/Login before they can use RDP
 
 ### Admin User Creation
-* ``
+* ``New-ADUser -Name "Name" -GivenName "FirstName" -Surname "LastName" -SamAccount "Username" -UserPrincipalName "Username" -AccountPassword $pw - Enabled $true`` - Creates a new Active Directory User Account (requires doing the password storing method used 
 
 <img width="1240" height="430" alt="image" src="https://github.com/user-attachments/assets/5ead6963-639a-4724-8a9f-d94296bb47e5" />
 
