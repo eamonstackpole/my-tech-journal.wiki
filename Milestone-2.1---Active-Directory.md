@@ -133,6 +133,9 @@ Using the ``Get-DnsServerResourceRecord`` command we can see the newly created P
 
 ### Admin User Creation
 * ``New-ADUser -Name "Name" -GivenName "FirstName" -Surname "LastName" -SamAccount "Username" -UserPrincipalName "Username" -AccountPassword $pw - Enabled $true`` - Creates a new Active Directory User Account (requires doing the password storing method used in the [sysprep step](https://github.com/eamonstackpole/my-tech-journal/wiki/Milestone-2.1---Active-Directory#sysprep-script) 
+* ``Add-ADGroupMember -Identity "Domain Admins" -Members "SamAccountName" - Adds the user to the Domain Administrator group 
+
+Using the ``Get-ADPrincipalGroupMembership`` command against our administrator account, it shows that the account is part of the Domain Admins group. This means that the account is successfully configured to be a domain administrator.
 
 <img width="1240" height="430" alt="image" src="https://github.com/user-attachments/assets/5ead6963-639a-4724-8a9f-d94296bb47e5" />
 
