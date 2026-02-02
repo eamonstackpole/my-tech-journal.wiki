@@ -151,11 +151,15 @@ Create Security Groups for DHCP and restart the service
 * ``Set-DhcpServerv4Scope -ScopeID 10.0.17.0 -LeaseDuration 1.00:00:00`` - Sets the lease duration to a day
 * ``Set-DHCPServerv4OptionValue -ScopeID 10.0.17.0 -DnsDomain eamon.local -DnsServer 10.0.17.4 -Router 10.0.17.2`` -
 
+By running the ``Get-DhcpServer4Scope`` command, we can see the configuration for the DHCP server, showing the correct network address, subnet mask, IP ranges, and lease duration. This means that we have successfully configured the DHCP server's leasing settings.
+
 <img width="876" height="165" alt="image" src="https://github.com/user-attachments/assets/0b271fa9-5d23-4dfb-a0a6-a7aed1dfb96b" />
 
 
-* ``Add-DhcpServerInDC -DnsName eamon.local -IpAddress 10.0.17.4`` -
-* ``Get-DhcpServerInDC`` - Checks
+* ``Add-DhcpServerInDC -DnsName eamon.local -IpAddress 10.0.17.4`` - Adds the domain controller as an authorized DHCP server for the active directory domain
+* ``Get-DhcpServerInDC`` - Lists the authorized DHCP servers on the active directory domain
+
+As shown in the screenshot below, the domain controller's IP address is listed as one of the authorized DHCP servers on eamon.local, meaning that the DHCP server has been successfully added to the domain.
 
 <img width="805" height="125" alt="image" src="https://github.com/user-attachments/assets/f29e6814-ac78-48a6-9771-09c8ce72df31" />
 
