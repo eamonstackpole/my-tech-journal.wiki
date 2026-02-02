@@ -132,7 +132,7 @@ Using the ``Get-DnsServerResourceRecord`` command we can see the newly created P
 * ``Set-ItemProperty -Path 'HKLM:\SYSTEM\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp' -Name “UserAuthentication” -Value 1`` - Requires User Authentication/Login before they can use RDP
 
 ### Admin User Creation
-* ``New-ADUser -Name "Name" -GivenName "FirstName" -Surname "LastName" -SamAccount "Username" -UserPrincipalName "Username" -AccountPassword $pw - Enabled $true`` - Creates a new Active Directory User Account (requires doing the password storing method used 
+* ``New-ADUser -Name "Name" -GivenName "FirstName" -Surname "LastName" -SamAccount "Username" -UserPrincipalName "Username" -AccountPassword $pw - Enabled $true`` - Creates a new Active Directory User Account (requires doing the password storing method used in the [sysprep step](https://github.com/eamonstackpole/my-tech-journal/wiki/Milestone-2.1---Active-Directory#sysprep-script) 
 
 <img width="1240" height="430" alt="image" src="https://github.com/user-attachments/assets/5ead6963-639a-4724-8a9f-d94296bb47e5" />
 
