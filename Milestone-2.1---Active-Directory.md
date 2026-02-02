@@ -67,16 +67,17 @@ Run the following commands from the script (Do not run them at the same time!)
 * ``Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`` - Adds the SSH service to the devce
 * ``Start-Service sshd`` - Starts the SSH service
 * ``Set-Service -Name sshd -StartupType 'Automatic'`` -Configures the SSH service to start on boot automatically
-* ``Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true`` - 
-* ``New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`` -
+* ``Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true`` - Forces Powershell to ask for credentials in console rather than a GUI (Used to allow for automation)
+* ``New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`` - Changes the default shell for SSH to be powershell instead of cmd
 * ``$pw = Read-Host -AsSecureString`` - Stores the password you want for deployer as a secured string variable
 * ``New-LocalUser -Name deployer -Password $pw -AccountNeverExpires -PasswordNeverExpires:$true`` - Creates the deployer user using the secured string password from before
-* ``Add-LocalGroupMember -Group Administrators -Member deployer`` -
-* ``wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/unattend.xml -Outfile C:\Unattend.xml`` -
+* ``Add-LocalGroupMember -Group Administrators -Member deployer`` - Adds the deployer user to the local administrator group
+* ``wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/windows/unattend.xml -Outfile C:\Unattend.xml`` - Downloads the CyberRange's unattend file, which contains configurations and options for an installation process
 
 REBOOT DEVICE BEFORE THE FOLLOWING COMMAND
-* ``C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml`` -
+* ``C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml`` - Uses sysprep command to format the device using the CyberRange unattend file to automate the setup process
 
+Upon running the sysprep command, a progress window should appear, as shown below. 
 <img width="856" height="487" alt="image" src="https://github.com/user-attachments/assets/7a08209a-2aee-4a88-af25-3967d1fb92a2" />
 
 * ``powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c`` - Sets power to high performance (Not Neccessary)
