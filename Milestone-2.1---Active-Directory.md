@@ -51,11 +51,11 @@ Do the following configurations
 * Press 9 and change timezone to eastern
 * Press 6 and install all updates
 
-Download all updates
+Download all updates, this may take multiple installs and reboots. Continue this process until it says that there are no more updates to install.
 
 <img width="957" height="461" alt="image" src="https://github.com/user-attachments/assets/0c7c10c4-1f05-492e-a32d-c9f259691695" />
 
-Install VmWare Tools
+Install VmWare Tools on the virtual machine by navigating to the VM's page on ESXI. Select the settings button, and go to Console then Install VMWare Tools as shown in the screenshot below.
 
 <img width="450" height="258" alt="Screenshot 2026-01-31 152557" src="https://github.com/user-attachments/assets/18223491-7b59-4026-8d56-259760ef17e8" />
 
