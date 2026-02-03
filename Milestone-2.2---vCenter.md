@@ -63,3 +63,6 @@ Login with credentials
 
 <img width="503" height="591" alt="image" src="https://github.com/user-attachments/assets/db38fa48-0b0b-4af1-aa27-97e0d819e8ec" />
 
+Load into Main Client GUI
+
+<img width="1109" height="757" alt="image" src="https://github.com/user-attachments/assets/29b85c9d-65d8-4327-9a58-5c384d0dfb22" />
