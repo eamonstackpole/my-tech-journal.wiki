@@ -12,4 +12,4 @@ Change ESXI Host Time Settings to NTP
 
 Make DNS Record for ESXI Host
 
-<img width="904" height="316" alt="image" src="https://github.com/user-attachments/assets/60fc474c-d521-4d63-b5be-c6ec39bb2f45" />
+<img width="527" height="270" alt="image" src="https://github.com/user-attachments/assets/b462bf67-4205-4d32-b330-e9bc8e992261" />
