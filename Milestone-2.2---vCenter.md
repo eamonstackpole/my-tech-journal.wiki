@@ -37,7 +37,7 @@ Select Install Option
 
 * Review the configurations and hit Finish
 
-It should begin to Install VCSA
+It should begin to Install Stage 1 of VCSA
 
 <img width="954" height="259" alt="image" src="https://github.com/user-attachments/assets/8b6d0182-b369-4fbb-9f5f-6e5f51fff2ca" />
 
@@ -45,3 +45,12 @@ First Stage Installation Complete
 
 <img width="967" height="476" alt="image" src="https://github.com/user-attachments/assets/61990d48-e326-49e8-95d1-2bacb6959087" />
 
+* Synchronize time with NTP servers (pool.ntp.org)
+* Create a new Single Sign On (SSO) domain called "vsphere.local"
+* Create a new SSO password for the administrator account (can use same from earlier)
+* Opt out of joining VMware's Customer Experience Improvement Program (CEIP)
+* Review Configurations and select Finish
+
+It should begin to Install Stage 2 of VCSA
+
+<img width="939" height="251" alt="image" src="https://github.com/user-attachments/assets/b7de41f4-3746-4f19-9c8a-d633dc23931d" />
