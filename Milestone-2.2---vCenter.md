@@ -9,3 +9,7 @@ Change DNS to DC1 and set search domain to eamon.local
 Change ESXI Host Time Settings to NTP
 
 <img width="800" height="363" alt="image" src="https://github.com/user-attachments/assets/a05f65f2-9c35-42c6-ac03-161d962381a3" />
+
+Make DNS Record for ESXI Host
+
+<img width="904" height="316" alt="image" src="https://github.com/user-attachments/assets/60fc474c-d521-4d63-b5be-c6ec39bb2f45" />
