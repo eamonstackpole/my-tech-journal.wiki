@@ -17,3 +17,8 @@ Make DNS Record for ESXI Host
 Mount VSCA ISO on MGMT1
 
 <img width="783" height="285" alt="image" src="https://github.com/user-attachments/assets/e3c9c248-7af4-4e04-a0a5-ef6e98e250c5" />
+
+Mount Drive and navigate to /media/champuser/VMWare VCSA/vcsa-ui-installer/lin64 and run the installer
+
+<img width="1005" height="180" alt="image" src="https://github.com/user-attachments/assets/ba9e3972-f3d2-493b-85c2-615fb63b9b2d" />
+
