@@ -13,3 +13,7 @@ Change ESXI Host Time Settings to NTP
 Make DNS Record for ESXI Host
 
 <img width="527" height="270" alt="image" src="https://github.com/user-attachments/assets/b462bf67-4205-4d32-b330-e9bc8e992261" />
+
+Mount VSCA ISO on MGMT1
+
+<img width="783" height="285" alt="image" src="https://github.com/user-attachments/assets/e3c9c248-7af4-4e04-a0a5-ef6e98e250c5" />
