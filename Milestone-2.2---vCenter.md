@@ -2,23 +2,23 @@
 
 ## Pre-Vcenter Configurations
 
-Change DNS to DC1 and set search domain to eamon.local
+Before installing Vcenter on the MGMT box, we need to update its DNS and search domains to the new ones we created last milestone. Set the DNS server address to DC1 and the search domain to eamon.local
 
 <img width="596" height="533" alt="image" src="https://github.com/user-attachments/assets/7862d247-1e5b-49e1-81d9-757c56d9223e" />
 
-Change ESXI Host Time Settings to NTP
+To ensure that there are no syncing issues between the virtual machines and ESXI host, we need to change their time settings to NTP. Go to System then Time & Date, and change ESXI Host Time Settings to NTP. Have it start and stop with the host and configure the NTP server to be pool.ntp.org.
 
 <img width="800" height="363" alt="image" src="https://github.com/user-attachments/assets/a05f65f2-9c35-42c6-ac03-161d962381a3" />
 
-Make DNS Record for ESXI Host
+Make a DNS Record for ESXI Host, which in my case is super25, so that the hostname can be queried on the virtual network and possibly prevent potential networking or resolution issues in the VCSA installation process. 
 
 <img width="527" height="270" alt="image" src="https://github.com/user-attachments/assets/b462bf67-4205-4d32-b330-e9bc8e992261" />
 
-Mount VSCA ISO on MGMT1
+To acquire the files needed to install Vcenter, the VSCA ISO needs to be attached and mounted on MGMT1. 
 
 <img width="783" height="285" alt="image" src="https://github.com/user-attachments/assets/e3c9c248-7af4-4e04-a0a5-ef6e98e250c5" />
 
-Mount Drive and navigate to /media/champuser/VMWare VCSA/vcsa-ui-installer/lin64 and run the installer (Use --no-sandbox option if sandbox is preventing it from running)
+Once in the mounted drive, navigate to ``/media/champuser/VMWare VCSA/vcsa-ui-installer/lin64`` and run the installer (Use ``--no-sandbox`` option if sandbox is preventing it from running)
 
 <img width="1005" height="180" alt="image" src="https://github.com/user-attachments/assets/ba9e3972-f3d2-493b-85c2-615fb63b9b2d" />
 
