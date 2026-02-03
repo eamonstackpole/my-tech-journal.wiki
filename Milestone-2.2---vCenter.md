@@ -22,3 +22,8 @@ Mount Drive and navigate to /media/champuser/VMWare VCSA/vcsa-ui-installer/lin64
 
 <img width="1005" height="180" alt="image" src="https://github.com/user-attachments/assets/ba9e3972-f3d2-493b-85c2-615fb63b9b2d" />
 
+Select Install Option
+
+<img width="1014" height="685" alt="image" src="https://github.com/user-attachments/assets/f439f90e-1cc3-438b-a9ae-3161824148fa" />
+
+
