@@ -66,3 +66,22 @@ Login with credentials
 Load into Main Client GUI
 
 <img width="1109" height="757" alt="image" src="https://github.com/user-attachments/assets/29b85c9d-65d8-4327-9a58-5c384d0dfb22" />
+
+Right click on "vcenter.eamon.local" and select "New Datacenter"
+
+<img width="573" height="271" alt="image" src="https://github.com/user-attachments/assets/64047877-eece-4564-9ac5-0d290f889a65" />
+
+Right click on "480-Eamon" and select "Add Host". Then enter the IP Address for the ESXI Host
+
+<img width="1052" height="603" alt="image" src="https://github.com/user-attachments/assets/cd9a81d1-182a-455c-a214-0346e3c391d7" />
+
+Enter the ESXI host root credentials and you will be given a host summary as seen in the screenshot below
+
+<img width="1056" height="606" alt="image" src="https://github.com/user-attachments/assets/dc1ecf4f-60d1-48e9-84b0-3c3963fa94a5" />
+
+Select Evaulation License, keep Lockdown mode disabled, have the VM Location be in "480-Eamon", and select Finish
+
+Afterwards you should see the ESXI host and all the VMs on it under the "480-Eamon" datacenter.
+
+<img width="340" height="293" alt="image" src="https://github.com/user-attachments/assets/59843852-d3e7-4770-9882-89e4dfb812b9" />
+
