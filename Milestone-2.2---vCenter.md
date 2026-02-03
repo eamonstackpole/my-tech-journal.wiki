@@ -61,5 +61,5 @@ Second Stage Installation Complete
 
 Login with credentials
 
-<img width="491" height="604" alt="image" src="https://github.com/user-attachments/assets/eb4715e7-d483-4955-ae31-9ad71a2d507c" />
+<img width="503" height="591" alt="image" src="https://github.com/user-attachments/assets/db38fa48-0b0b-4af1-aa27-97e0d819e8ec" />
 
