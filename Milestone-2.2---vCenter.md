@@ -41,4 +41,7 @@ It should begin to Install VCSA
 
 <img width="954" height="259" alt="image" src="https://github.com/user-attachments/assets/8b6d0182-b369-4fbb-9f5f-6e5f51fff2ca" />
 
+First Stage Installation Complete
+
+<img width="967" height="476" alt="image" src="https://github.com/user-attachments/assets/61990d48-e326-49e8-95d1-2bacb6959087" />
 
