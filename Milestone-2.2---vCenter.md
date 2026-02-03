@@ -54,3 +54,8 @@ First Stage Installation Complete
 It should begin to Install Stage 2 of VCSA
 
 <img width="939" height="251" alt="image" src="https://github.com/user-attachments/assets/b7de41f4-3746-4f19-9c8a-d633dc23931d" />
+
+Second Stage Installation Complete 
+
+<img width="913" height="290" alt="image" src="https://github.com/user-attachments/assets/a9f4f143-013c-4220-90c2-d1797300da63" />
+
