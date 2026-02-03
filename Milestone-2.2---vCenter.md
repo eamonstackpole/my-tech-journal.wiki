@@ -26,4 +26,19 @@ Select Install Option
 
 <img width="1014" height="685" alt="image" src="https://github.com/user-attachments/assets/f439f90e-1cc3-438b-a9ae-3161824148fa" />
 
+* Enter and Accept License agreement
+* Enter IP address of ESXI Host and the root credentials for it
+* Name vCenter Server VM "vcenter" and create root password for VM
+* Stick to default deployment size of Tiny
+* Select the only Datastore and use "Thin Disk Mode" or Thin Provisioning
+* Configure Network settings as seen in the screenshot below:
+
+<img width="696" height="687" alt="image" src="https://github.com/user-attachments/assets/6397899c-479c-43df-aca7-68ed553d98a5" />
+
+* Review the configurations and hit Finish
+
+It should begin to Install VCSA
+
+<img width="954" height="259" alt="image" src="https://github.com/user-attachments/assets/8b6d0182-b369-4fbb-9f5f-6e5f51fff2ca" />
+
 
