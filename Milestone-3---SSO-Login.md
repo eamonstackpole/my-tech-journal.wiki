@@ -16,3 +16,10 @@ No Updates Found, if there were updates select "Stage and Install"
 
 ## Joining to the Domain
 
+### Syncing Time Settings
+
+Check the AD time settings using ``w32tm /query /status`` command
+
+<img width="477" height="220" alt="image" src="https://github.com/user-attachments/assets/9fafc8e0-3e43-4df2-b1f1-769d72ec1cc8" />
+
+
