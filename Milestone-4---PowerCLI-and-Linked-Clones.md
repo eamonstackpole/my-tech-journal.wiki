@@ -3,7 +3,7 @@
 
 
 
-Process of Making a Full Clone based on a Linked Clone (No clean way to explicitly make a full clone of a vm)```
+Process of Making a Full Clone based on a Linked Clone (No clean way to explicitly make a full clone of a vm) ```
 #Connect
 $vserver="vcenter.range.local"
 Connect-VIServer($vserver)
