@@ -26,3 +26,6 @@ Change NTP server using ``w32tm /config /manualpeerlist:"pool.ntp.org" /syncfrom
 
 <img width="910" height="37" alt="image" src="https://github.com/user-attachments/assets/d6bc1c97-9817-4b7a-a471-304c44b8f8a7" />
 
+Check status again to ensure NTP is configured
+
+<img width="488" height="213" alt="image" src="https://github.com/user-attachments/assets/6502d866-8280-45d0-8df7-53b40583c2e1" />
