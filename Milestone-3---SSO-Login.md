@@ -41,3 +41,8 @@ Enter Domain and administrator account credentials
 Go to management UI and select Actions and Reboot to reboot Vcenter
 
 <img width="1148" height="257" alt="image" src="https://github.com/user-attachments/assets/4d651dd2-87d9-46ed-9a52-64ffbdc99e1c" />
+
+If it doesnt appear, we need to add the domain again
+
+<img width="852" height="439" alt="image" src="https://github.com/user-attachments/assets/16755c12-f255-4122-ade4-5c6b155591a8" />
+
