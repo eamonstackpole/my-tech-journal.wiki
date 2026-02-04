@@ -22,4 +22,7 @@ Check the AD time settings using ``w32tm /query /status`` command
 
 <img width="477" height="220" alt="image" src="https://github.com/user-attachments/assets/9fafc8e0-3e43-4df2-b1f1-769d72ec1cc8" />
 
+Change NTP server using ``w32tm /config /manualpeerlist:"pool.ntp.org" /syncfromflags:manual /reliable:yes /update``
+
+<img width="910" height="37" alt="image" src="https://github.com/user-attachments/assets/d6bc1c97-9817-4b7a-a471-304c44b8f8a7" />
 
