@@ -1,7 +1,7 @@
 # PowerCLI & Linked Clones
 
 
-``
+```
 #Connect
 $vserver="vcenter.range.local"
 Connect-VIServer($vserver)
@@ -19,7 +19,7 @@ $newvm = New-VM -Name "server.2019.base.v2" -VM $linkedvm -VMHost $vmhost -Datas
 $newvm | new-snapshot -Name "Base"
 #Cleanup the temporary linked clone
 $linkedvm | Remove-VM
-``
+```
 
 
 
