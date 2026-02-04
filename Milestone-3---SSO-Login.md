@@ -10,3 +10,6 @@ No Updates Found, if there were updates select "Stage and Install"
 
 <img width="922" height="534" alt="image" src="https://github.com/user-attachments/assets/ac1393e8-a367-49f4-b01a-662f2e2c37ee" />
 
+Deliverable 1: Summary Page including the Version
+
+<img width="934" height="569" alt="image" src="https://github.com/user-attachments/assets/5fd74948-875e-49cb-a2ed-070060f29989" />
