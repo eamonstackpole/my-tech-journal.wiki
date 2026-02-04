@@ -46,3 +46,6 @@ If it doesnt appear, we need to add the domain again
 
 <img width="852" height="439" alt="image" src="https://github.com/user-attachments/assets/16755c12-f255-4122-ade4-5c6b155591a8" />
 
+Add Domain Admin Account by going to Users & Groups, select the Administrator Group, then choose the eamon.local domain and type domain admins, and join it
+
+<img width="861" height="597" alt="image" src="https://github.com/user-attachments/assets/643fe19d-645e-4f0e-a767-0fb33f5d71a0" />
