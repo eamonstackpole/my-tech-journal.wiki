@@ -1,6 +1,6 @@
 # SSO Login
 
-# Update Vcenter
+## Update Vcenter
 
 Login to management portal using root
 
@@ -13,3 +13,6 @@ No Updates Found, if there were updates select "Stage and Install"
 **Deliverable 1: Summary Page including the Version**
 
 <img width="934" height="569" alt="image" src="https://github.com/user-attachments/assets/5fd74948-875e-49cb-a2ed-070060f29989" />
+
+## Joining to the Domain
+
