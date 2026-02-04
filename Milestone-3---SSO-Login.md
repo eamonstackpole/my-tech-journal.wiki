@@ -29,3 +29,9 @@ Change NTP server using ``w32tm /config /manualpeerlist:"pool.ntp.org" /syncfrom
 Check status again to ensure NTP is configured
 
 <img width="488" height="213" alt="image" src="https://github.com/user-attachments/assets/6502d866-8280-45d0-8df7-53b40583c2e1" />
+
+Go to identity provider, select Active Directory, and then select join ad
+
+<img width="788" height="284" alt="image" src="https://github.com/user-attachments/assets/f62c20dc-fffd-465f-a616-aafa42d8d901" />
+
+
