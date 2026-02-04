@@ -34,4 +34,7 @@ Go to identity provider, select Active Directory, and then select join ad
 
 <img width="788" height="284" alt="image" src="https://github.com/user-attachments/assets/f62c20dc-fffd-465f-a616-aafa42d8d901" />
 
+Enter Domain and administrator account credentials
+
+<img width="574" height="372" alt="image" src="https://github.com/user-attachments/assets/06847de1-3401-4f06-a0b6-daf9a4278e32" />
 
