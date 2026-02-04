@@ -38,3 +38,6 @@ Enter Domain and administrator account credentials
 
 <img width="574" height="372" alt="image" src="https://github.com/user-attachments/assets/06847de1-3401-4f06-a0b6-daf9a4278e32" />
 
+Go to management UI and select Actions and Reboot to reboot Vcenter
+
+<img width="1148" height="257" alt="image" src="https://github.com/user-attachments/assets/4d651dd2-87d9-46ed-9a52-64ffbdc99e1c" />
