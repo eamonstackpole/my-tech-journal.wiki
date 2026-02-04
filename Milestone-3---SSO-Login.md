@@ -49,3 +49,11 @@ If it doesnt appear, we need to add the domain again
 Add Domain Admin Account by going to Users & Groups, select the Administrator Group, then choose the eamon.local domain and type domain admins, and join it
 
 <img width="861" height="597" alt="image" src="https://github.com/user-attachments/assets/643fe19d-645e-4f0e-a767-0fb33f5d71a0" />
+
+
+You should be able to login using your eamon.local account
+
+<img width="454" height="446" alt="image" src="https://github.com/user-attachments/assets/1d47c765-c66b-47a6-b2b1-0577f8c0bbb3" />
+
+Login Successful
+<img width="797" height="522" alt="image" src="https://github.com/user-attachments/assets/2ac2f4cc-e17f-44c1-9b1d-c48efc74c591" />
