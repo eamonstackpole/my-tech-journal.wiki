@@ -18,19 +18,19 @@ Navigate to the "Updates" section to check for any new vCenter updates. As shown
 
 ### Syncing Time Settings
 
-Check the AD time settings using ``w32tm /query /status`` command
+Before we connect our vCenter with the Active Directory, we must ensure that they have synced time settings to prevent any authentication issues. Check the AD time settings using ``w32tm /query /status`` command.
 
 <img width="477" height="220" alt="image" src="https://github.com/user-attachments/assets/9fafc8e0-3e43-4df2-b1f1-769d72ec1cc8" />
 
-Change NTP server using ``w32tm /config /manualpeerlist:"pool.ntp.org" /syncfromflags:manual /reliable:yes /update``
+Change the time settings on Active directory to the NTP server using the following command: ``w32tm /config /manualpeerlist:"pool.ntp.org" /syncfromflags:manual /reliable:yes /update``.
 
 <img width="910" height="37" alt="image" src="https://github.com/user-attachments/assets/d6bc1c97-9817-4b7a-a471-304c44b8f8a7" />
 
-Check status again to ensure NTP is configured
+Check the time setting status again to ensure NTP is configured to be the time server, as shown in the screenshot below.
 
 <img width="488" height="213" alt="image" src="https://github.com/user-attachments/assets/6502d866-8280-45d0-8df7-53b40583c2e1" />
 
-Go to identity provider, select Active Directory, and then select join ad
+To add our Active Directory to vCenter, login to the usual vCenter GUI and go to the identity provider section, select Active Directory, and then select join AD.
 
 <img width="788" height="284" alt="image" src="https://github.com/user-attachments/assets/f62c20dc-fffd-465f-a616-aafa42d8d901" />
 
