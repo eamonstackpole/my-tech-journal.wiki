@@ -30,30 +30,30 @@ Check the time setting status again to ensure NTP is configured to be the time s
 
 <img width="488" height="213" alt="image" src="https://github.com/user-attachments/assets/6502d866-8280-45d0-8df7-53b40583c2e1" />
 
-To add our Active Directory to vCenter, login to the usual vCenter GUI and go to the identity provider section, select Active Directory, and then select join AD.
+To add our Active Directory to vCenter, login to the usual vCenter Client GUI and go to Administration/Single Sign-On/Configuration/Identity Provider and select Active Directory, and then select join AD.
 
 <img width="788" height="284" alt="image" src="https://github.com/user-attachments/assets/f62c20dc-fffd-465f-a616-aafa42d8d901" />
 
-Enter Domain and administrator account credentials
+Enter the Domain (yourname.local) and the domain administrator account credentials to authenticate the join.
 
 <img width="574" height="372" alt="image" src="https://github.com/user-attachments/assets/06847de1-3401-4f06-a0b6-daf9a4278e32" />
 
-Go to management UI and select Actions and Reboot to reboot Vcenter
+To save and enable the domain join, we must reboot the vCenter server. Go to vCenter management GUI again and select Actions and Reboot to reboot Vcenter. This will take 5 to 10 minutes to complete and vCenter will not be accessible at this time.
 
 <img width="1148" height="257" alt="image" src="https://github.com/user-attachments/assets/4d651dd2-87d9-46ed-9a52-64ffbdc99e1c" />
 
-If it doesnt appear, we need to add the domain again
+After the reboot, double check the Identity Providers to ensure that the domain is listed. If it doesn't appear, add the domain again. (You won't need to reboot).
 
 <img width="852" height="439" alt="image" src="https://github.com/user-attachments/assets/16755c12-f255-4122-ade4-5c6b155591a8" />
 
-Add Domain Admin Account by going to Users & Groups, select the Administrator Group, then choose the eamon.local domain and type domain admins, and join it
+To login to vCenter with our domain admin account, we need to add it to the vCenter Administrator group. Go to Users & Groups, select the Administrator Group, then choose the eamon.local domain and type domain admins, and join it. You can also add the individual account instead of the domain admin group depending on your needs.
 
 <img width="861" height="597" alt="image" src="https://github.com/user-attachments/assets/643fe19d-645e-4f0e-a767-0fb33f5d71a0" />
 
 
-You should be able to login using your eamon.local account
+After saving the edits to the Administrator group, you should be able to login using your eamon.local account.
 
 <img width="454" height="446" alt="image" src="https://github.com/user-attachments/assets/1d47c765-c66b-47a6-b2b1-0577f8c0bbb3" />
 
-Login Successful
+The screenshot below shows that the login with the Active Directory domain admin account was successful.
 <img width="797" height="522" alt="image" src="https://github.com/user-attachments/assets/2ac2f4cc-e17f-44c1-9b1d-c48efc74c591" />
