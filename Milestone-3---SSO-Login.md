@@ -56,4 +56,5 @@ After saving the edits to the Administrator group, you should be able to login u
 <img width="454" height="446" alt="image" src="https://github.com/user-attachments/assets/1d47c765-c66b-47a6-b2b1-0577f8c0bbb3" />
 
 The screenshot below shows that the login with the Active Directory domain admin account was successful.
+
 <img width="797" height="522" alt="image" src="https://github.com/user-attachments/assets/2ac2f4cc-e17f-44c1-9b1d-c48efc74c591" />
