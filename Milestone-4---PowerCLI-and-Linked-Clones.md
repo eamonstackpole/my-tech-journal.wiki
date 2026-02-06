@@ -9,6 +9,11 @@ sudo apt update
 sudo apt install ansible
 ansible --version
 ```
+Ansible Version
+
+<img width="950" height="195" alt="image" src="https://github.com/user-attachments/assets/26060398-d0db-466c-8ce0-d8a03ff35318" />
+
+
 PowerCLI Installation
 ```
 
