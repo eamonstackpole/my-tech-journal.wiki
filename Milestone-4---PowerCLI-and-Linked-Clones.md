@@ -1,5 +1,17 @@
 # PowerCLI & Linked Clones
 
+# Installing PowerCLI & Ansible 
+Ansible Installation & Verification
+```
+sudo apt install sshpass python3-paramiko git
+sudo apt-add-repository ppa:ansible/ansible
+sudo apt update
+sudo apt install ansible
+ansible --version
+```
+PowerCLI Installation
+```
+
 
 
 
