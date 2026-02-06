@@ -25,6 +25,7 @@ PowerCLI Installation
 
 Powershell Version
 
+<img width="982" height="140" alt="image" src="https://github.com/user-attachments/assets/438da01d-dafd-4baa-9d1f-da68f176bf29" />
 
 
 Process of Making a Full Clone based on a Linked Clone (No clean way to explicitly make a full clone of a vm) 
