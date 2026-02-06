@@ -21,6 +21,12 @@ Write the ansible configuration file
 PowerCLI Installation
 
 ```
+sudo snap install powershell --classic
+pwsh
+Install-Module VMware.PowerCLI -Scope CurrentUser
+Get-Module VMware.PowerCLI -ListAvailable
+Set-PowerCLIConfiguration -InvalidCertificateAction Ignore
+Set-PowerCLIConfiguration -Scope User -ParticipateInCEIP $false
 ```
 
 Powershell Version
