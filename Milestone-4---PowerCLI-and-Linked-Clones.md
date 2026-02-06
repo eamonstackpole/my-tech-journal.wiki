@@ -13,6 +13,10 @@ Ansible Version
 
 <img width="950" height="195" alt="image" src="https://github.com/user-attachments/assets/26060398-d0db-466c-8ce0-d8a03ff35318" />
 
+Write the ansible configuration file
+
+<img width="548" height="95" alt="image" src="https://github.com/user-attachments/assets/79c40e4a-d85a-41ea-85e0-26424b143e92" />
+
 
 PowerCLI Installation
 ```
