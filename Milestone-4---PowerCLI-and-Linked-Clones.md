@@ -37,6 +37,11 @@ Result of Get-Module VMware.PowerCLI -ListAvailable
 
 <img width="864" height="189" alt="image" src="https://github.com/user-attachments/assets/8915e7ce-e52c-45f9-9066-101dee36ece5" />
 
+Connecting to ESXI Host and getting list of VMs
+
+<img width="718" height="388" alt="image" src="https://github.com/user-attachments/assets/cb216a78-890c-43ec-b7ba-155f350c5e61" />
+
+
 Process of Making a Full Clone based on a Linked Clone (No clean way to explicitly make a full clone of a vm) 
 ```
 #Connect
