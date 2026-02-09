@@ -55,7 +55,7 @@ $vm=Get-VM -Name server.2019.base
 $snapshot = Get-Snapshot -VM $vm -Name "Base"
 $vmhost = Get-VMHost -Name "esxi1.range.local"
 $ds=Get-DataStore -Name BASEVM
-$linkedname = "{0}.linked" -f $vm.name
+$linkedname = "{0}.linked" -f $vm.name #the {0} gets replaced by value in -f option
 #Create the tempory VM
 $linkedvm = New-VM -LinkedClone -Name $linkedName -VM $vm -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $ds
 #Create the Full VM
