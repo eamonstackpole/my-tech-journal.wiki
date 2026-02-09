@@ -33,6 +33,9 @@ Powershell Version
 
 <img width="982" height="140" alt="image" src="https://github.com/user-attachments/assets/438da01d-dafd-4baa-9d1f-da68f176bf29" />
 
+Result of Get-Module VMware.PowerCLI -ListAvailable
+
+<img width="864" height="189" alt="image" src="https://github.com/user-attachments/assets/8915e7ce-e52c-45f9-9066-101dee36ece5" />
 
 Process of Making a Full Clone based on a Linked Clone (No clean way to explicitly make a full clone of a vm) 
 ```
@@ -55,9 +58,7 @@ $newvm | new-snapshot -Name "Base"
 $linkedvm | Remove-VM
 ```
 
-Result of Get-Module VMware.PowerCLI -ListAvailable
 
-<img width="864" height="189" alt="image" src="https://github.com/user-attachments/assets/8915e7ce-e52c-45f9-9066-101dee36ece5" />
 
 
 
