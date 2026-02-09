@@ -69,6 +69,10 @@ $linkedvm | Remove-VM
 <img width="479" height="140" alt="image" src="https://github.com/user-attachments/assets/68e583e9-a746-4d7b-96b9-4e968e819555" />
 
 
+Linked VM
+
+<img width="1022" height="211" alt="image" src="https://github.com/user-attachments/assets/6e84023e-795d-4c61-9093-b8133038de84" />
+
 
 
 ## Notes
