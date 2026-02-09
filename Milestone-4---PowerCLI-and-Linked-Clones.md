@@ -41,6 +41,8 @@ Connecting to ESXI Host and getting list of VMs
 
 <img width="718" height="388" alt="image" src="https://github.com/user-attachments/assets/cb216a78-890c-43ec-b7ba-155f350c5e61" />
 
+``sudo apt install remmina onboard``
+``sudo snap install code --classic``
 
 Process of Making a Full Clone based on a Linked Clone (No clean way to explicitly make a full clone of a vm) 
 ```
