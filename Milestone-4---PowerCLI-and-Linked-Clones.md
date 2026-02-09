@@ -55,6 +55,10 @@ $newvm | new-snapshot -Name "Base"
 $linkedvm | Remove-VM
 ```
 
+Result of Get-Module VMware.PowerCLI -ListAvailable
+
+<img width="864" height="189" alt="image" src="https://github.com/user-attachments/assets/8915e7ce-e52c-45f9-9066-101dee36ece5" />
+
 
 
 
