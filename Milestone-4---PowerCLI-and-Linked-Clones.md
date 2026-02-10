@@ -95,6 +95,10 @@ Go to 480-Eamon, rightclick and select "New Folder" -> "New VM and Template Fold
 
 <img width="760" height="215" alt="image" src="https://github.com/user-attachments/assets/23cae753-eef8-44e8-9ddd-1c5b117ece25" />
 
+Sort based on 
+
+<img width="437" height="262" alt="image" src="https://github.com/user-attachments/assets/da0b9ad2-a879-40f5-a3f5-03eecd0e6441" />
+
 
 # Automating the Creation Process
 
