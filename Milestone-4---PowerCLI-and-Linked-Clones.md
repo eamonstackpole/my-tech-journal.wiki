@@ -81,6 +81,9 @@ Snapshot
 
 <img width="630" height="128" alt="image" src="https://github.com/user-attachments/assets/3e518812-821b-4c7f-b357-88021bf6f870" />
 
+List of All VMs
+
+<img width="531" height="218" alt="image" src="https://github.com/user-attachments/assets/a860c2b1-9cd2-43c7-bd68-411a70de165f" />
 
 
 ## Notes
