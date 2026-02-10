@@ -45,7 +45,7 @@ Connecting to ESXI Host and getting list of VMs
 
 ``sudo snap install code --classic``
 
-Process of Making a Full Clone based on a Linked Clone (No clean way to explicitly make a full clone of a vm) 
+# Process of Making a Full Clone based on a Linked Clone (No clean way to explicitly make a full clone of a vm) 
 ```
 #Connect
 $vserver="vcenter.range.local"
@@ -89,7 +89,14 @@ Delete the linked VM
 
 <img width="575" height="194" alt="image" src="https://github.com/user-attachments/assets/48347ae6-1a2e-4069-b3cb-fa16825c6ec8" />
 
+# Organizing the VMs
 
+Go to 480-Eamon, rightclick and select "New Folder" -> "New VM and Template Folder"
+
+<img width="760" height="215" alt="image" src="https://github.com/user-attachments/assets/23cae753-eef8-44e8-9ddd-1c5b117ece25" />
+
+
+# Automating the Creation Process
 
 ## Notes
 * Full Clone vs Linked Clone - Full clones are complete, new, independent copies of a virtual machine, while Linked clones share a portion of their disk space with a parent virtual machine
