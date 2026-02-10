@@ -77,6 +77,11 @@ Full VM
 
 <img width="476" height="122" alt="image" src="https://github.com/user-attachments/assets/c03a7259-0e20-4f25-b74d-a8043b0a74ab" />
 
+Snapshot
+
+<img width="630" height="128" alt="image" src="https://github.com/user-attachments/assets/3e518812-821b-4c7f-b357-88021bf6f870" />
+
+
 
 ## Notes
 * Full Clone vs Linked Clone - Full clones are complete, new, independent copies of a virtual machine, while Linked clones share a portion of their disk space with a parent virtual machine
