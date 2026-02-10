@@ -73,6 +73,9 @@ Linked VM
 
 <img width="1022" height="211" alt="image" src="https://github.com/user-attachments/assets/6e84023e-795d-4c61-9093-b8133038de84" />
 
+Full VM
+
+<img width="476" height="122" alt="image" src="https://github.com/user-attachments/assets/c03a7259-0e20-4f25-b74d-a8043b0a74ab" />
 
 
 ## Notes
