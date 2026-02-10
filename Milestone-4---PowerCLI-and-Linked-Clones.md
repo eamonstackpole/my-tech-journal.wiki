@@ -85,6 +85,11 @@ List of All VMs
 
 <img width="531" height="218" alt="image" src="https://github.com/user-attachments/assets/a860c2b1-9cd2-43c7-bd68-411a70de165f" />
 
+Delete the linked VM
+
+<img width="575" height="194" alt="image" src="https://github.com/user-attachments/assets/48347ae6-1a2e-4069-b3cb-fa16825c6ec8" />
+
+
 
 ## Notes
 * Full Clone vs Linked Clone - Full clones are complete, new, independent copies of a virtual machine, while Linked clones share a portion of their disk space with a parent virtual machine
