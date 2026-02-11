@@ -10,3 +10,4 @@
 * * * Points to other managed objects
 * * Data Objects
 * * * Have properties of a managed object
+* Can access managed object browser at https://vcenter/esxihost/mob
