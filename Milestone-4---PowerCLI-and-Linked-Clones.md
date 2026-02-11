@@ -101,6 +101,7 @@ Sort based on if the virtual machine is being used in production or to be a "bas
 
 
 # Automating the Creation Process
+Use the [cloning script](https://github.com/eamonstackpole/my-tech-journal/blob/main/SEC480/Cloner.ps1) to create full clones for the 480-FW-EAMON Vyos virtual machine and the 480-MGMT-EAMON xubuntu virtual machine. 
 
 ## Notes
 * Full Clone vs Linked Clone - Full clones are complete, new, independent copies of a virtual machine, while Linked clones share a portion of their disk space with a parent virtual machine
