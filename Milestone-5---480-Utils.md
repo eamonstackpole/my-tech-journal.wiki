@@ -39,6 +39,12 @@ Use the function to connect
 
 <img width="762" height="178" alt="image" src="https://github.com/user-attachments/assets/4e5350f4-c329-4e40-97e4-ec185a7ee246" />
 
+Make new files 
+
+<img width="548" height="48" alt="image" src="https://github.com/user-attachments/assets/e1d730ee-aa29-4ce6-b10a-d7b8a6b0ad91" />
+
+
+
 
 # Notes
 * Powershell Module
