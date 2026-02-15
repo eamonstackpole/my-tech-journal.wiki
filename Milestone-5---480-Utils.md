@@ -6,7 +6,7 @@ Create path in github repo
 
 Create Manifest
 
-<img width="1017" height="82" alt="image" src="https://github.com/user-attachments/assets/62dda734-ce9e-4c2c-afd5-239328e7e20d" />
+<img width="1020" height="126" alt="image" src="https://github.com/user-attachments/assets/eea06bd5-9703-4a98-9010-9870121de40c" />
 
 
 
