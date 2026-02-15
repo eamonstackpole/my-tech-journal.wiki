@@ -27,6 +27,9 @@ Forcibly Import the 480-Utils Module
 
 <img width="872" height="113" alt="image" src="https://github.com/user-attachments/assets/7947ae4f-76c3-4be9-ac2f-6cbd64828f7c" />
 
+Can now use the commands
+
+<img width="486" height="63" alt="image" src="https://github.com/user-attachments/assets/f01566e9-b734-4090-899b-2bdae077f5cd" />
 
 
 
