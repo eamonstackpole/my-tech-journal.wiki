@@ -31,6 +31,10 @@ Can now use the commands
 
 <img width="486" height="63" alt="image" src="https://github.com/user-attachments/assets/f01566e9-b734-4090-899b-2bdae077f5cd" />
 
+Make Function for connecting to VI Server
+
+<img width="601" height="187" alt="image" src="https://github.com/user-attachments/assets/220c7549-3623-4641-98de-933db4f2613b" />
+
 
 
 # Notes
