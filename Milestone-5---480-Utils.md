@@ -43,6 +43,13 @@ Make new files
 
 <img width="548" height="48" alt="image" src="https://github.com/user-attachments/assets/e1d730ee-aa29-4ce6-b10a-d7b8a6b0ad91" />
 
+Add variables to JSON config
+
+Use .ps1 file to check Import-Module for the new module
+
+Create a new function in the module to check the JSON configuration
+
+<img width="742" height="256" alt="image" src="https://github.com/user-attachments/assets/c67c3327-b33a-4065-af5f-8de947b22f04" />
 
 
 
