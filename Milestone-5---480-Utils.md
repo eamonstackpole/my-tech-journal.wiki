@@ -10,6 +10,9 @@ Create Manifest
 
 Touch a 480-utils.psm1 file
 
+Go back into base git directory and open VSCode
+
+<img width="461" height="215" alt="image" src="https://github.com/user-attachments/assets/e72e0906-0fc9-4d90-a9e1-016c54d6085f" />
 
 
 
