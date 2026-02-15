@@ -14,6 +14,15 @@ Go back into base git directory and open VSCode
 
 <img width="461" height="215" alt="image" src="https://github.com/user-attachments/assets/e72e0906-0fc9-4d90-a9e1-016c54d6085f" />
 
+Find $Profile location and open the file
+
+<img width="638" height="76" alt="image" src="https://github.com/user-attachments/assets/8a301e4f-4de4-4516-aab3-39617b4e3f2f" />
+
+
+Add Module Path to the PSModule Path
+
+<img width="924" height="158" alt="image" src="https://github.com/user-attachments/assets/bb4fb777-0e2e-46f0-b416-95acf252c082" />
+
 
 
 
