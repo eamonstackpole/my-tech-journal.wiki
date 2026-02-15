@@ -35,6 +35,9 @@ Make Function for connecting to VI Server
 
 <img width="601" height="187" alt="image" src="https://github.com/user-attachments/assets/220c7549-3623-4641-98de-933db4f2613b" />
 
+Use the function to connect
+
+<img width="762" height="178" alt="image" src="https://github.com/user-attachments/assets/4e5350f4-c329-4e40-97e4-ec185a7ee246" />
 
 
 # Notes
