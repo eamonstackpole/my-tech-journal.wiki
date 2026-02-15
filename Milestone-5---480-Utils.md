@@ -23,6 +23,9 @@ Add Module Path to the PSModule Path
 
 <img width="924" height="158" alt="image" src="https://github.com/user-attachments/assets/bb4fb777-0e2e-46f0-b416-95acf252c082" />
 
+Forcibly Import the 480-Utils Module
+
+<img width="872" height="113" alt="image" src="https://github.com/user-attachments/assets/7947ae4f-76c3-4be9-ac2f-6cbd64828f7c" />
 
 
 
