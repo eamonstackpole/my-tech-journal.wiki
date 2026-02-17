@@ -42,7 +42,7 @@ Now create two new files: 480driver.ps1 and 480.json. 480driver.ps1 will serve a
 
 <img width="548" height="48" alt="image" src="https://github.com/user-attachments/assets/e1d730ee-aa29-4ce6-b10a-d7b8a6b0ad91" />
 
-Add variables to JSON config for default values for the different functions and add their respective values. 
+Add variables to JSON config for default values for the different functions and add their respective values. **ADD SCREENSHOT**
 
 Add the Import-Module command to the 480driver.ps1 file to import our 480-Utils module. This is necessary to ensure that when the script is run the newest version of the module is used.
 
