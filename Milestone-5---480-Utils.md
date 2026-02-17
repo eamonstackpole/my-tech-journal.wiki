@@ -55,6 +55,16 @@ Result of JSON Read
 
 <img width="784" height="173" alt="image" src="https://github.com/user-attachments/assets/c3bbd9d7-2dbf-482d-80fe-5921880ac844" />
 
+Use Conf file to connect using function
+
+<img width="831" height="138" alt="image" src="https://github.com/user-attachments/assets/41e5b8bc-3482-4a79-8a52-5010e735cd62" />
+
+Run
+
+<img width="636" height="85" alt="image" src="https://github.com/user-attachments/assets/e46d582d-6bd3-4e8e-84ba-b167161da4ae" />
+
+
+
 
 # Notes
 * Powershell Module
