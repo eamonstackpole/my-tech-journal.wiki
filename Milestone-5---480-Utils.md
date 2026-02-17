@@ -51,6 +51,9 @@ Create a new function in the module to check the JSON configuration
 
 <img width="742" height="256" alt="image" src="https://github.com/user-attachments/assets/c67c3327-b33a-4065-af5f-8de947b22f04" />
 
+Result of JSON Read
+
+<img width="784" height="173" alt="image" src="https://github.com/user-attachments/assets/c3bbd9d7-2dbf-482d-80fe-5921880ac844" />
 
 
 # Notes
