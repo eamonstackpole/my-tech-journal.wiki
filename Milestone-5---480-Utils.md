@@ -1,6 +1,6 @@
 # 480-Utils
 
-Create path in github repo
+Before creating the new 480-Utils Module, we must first clone our repository to the MGMT device and create a new directory called "modules" with another directory called "480-Utils" inside. This is where all the files for our 480-Utils Powershell module will be stored.
 
 <img width="608" height="54" alt="image" src="https://github.com/user-attachments/assets/9c1f622f-b0bd-4d6c-b0d2-d2235cd0c4f2" />
 
