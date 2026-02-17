@@ -63,6 +63,13 @@ Run
 
 <img width="636" height="85" alt="image" src="https://github.com/user-attachments/assets/e46d582d-6bd3-4e8e-84ba-b167161da4ae" />
 
+Select VM Function
+
+<img width="832" height="526" alt="image" src="https://github.com/user-attachments/assets/cce522bc-c0d9-4e46-bfc7-46161d638886" />
+
+Select VM Test
+
+<img width="709" height="427" alt="image" src="https://github.com/user-attachments/assets/a95f883e-ad0d-4e1b-9ff1-9363a961244b" />
 
 
 
