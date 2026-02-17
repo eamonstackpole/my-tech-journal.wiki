@@ -73,6 +73,16 @@ Select VM Test
 
 
 
+
+Create a Linked VM using the Functions made
+
+<img width="833" height="466" alt="image" src="https://github.com/user-attachments/assets/2624d6af-3d39-456d-92e5-5fc2bc7bf9ba" />
+
+In ESXI Client
+
+<img width="401" height="39" alt="image" src="https://github.com/user-attachments/assets/9f23fc2e-a39e-475c-8353-47850a180ce1" />
+
+
 # Notes
 * Powershell Module
 * Connect and go through authentication and authorization
