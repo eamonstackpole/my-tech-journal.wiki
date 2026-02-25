@@ -10,3 +10,6 @@
 * Play - Series of Tasks with determined hosts/inventory file
 * Playbook - Series of Plays
 * Community Modules - allows for more range of operations
+* Use
+* * Keeping systems/services updated
+* * 
