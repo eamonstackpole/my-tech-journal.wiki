@@ -4,6 +4,15 @@
 
 ### New Network & Get-IP
 
+
+Get-IP Function
+
+<img width="737" height="288" alt="image" src="https://github.com/user-attachments/assets/30e566e2-1b31-4d25-9f97-486418690f53" />
+
+Test
+
+<img width="630" height="122" alt="image" src="https://github.com/user-attachments/assets/c3934842-51c7-41d9-afbf-86d6dcdf3d86" />
+
 ### Start-VM & Stop-VM
 
 ### Set-Network
