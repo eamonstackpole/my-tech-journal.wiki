@@ -3,6 +3,19 @@
 ## New Module Functions
 
 ### New Network & Get-IP
+New-Network Function
+
+<img width="669" height="127" alt="image" src="https://github.com/user-attachments/assets/7f6cc628-3b41-4b75-b819-913c40362293" />
+
+Test
+
+<img width="814" height="170" alt="image" src="https://github.com/user-attachments/assets/7df5a96c-e4ec-4121-aab8-cc02adb5e8fd" />
+
+In ESXI
+
+<img width="370" height="193" alt="image" src="https://github.com/user-attachments/assets/4dfe8db0-18a2-41d5-86bc-50ac1609ffb5" />
+
+<img width="1036" height="309" alt="image" src="https://github.com/user-attachments/assets/c1831525-c741-4126-8e72-b24dbe211215" />
 
 
 Get-IP Function
