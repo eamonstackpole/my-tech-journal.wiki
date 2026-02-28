@@ -39,4 +39,13 @@ test
 
 ## Create Blue-25 Firewall
 
+Use the ``480driver.ps1`` to create a linked clone named "FW-Blue25"
+
+<img width="913" height="409" alt="image" src="https://github.com/user-attachments/assets/abe4b603-78d5-4055-881b-33b8507fc93b" />
+
+ESXI 
+
+<img width="311" height="366" alt="image" src="https://github.com/user-attachments/assets/74807ca9-2862-48e2-be86-98a16bea1db4" />
+
+
 ## Ansible
