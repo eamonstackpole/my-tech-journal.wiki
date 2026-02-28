@@ -37,6 +37,19 @@ test
 
 ### Set-Network
 
+Set-Network Function
+
+<img width="1012" height="827" alt="image" src="https://github.com/user-attachments/assets/7e770aff-e2fc-443e-8931-2a755e686dcc" />
+
+test
+
+<img width="810" height="552" alt="image" src="https://github.com/user-attachments/assets/6d1056f5-c691-4ef1-bbc6-d05977b3e06c" />
+
+ESXI
+
+<img width="1029" height="428" alt="image" src="https://github.com/user-attachments/assets/d5fe33f7-c0f9-4941-9006-a8e0255b388b" />
+
+
 ## Create Blue-25 Firewall
 
 Use the ``480driver.ps1`` to create a linked clone named "FW-Blue25"
