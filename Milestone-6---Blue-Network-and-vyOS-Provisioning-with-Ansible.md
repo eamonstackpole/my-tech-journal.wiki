@@ -64,11 +64,7 @@ ESXI
 ## Ansible
 
 ### Installation
-
-Ansible Version
-
-<img width="951" height="195" alt="image" src="https://github.com/user-attachments/assets/5eb90664-a337-4633-bf9b-9ba011e8d5f9" />
-
+Installs ansible
 ```
 sudo apt install sshpass python3-paramiko git
 sudo apt-add-repository ppa:ansible/ansible
@@ -76,12 +72,18 @@ sudo apt update
 sudo apt install ansible
 ansible --version
 ```
+Disables SSH key checking on Ansible
 ```
 cat >> ~/.ansible.cfg << EOF                                                               
 [defaults]
 host_key_checking = false
 EOF
 ```
+Ansible Version
+
+<img width="951" height="195" alt="image" src="https://github.com/user-attachments/assets/5eb90664-a337-4633-bf9b-9ba011e8d5f9" />
+
+
 ### Inventory File
 
 Inventory file for FW-Blue25
