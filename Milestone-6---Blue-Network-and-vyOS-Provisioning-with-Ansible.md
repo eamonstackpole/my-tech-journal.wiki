@@ -62,3 +62,32 @@ ESXI
 
 
 ## Ansible
+
+### Installation
+
+Ansible Version
+
+<img width="951" height="195" alt="image" src="https://github.com/user-attachments/assets/5eb90664-a337-4633-bf9b-9ba011e8d5f9" />
+
+```
+sudo apt install sshpass python3-paramiko git
+sudo apt-add-repository ppa:ansible/ansible
+sudo apt update
+sudo apt install ansible
+ansible --version
+```
+```
+cat >> ~/.ansible.cfg << EOF                                                               
+[defaults]
+host_key_checking = false
+EOF
+```
+### Inventory File
+
+Inventory file for FW-Blue25
+<img width="1358" height="180" alt="image" src="https://github.com/user-attachments/assets/103b4e29-6854-4e01-af6b-6e97cc597605" />
+
+Ansible Ping Test
+
+<img width="1058" height="121" alt="image" src="https://github.com/user-attachments/assets/b32b0f27-1d89-48d2-8c37-2d562b2affb4" />
+
