@@ -3,7 +3,7 @@
 ## New Module Functions
 
 ### New Network & Get-IP
-The ``New-Network`` Function creates a new virtual network and corresponding virtual port group when given a name for the virtual network and the host that it will be added on. It first creates the virtual switch, which is then stored in a variable to be used when creating the virtual port group associated with that virtual switch. The function names the switch and port group the same thing to better associate the two objects. 
+The ``New-Network`` function creates a new virtual network and corresponding virtual port group when given a name for the virtual network and the host that it will be added on. It first creates the virtual switch, which is then stored in a variable to be used when creating the virtual port group associated with that virtual switch. The function names the switch and port group the same thing to better associate the two objects. 
 
 <img width="669" height="127" alt="image" src="https://github.com/user-attachments/assets/7f6cc628-3b41-4b75-b819-913c40362293" />
 
@@ -11,18 +11,18 @@ The screenshot below shows the results of testing of the ``New-Network`` functio
 
 <img width="814" height="170" alt="image" src="https://github.com/user-attachments/assets/7df5a96c-e4ec-4121-aab8-cc02adb5e8fd" />
 
-In ESXI
+The screenshot below shows the newly created virtual network in our ESXI host, further proving that the ``New-Network`` function successfully created a virtual switch and port group.
 
 <img width="370" height="193" alt="image" src="https://github.com/user-attachments/assets/4dfe8db0-18a2-41d5-86bc-50ac1609ffb5" />
 
 <img width="1036" height="309" alt="image" src="https://github.com/user-attachments/assets/c1831525-c741-4126-8e72-b24dbe211215" />
 
 
-Get-IP Function
+The ``Get-IP`` function prints the first IP and MAC address of a virtual machine when given its name. The function first uses the ``Get-VM`` function to acquire the virtual machine object. Then it acquires the network adapters for the virtual machine and stores the first mac address as a variable. It then acquires the first IP address of the virtual machine and prints both. It has error handling for when the name entered does not correspond with a virtual machine on the host.
 
 <img width="737" height="288" alt="image" src="https://github.com/user-attachments/assets/30e566e2-1b31-4d25-9f97-486418690f53" />
 
-Test
+The screenshot below shows the results of testing the ``Get-IP`` function. The first instance successfully prints the first IP and MAC address of the domain controller virtual machine. The second instance has a fictional virtual machine name, which leads to the error message, indicating that the error handling implemented works properly.
 
 <img width="630" height="122" alt="image" src="https://github.com/user-attachments/assets/c3934842-51c7-41d9-afbf-86d6dcdf3d86" />
 
