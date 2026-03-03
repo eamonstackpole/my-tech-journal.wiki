@@ -88,10 +88,11 @@ EOF
 
 ### Inventory File
 
-Inventory file for FW-Blue25
+The screenshot below shows the inventory file for our FW-Blue25 virtual machine. It classifies it as part of the "vyos" group, provides the IP, hostname, and MAC address of the device, and creates many variables which will be used to automatically configure the networking on the device. Lastly, it configures ansible's python interpreter to our python3 path.
+
 <img width="1358" height="180" alt="image" src="https://github.com/user-attachments/assets/103b4e29-6854-4e01-af6b-6e97cc597605" />
 
-Ansible Ping Test
+The screenshot below shows the results of running ansible using the Ping method against our FW-Blue25 inventory. The virtual machine's user is provided and the password must be entered to properly ssh into the device. The test returns a "SUCCESS" status, indicating that ansible and the created inventory file both work properly. 
 
 <img width="1058" height="121" alt="image" src="https://github.com/user-attachments/assets/b32b0f27-1d89-48d2-8c37-2d562b2affb4" />
 
