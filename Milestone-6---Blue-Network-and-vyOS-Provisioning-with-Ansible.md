@@ -38,26 +38,26 @@ The screenshot below shows the results of the test of the ``PowerOn-VM`` and ``P
 
 ### Set-Network
 
-Set-Network Function
+The ``Set-Network`` function allows the user to change the virtual network on a network adapter of the given virtual machine. First, it acquires the given virtual machine object based on name, and then acquires all the network adapters on the virtual machine and all the virtual networks present on the host. These network adapters are then listed for the user to select one based on an index. Error handling for out of scope index values is present. Once the network adapter is selected, all the virtual networks are listed for the user to select one based on an index. Again, error handling for out of scope index values is present. The selected network adapter is then modified to be on the selected virtual network. The user is then prompted if they wish to modify another network adapter. If they return yes, the function recursively calls itself and if they return no the function exits.
 
 <img width="1012" height="827" alt="image" src="https://github.com/user-attachments/assets/7e770aff-e2fc-443e-8931-2a755e686dcc" />
 
-test
+The screenshot below shows the ``Set-Network`` function being tested on the newly created "FW-Blue25`` linked virtual machine. In this case, the first network adapter needs to be connected to the 480-Internal network, while the second network adapter needs to be connected to the newly created Blue-25 virtual network. The screenshot shows that the index selection, modification of the network adapter, and recursion all work. 
 
 <img width="810" height="552" alt="image" src="https://github.com/user-attachments/assets/6d1056f5-c691-4ef1-bbc6-d05977b3e06c" />
 
-ESXI
+The screenshot below shows the network adapters of FW-Blue25 on the ESXI Host, which has 480-Internal on the first network adapter and Blue25 on the second network adapter. This confirms that the function worked properly and successfully configured the virtual networks on the virtual machine's network adapters.
 
 <img width="1029" height="428" alt="image" src="https://github.com/user-attachments/assets/d5fe33f7-c0f9-4941-9006-a8e0255b388b" />
 
 
 ## Create Blue-25 Firewall
 
-Use the ``480driver.ps1`` to create a linked clone named "FW-Blue25"
+Use the ``480driver.ps1`` to create a linked clone named "FW-Blue25" based on the "vyos.base" virtual machine using its "Base" snapshot.
 
 <img width="913" height="409" alt="image" src="https://github.com/user-attachments/assets/abe4b603-78d5-4055-881b-33b8507fc93b" />
 
-ESXI 
+The screenshot below shows the new FW-Blue25 virtual machine in the ESXI host. confirming that it was created successfully.
 
 <img width="311" height="366" alt="image" src="https://github.com/user-attachments/assets/74807ca9-2862-48e2-be86-98a16bea1db4" />
 
@@ -65,7 +65,7 @@ ESXI
 ## Ansible
 
 ### Installation
-Installs ansible
+Use the following commands to install Ansible on the MGMT virtual machine.
 ```
 sudo apt install sshpass python3-paramiko git
 sudo apt-add-repository ppa:ansible/ansible
@@ -73,17 +73,18 @@ sudo apt update
 sudo apt install ansible
 ansible --version
 ```
-Disables SSH key checking on Ansible
+
+The screenshot below shows the results of using ansible to determine its version. The return of its version indicates that ansible has successfully been installed.
+
+<img width="951" height="195" alt="image" src="https://github.com/user-attachments/assets/5eb90664-a337-4633-bf9b-9ba011e8d5f9" />
+
+The commands below disables SSH key checking on Ansible creating and modifying an ansible configuration file. 
 ```
 cat >> ~/.ansible.cfg << EOF                                                               
 [defaults]
 host_key_checking = false
 EOF
 ```
-Ansible Version
-
-<img width="951" height="195" alt="image" src="https://github.com/user-attachments/assets/5eb90664-a337-4633-bf9b-9ba011e8d5f9" />
-
 
 ### Inventory File
 
