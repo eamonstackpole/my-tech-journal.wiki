@@ -3,11 +3,11 @@
 ## New Module Functions
 
 ### New Network & Get-IP
-New-Network Function
+The ``New-Network`` Function creates a new virtual network and corresponding virtual port group when given a name for the virtual network and the host that it will be added on. It first creates the virtual switch, which is then stored in a variable to be used when creating the virtual port group associated with that virtual switch. The function names the switch and port group the same thing to better associate the two objects. 
 
 <img width="669" height="127" alt="image" src="https://github.com/user-attachments/assets/7f6cc628-3b41-4b75-b819-913c40362293" />
 
-Test
+The screenshot below shows the results of testing of the ``New-Network`` function. 
 
 <img width="814" height="170" alt="image" src="https://github.com/user-attachments/assets/7df5a96c-e4ec-4121-aab8-cc02adb5e8fd" />
 
