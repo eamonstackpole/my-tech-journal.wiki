@@ -26,11 +26,12 @@ The screenshot below shows the results of testing the ``Get-IP`` function. The f
 
 <img width="630" height="122" alt="image" src="https://github.com/user-attachments/assets/c3934842-51c7-41d9-afbf-86d6dcdf3d86" />
 
-### Start-VM & Stop-VM
+### PowerOn-VM & PowerOff-VM
+The screenshot below shows the ``PowerOn-VM`` and ``PowerOff-VM`` functions, which power on or power off a given virtual machine by name. They work in the same manner, just inversed. First, they check the power status of the given virtual machine. If the powerstatus is already what the function is going to do, whether that be to turn it on or off, it was write a message indicating so and ends the function. Otherwise, the virtual machine is turned on or turned off. 
 
 <img width="647" height="437" alt="image" src="https://github.com/user-attachments/assets/d230199b-1518-4beb-939f-7bb19a2d1220" />
 
-test
+The screenshot below shows the results of the test of the ``PowerOn-VM`` and ``PowerOff-VM`` functions. The first instance indicates that the error handling properly works on the ``PowerOn-VM`` function. The second instance indicates that the ``PowerOff-VM`` function works properly, turning off the virtual machine. The third instance indicates that the ``PowerOn-VM`` function works properly, as the turned off virtual machine is then turned back on. Although not present in the screenshot, the error handling on ``PowerOff-VM`` has been tested and works properly given it shares the same logic as the ``PowerOn-VM`` error handling.
 
 <img width="812" height="364" alt="image" src="https://github.com/user-attachments/assets/0533a064-9727-4be3-9cbf-9ef3e0bb4fe9" />
 
