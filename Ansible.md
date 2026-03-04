@@ -12,4 +12,5 @@
 * Community Modules - allows for more range of operations
 * Use
 * * Keeping systems/services updated
-* * 
+* Jinja Templates
+* * Allows for variables, interprets variables from ansible file and converts it to the connected host
