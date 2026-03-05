@@ -18,7 +18,7 @@ Ansible Playbook
 
 Ansible Playbook Completion
 
-<img width="1674" height="367" alt="image" src="https://github.com/user-attachments/assets/92c56943-cdf6-4323-a78e-e0006ad30c6b" />
+<img width="2077" height="382" alt="image" src="https://github.com/user-attachments/assets/263b063b-4376-4c03-beff-4ed527ef70f9" />
 
 
 Ping Test 
