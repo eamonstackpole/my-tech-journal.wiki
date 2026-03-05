@@ -3,7 +3,7 @@
 ## Getting the vyOS config file
 SSH to the FW-Blue25 box and run the ``show config`` command. Copy and Paste the configuration file into the new "config.boot.j2" file and change the hardcoded information into the variables made in the inventory file.
 
-<img width="749" height="869" alt="image" src="https://github.com/user-attachments/assets/f5379433-49c5-4b45-a44c-ddb22b9403ad" />
+<img width="933" height="652" alt="image" src="https://github.com/user-attachments/assets/4e87da9d-74a7-406d-80f7-dd745edd8aa8" />
 
 
 ## Ansible Playbook
