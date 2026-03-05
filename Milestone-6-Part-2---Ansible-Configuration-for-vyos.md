@@ -20,6 +20,16 @@ Ansible Playbook Completion
 
 <img width="1274" height="390" alt="image" src="https://github.com/user-attachments/assets/cec943b9-56e5-44ad-8a2f-08d54163e718" />
 
+### Get-IP Test
+
+Before 
+
+<img width="644" height="87" alt="image" src="https://github.com/user-attachments/assets/dc198d9d-7c22-4002-a021-71aa821f5d0a" />
+
+
+After
+
+<img width="702" height="124" alt="image" src="https://github.com/user-attachments/assets/fa5da424-9fdf-4678-a849-ae3497f8c80a" />
 
 
 Ping Test 
