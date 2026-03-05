@@ -10,5 +10,8 @@ SSH to the FW-Blue25 box and run the ``show config`` command. Copy and Paste the
 
 Ansible Playbook
 
+<img width="854" height="481" alt="image" src="https://github.com/user-attachments/assets/c7b70fbd-6e29-4939-be11-7da0e6b81b22" />
+
+
 
 ## Results
