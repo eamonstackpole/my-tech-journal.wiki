@@ -15,3 +15,12 @@ Ansible Playbook
 
 
 ## Results
+
+Ansible Playbook Completion
+
+<img width="1674" height="367" alt="image" src="https://github.com/user-attachments/assets/92c56943-cdf6-4323-a78e-e0006ad30c6b" />
+
+
+Ping Test 
+
+<img width="652" height="201" alt="image" src="https://github.com/user-attachments/assets/ea8af57d-56ff-4401-abd2-d7fab5a49633" />
