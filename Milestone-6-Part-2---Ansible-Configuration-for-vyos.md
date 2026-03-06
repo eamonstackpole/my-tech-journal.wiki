@@ -8,11 +8,9 @@ SSH to the FW-Blue25 box and run the ``show config`` command. Copy and Paste the
 
 ## Ansible Playbook
 
-Ansible Playbook
+Create an Ansible Playbook named [vyos-config.yml](https://github.com/eamonstackpole/my-tech-journal/blob/main/SEC480/ansible/vyos-config.yml) and create tasks to set the preferred vyos password, hash it and store it as a variable, and then write and load the config file we wrote to the default boot config on the FW-Blue25 router. Then it finally waits for the configuration to be implemented and reboots the router.
 
 <img width="854" height="481" alt="image" src="https://github.com/user-attachments/assets/c7b70fbd-6e29-4939-be11-7da0e6b81b22" />
-
-
 
 ## Results
 
