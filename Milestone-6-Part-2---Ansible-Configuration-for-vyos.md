@@ -1,7 +1,7 @@
 # Milestone 6 Part 2 - Ansible Configuration for vyos
 
 ## Getting the vyOS config file
-SSH to the FW-Blue25 box and run the ``show config`` command. Copy and Paste the configuration file into the new "config.boot.j2" file and change the hardcoded information into the variables made in the inventory file.
+SSH to the FW-Blue25 box and run the ``show config`` command. Copy and Paste the configuration file into the new [config.boot.j2](https://github.com/eamonstackpole/my-tech-journal/blob/main/SEC480/ansible/files/vyos/config.boot.j2) file and change the hardcoded information into the variables made in the inventory file.
 
 <img width="933" height="652" alt="image" src="https://github.com/user-attachments/assets/4e87da9d-74a7-406d-80f7-dd745edd8aa8" />
 
