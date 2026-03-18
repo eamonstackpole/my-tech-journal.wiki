@@ -31,6 +31,11 @@ Snapshot
 
 ## Update Routing for Blue25
 
+New Static Route
+
+<img width="712" height="144" alt="image" src="https://github.com/user-attachments/assets/4d0a55fc-3125-4e17-915f-755b46306167" />
+
+
 ## Create DHCP on Blue25
 
 ## Post-Provision Rocky 1-3
