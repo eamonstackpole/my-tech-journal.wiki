@@ -19,6 +19,8 @@ Rock Installation
 
 <img width="864" height="625" alt="image" src="https://github.com/user-attachments/assets/8560a6c9-7b5d-457a-a709-03b607bfd910" />
 
+pic2
+
 
 
 ## Update Routing for Blue25
