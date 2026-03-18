@@ -15,7 +15,11 @@ Storage Config
 <img width="643" height="344" alt="image" src="https://github.com/user-attachments/assets/e53fee1a-5ba6-4f9c-8e20-d0466a419a85" />
 
 
-Configurations
+Rock Installation
+
+<img width="864" height="625" alt="image" src="https://github.com/user-attachments/assets/8560a6c9-7b5d-457a-a709-03b607bfd910" />
+
+
 
 ## Update Routing for Blue25
 
