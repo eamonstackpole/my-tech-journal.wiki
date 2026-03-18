@@ -10,6 +10,11 @@ Name Config
 
 <img width="687" height="330" alt="image" src="https://github.com/user-attachments/assets/89c3fb3c-1999-4137-81af-bfa1ba93af6f" />
 
+Storage Config
+
+<img width="643" height="344" alt="image" src="https://github.com/user-attachments/assets/e53fee1a-5ba6-4f9c-8e20-d0466a419a85" />
+
+
 Configurations
 
 ## Update Routing for Blue25
