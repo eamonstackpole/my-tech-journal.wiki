@@ -26,7 +26,7 @@ Make deployer account
 Sysprep
 
 Used the following [script](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/rhel-sealer.sh) with the following edits:
-* ``rm -f /etc/NetworkManager/system-connections/*.nmconnection``
+* ``rm -f /etc/NetworkManager/system-connections/*.nmconnection`` instead of ``/bin/sed -i '/^\(HWADDR\|UUID\|IPADDR\|NETMASK\|GATEWAY\)=/d' /etc/sysconfig/network-scripts/ifcfg-e*`` because the network scripts is deprecated on the newer versions of Rocky.
 
 
 Snapshot
