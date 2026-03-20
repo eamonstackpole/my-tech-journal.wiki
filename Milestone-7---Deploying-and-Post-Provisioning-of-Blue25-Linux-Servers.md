@@ -23,9 +23,15 @@ Make deployer account
 
 <img width="812" height="523" alt="image" src="https://github.com/user-attachments/assets/6c2da5db-74d6-43ac-a4b9-1c4789c4a308" />
 
+Sysprep
+
+Used the following [script](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/rhel-sealer.sh) with the following edits:
+* ``rm -f /etc/NetworkManager/system-connections/*.nmconnection``
+
+
 Snapshot
 
-<img width="433" height="179" alt="image" src="https://github.com/user-attachments/assets/5afdf5ea-84d4-4915-a119-c9365dfeec81" />
+
 
 
 
