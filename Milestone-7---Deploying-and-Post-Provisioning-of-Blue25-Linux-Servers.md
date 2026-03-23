@@ -50,6 +50,10 @@ New Ansible file
 
 <img width="556" height="365" alt="image" src="https://github.com/user-attachments/assets/d8b6866c-02a5-4d4c-9385-c4e7f51a533c" />
 
+### DHCP Playbook
+
+<img width="1349" height="521" alt="image" src="https://github.com/user-attachments/assets/42b7f9fb-6d6f-4b1c-9eec-96f2aea09595" />
+
 
 ## Post-Provision Rocky 1-3
 
