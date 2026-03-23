@@ -44,6 +44,13 @@ New Static Route
 
 ## Create DHCP on Blue25
 
+### Ansible JSON Inventory File
+
+New Ansible file
+
+<img width="556" height="365" alt="image" src="https://github.com/user-attachments/assets/d8b6866c-02a5-4d4c-9385-c4e7f51a533c" />
+
+
 ## Post-Provision Rocky 1-3
 
 ## Post-Provision Ubuntu 1-2
