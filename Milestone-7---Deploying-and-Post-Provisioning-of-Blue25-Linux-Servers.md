@@ -57,6 +57,11 @@ New Ansible file
 Result (Cropped due to running with Very Verbose)
 <img width="900" height="75" alt="image" src="https://github.com/user-attachments/assets/02ae5c29-1f06-458c-af8a-ddacc44b9ee2" />
 
+IPs of new VMs
+
+<img width="554" height="279" alt="image" src="https://github.com/user-attachments/assets/eb692d77-3467-40ce-82da-9d10e579c583" />
+
+
 ## Post-Provision Rocky 1-3
 
 ## Post-Provision Ubuntu 1-2
