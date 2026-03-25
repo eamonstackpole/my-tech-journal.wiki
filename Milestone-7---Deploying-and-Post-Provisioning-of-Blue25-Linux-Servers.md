@@ -52,7 +52,7 @@ New Ansible file
 
 ### DHCP Playbook
 
-<img width="1349" height="521" alt="image" src="https://github.com/user-attachments/assets/42b7f9fb-6d6f-4b1c-9eec-96f2aea09595" />
+<img width="845" height="322" alt="image" src="https://github.com/user-attachments/assets/5718ce07-664c-46e7-a07d-26de0b6d6e2b" />
 
 Result (Cropped due to running with Very Verbose)
 <img width="900" height="75" alt="image" src="https://github.com/user-attachments/assets/02ae5c29-1f06-458c-af8a-ddacc44b9ee2" />
