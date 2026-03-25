@@ -64,4 +64,12 @@ IPs of new VMs
 
 ## Post-Provision Rocky 1-3
 
+Linux inventory file
+
+<img width="1024" height="468" alt="image" src="https://github.com/user-attachments/assets/84a55e31-8c46-4139-95ab-0b3c462079f9" />
+
+Rocky Playbook (add link, im not pasting 3 screenshots)
+
+
+
 ## Post-Provision Ubuntu 1-2
