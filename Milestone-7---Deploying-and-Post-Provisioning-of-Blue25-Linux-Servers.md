@@ -2,28 +2,28 @@
 
 ## Rocky Base VM
 
-Download
+Download the Rocky ISO from the Rocky website and upload to the Host's datastore.
 
 <img width="1022" height="498" alt="image" src="https://github.com/user-attachments/assets/703b7183-f56b-4517-a1f0-ab2c84a8597d" />
 
-Name Config
+Create a new VM named Rocky.base, which will serve as a base template for a Rocky VM.
 
 <img width="687" height="330" alt="image" src="https://github.com/user-attachments/assets/89c3fb3c-1999-4137-81af-bfa1ba93af6f" />
 
-Storage Config
+Ensure that the VM is thinnly provisioned, as creating many clones of a thick provisioned VM would eat the datastore's space.
 
 <img width="643" height="344" alt="image" src="https://github.com/user-attachments/assets/e53fee1a-5ba6-4f9c-8e20-d0466a419a85" />
 
 
-Rock Installation
+Follow through the Rocky Installation process
 
 <img width="864" height="625" alt="image" src="https://github.com/user-attachments/assets/8560a6c9-7b5d-457a-a709-03b607bfd910" />
 
-Make deployer account
+When at the page shown in the screenshot below, make a deployer account and optionally also disable the root user for security reasons.
 
 <img width="812" height="523" alt="image" src="https://github.com/user-attachments/assets/6c2da5db-74d6-43ac-a4b9-1c4789c4a308" />
 
-Sysprep
+### Sysprep
 
 Used the following [script](https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/rhel-sealer.sh) with the following edits:
 * ``rm -f /etc/NetworkManager/system-connections/*.nmconnection`` instead of ``/bin/sed -i '/^\(HWADDR\|UUID\|IPADDR\|NETMASK\|GATEWAY\)=/d' /etc/sysconfig/network-scripts/ifcfg-e*`` because the network scripts is deprecated on the newer versions of Rocky.
