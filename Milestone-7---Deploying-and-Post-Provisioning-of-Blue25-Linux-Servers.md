@@ -81,7 +81,7 @@ Just like the rocky one, the [Ubuntu Playbook](https://github.com/eamonstackpole
 
 <img width="644" height="200" alt="image" src="https://github.com/user-attachments/assets/14caba66-cd5b-4774-afa9-8b13b5f7ccdf" />
 
-* **IMPORTANT NOTE: ** Make sure that the device name when configuring the network is "Wired Connection 1", or it will create another ethernet connection and do the configurations there
+* **IMPORTANT NOTE:** Make sure that the device name when configuring the network is "Wired Connection 1", or it will create another ethernet connection and do the configurations there
 
 <img width="598" height="91" alt="image" src="https://github.com/user-attachments/assets/a276ee6d-54bd-40c2-a7c5-6b9cc36e7782" />
 
