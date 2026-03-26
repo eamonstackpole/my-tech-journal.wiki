@@ -68,7 +68,7 @@ Linux inventory file
 
 <img width="1024" height="468" alt="image" src="https://github.com/user-attachments/assets/84a55e31-8c46-4139-95ab-0b3c462079f9" />
 
-Rocky Playbook (add link, im not pasting 3 screenshots)
+The [Rocky Playbook](https://github.com/eamonstackpole/my-tech-journal/blob/main/SEC480/ansible/rocky-playbook.yml) copies the SSH public key over to authorized_keys (allowing for passwordless ssh), creates a sudoer entry for the ansible user (allowing for passwordless sudo), and configures the network to assign a static IP address to the device.
 
 
 
@@ -77,7 +77,7 @@ Create linked ubuntu clones, add network interfaces to Blue25 network, get DHCP 
 
 <img width="680" height="231" alt="image" src="https://github.com/user-attachments/assets/783f75de-4439-4019-849a-1699c7d1888b" />
 
-Post Playbook
+Just like the rocky one, the [Ubuntu Playbook](https://github.com/eamonstackpole/my-tech-journal/blob/main/SEC480/ansible/ubuntu-playbook.yml) copies the SSH public key over to authorized_keys (allowing for passwordless ssh), creates a sudoer entry for the ansible user (allowing for passwordless sudo), and configures the network to assign a static IP address to the device.
 
 <img width="644" height="200" alt="image" src="https://github.com/user-attachments/assets/14caba66-cd5b-4774-afa9-8b13b5f7ccdf" />
 
