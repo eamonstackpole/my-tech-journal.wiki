@@ -32,10 +32,6 @@ Used the following [script](https://raw.githubusercontent.com/gmcyber/RangeContr
 ### Snapshot
 Take a snapshot of the VM while it is shutdown and name it "Base"
 
-
-
-
-
 ## Update Routing for Blue25
 
 Create a new Static Route on the FW-480-Eamon router to allow for the Blue25 network to access the internet and forward all traffic to the Blue25 Firewall.
@@ -47,25 +43,28 @@ Create a new Static Route on the FW-480-Eamon router to allow for the Blue25 net
 
 ### Ansible JSON Inventory File
 
-New Ansible file
+Create a new [Blue25FW YAML file](https://github.com/eamonstackpole/my-tech-journal/blob/main/SEC480/ansible/inventories/FW-Blue25-vars.yaml) to store the information needed to connect and configure DHCP on the Blue25-FW.
 
 <img width="556" height="365" alt="image" src="https://github.com/user-attachments/assets/d8b6866c-02a5-4d4c-9385-c4e7f51a533c" />
 
 ### DHCP Playbook
 
+The [Blue25-FW Playbook](https://github.com/eamonstackpole/my-tech-journal/blob/main/SEC480/ansible/vyos-blue.yml) uses the vyos.config module to write the commands necessary to set up DHCP on the router directly to the configuration file and save it. 
+
 <img width="845" height="322" alt="image" src="https://github.com/user-attachments/assets/5718ce07-664c-46e7-a07d-26de0b6d6e2b" />
 
-Result (Cropped due to running with Very Verbose)
+The screenshot below shows the results of the playbook being run. The "changed" status indicates that the configuration file was successfully edited with the new DHCP configurations.
+
 <img width="900" height="75" alt="image" src="https://github.com/user-attachments/assets/02ae5c29-1f06-458c-af8a-ddacc44b9ee2" />
 
-IPs of new VMs
+The screenshot below shows the new DHCP IP addresses from the new Rocky VMs on the Blue25 network. This proves that the DHCP configuration was successful.
 
 <img width="554" height="279" alt="image" src="https://github.com/user-attachments/assets/eb692d77-3467-40ce-82da-9d10e579c583" />
 
 
 ## Post-Provision Rocky 1-3
 
-Linux inventory file
+The [Linux inventory file](https://github.com/eamonstackpole/my-tech-journal/blob/main/SEC480/ansible/inventories/linux.yaml) contains the information and variables needed to run the playbooks against both the newly made Rocky and Ubuntu vms. It creates a Linux group, then subdivides it between ubuntu and rocky, assigning different variables per operating system. Each child group lists the DHCP addresses for the virtual machines, and contains their designated hostnames and new static IP addresses. There are also base variables for the linux group that allows to all child groups, containing basic networking configurations and the public key for ssh.
 
 <img width="1024" height="468" alt="image" src="https://github.com/user-attachments/assets/84a55e31-8c46-4139-95ab-0b3c462079f9" />
 
