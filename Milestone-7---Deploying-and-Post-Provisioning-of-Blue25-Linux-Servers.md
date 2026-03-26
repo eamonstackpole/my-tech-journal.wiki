@@ -38,7 +38,7 @@ Take a snapshot of the VM while it is shutdown and name it "Base"
 
 ## Update Routing for Blue25
 
-New Static Route
+Create a new Static Route on the FW-480-Eamon router to allow for the Blue25 network to access the internet and forward all traffic to the Blue25 Firewall.
 
 <img width="712" height="144" alt="image" src="https://github.com/user-attachments/assets/4d0a55fc-3125-4e17-915f-755b46306167" />
 
