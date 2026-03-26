@@ -73,3 +73,6 @@ Rocky Playbook (add link, im not pasting 3 screenshots)
 
 
 ## Post-Provision Ubuntu 1-2
+Create linked ubuntu clones, add network interfaces to Blue25 network, get DHCP address
+
+<img width="680" height="231" alt="image" src="https://github.com/user-attachments/assets/783f75de-4439-4019-849a-1699c7d1888b" />
