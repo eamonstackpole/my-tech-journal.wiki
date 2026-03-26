@@ -70,7 +70,13 @@ Linux inventory file
 
 The [Rocky Playbook](https://github.com/eamonstackpole/my-tech-journal/blob/main/SEC480/ansible/rocky-playbook.yml) copies the SSH public key over to authorized_keys (allowing for passwordless ssh), creates a sudoer entry for the ansible user (allowing for passwordless sudo), and configures the network to assign a static IP address to the device.
 
+The screenshot below shows the new static IP addresses for the Rocky machines.
+
 <img width="666" height="321" alt="image" src="https://github.com/user-attachments/assets/2e2a4930-c06a-4040-8fdb-7f9724534125" />
+
+The screenshot below shows the passwordless ssh connection to ubuntu-1 and passwordless use of sudo.
+
+<img width="757" height="78" alt="image" src="https://github.com/user-attachments/assets/65fe481b-2986-4f96-9749-42791c6c0fd3" />
 
 
 ## Post-Provision Ubuntu 1-2
@@ -79,6 +85,8 @@ Create linked ubuntu clones, add network interfaces to Blue25 network, get DHCP 
 <img width="680" height="231" alt="image" src="https://github.com/user-attachments/assets/783f75de-4439-4019-849a-1699c7d1888b" />
 
 Just like the rocky one, the [Ubuntu Playbook](https://github.com/eamonstackpole/my-tech-journal/blob/main/SEC480/ansible/ubuntu-playbook.yml) copies the SSH public key over to authorized_keys (allowing for passwordless ssh), creates a sudoer entry for the ansible user (allowing for passwordless sudo), and configures the network to assign a static IP address to the device.
+
+The screenshot below shows the new static IP addresses for the ubuntu machines.
 
 <img width="644" height="200" alt="image" src="https://github.com/user-attachments/assets/14caba66-cd5b-4774-afa9-8b13b5f7ccdf" />
 
