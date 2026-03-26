@@ -29,7 +29,8 @@ Used the following [script](https://raw.githubusercontent.com/gmcyber/RangeContr
 * ``rm -f /etc/NetworkManager/system-connections/*.nmconnection`` instead of ``/bin/sed -i '/^\(HWADDR\|UUID\|IPADDR\|NETMASK\|GATEWAY\)=/d' /etc/sysconfig/network-scripts/ifcfg-e*`` because the network scripts is deprecated on the newer versions of Rocky.
 
 
-Snapshot
+### Snapshot
+Take a snapshot of the VM while it is shutdown and name it "Base"
 
 
 
