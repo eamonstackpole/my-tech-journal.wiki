@@ -70,6 +70,7 @@ Linux inventory file
 
 The [Rocky Playbook](https://github.com/eamonstackpole/my-tech-journal/blob/main/SEC480/ansible/rocky-playbook.yml) copies the SSH public key over to authorized_keys (allowing for passwordless ssh), creates a sudoer entry for the ansible user (allowing for passwordless sudo), and configures the network to assign a static IP address to the device.
 
+<img width="666" height="321" alt="image" src="https://github.com/user-attachments/assets/2e2a4930-c06a-4040-8fdb-7f9724534125" />
 
 
 ## Post-Provision Ubuntu 1-2
