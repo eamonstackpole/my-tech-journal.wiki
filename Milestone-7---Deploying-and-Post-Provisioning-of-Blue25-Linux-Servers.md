@@ -76,3 +76,8 @@ Rocky Playbook (add link, im not pasting 3 screenshots)
 Create linked ubuntu clones, add network interfaces to Blue25 network, get DHCP address
 
 <img width="680" height="231" alt="image" src="https://github.com/user-attachments/assets/783f75de-4439-4019-849a-1699c7d1888b" />
+
+Post Playbook
+
+<img width="644" height="200" alt="image" src="https://github.com/user-attachments/assets/14caba66-cd5b-4774-afa9-8b13b5f7ccdf" />
+
