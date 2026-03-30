@@ -1,8 +1,8 @@
 # Milestone 8 - Putting the SEC in DevSecOps
 
-# VM Setup
+## VM Setup
 
-# Ansible Playbooks
-## SIEM Creation
+## Ansible Playbooks
+### SIEM Creation
 
-## Agent Installation
+### Agent Installation
