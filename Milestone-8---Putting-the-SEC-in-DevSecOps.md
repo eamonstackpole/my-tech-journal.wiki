@@ -15,6 +15,7 @@ DHCP IP
 
 Edit Linux YAML file and Ubuntu playbook to run for SIEM Machine only
 
+<img width="545" height="219" alt="image" src="https://github.com/user-attachments/assets/1b62cf2c-812a-425b-97fa-0d288dcf2f8e" />
 
 ## Ansible Playbooks
 ### SIEM Creation
