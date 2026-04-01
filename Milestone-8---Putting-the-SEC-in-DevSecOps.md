@@ -3,7 +3,7 @@
 ## VM Setup
 Create a full clone of the Ubuntu template
 
-<img width="1182" height="520" alt="image" src="https://github.com/user-attachments/assets/6fc3b4c6-9202-4851-ab4a-e087dac81c04" />
+<img width="1182" height="477" alt="image" src="https://github.com/user-attachments/assets/8c521a35-013e-4fb1-a7ae-2a1ee92227b9" />
 
 
 ## Ansible Playbooks
