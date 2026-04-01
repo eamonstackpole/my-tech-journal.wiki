@@ -21,6 +21,10 @@ Playbook host change
 
 <img width="583" height="165" alt="image" src="https://github.com/user-attachments/assets/33aab24f-0192-4fad-bfbb-84d4009db27c" />
 
+Run the Ubuntu Playbook to allow for further setup
+
+<img width="944" height="379" alt="image" src="https://github.com/user-attachments/assets/74c9ff06-caa2-4899-bcd9-d6216098302a" />
+
 
 ## Ansible Playbooks
 ### SIEM Creation
