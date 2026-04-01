@@ -9,6 +9,11 @@ Change Network Adapter to Blue25
 
 <img width="777" height="333" alt="image" src="https://github.com/user-attachments/assets/9739397f-c843-4e53-9f7b-3ead51e3d989" />
 
+DHCP IP
+
+<img width="653" height="125" alt="image" src="https://github.com/user-attachments/assets/0082f7c0-11a8-497d-a6a3-66561ac993ab" />
+
+Edit Linux YAML file and Ubuntu playbook to run for SIEM Machine only
 
 
 ## Ansible Playbooks
