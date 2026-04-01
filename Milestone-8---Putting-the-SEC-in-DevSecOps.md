@@ -17,6 +17,11 @@ Edit Linux YAML file and Ubuntu playbook to run for SIEM Machine only
 
 <img width="545" height="219" alt="image" src="https://github.com/user-attachments/assets/1b62cf2c-812a-425b-97fa-0d288dcf2f8e" />
 
+Playbook host change 
+
+<img width="695" height="179" alt="image" src="https://github.com/user-attachments/assets/e8ddbf98-1851-4af8-9c79-4f79b52107bb" />
+
+
 ## Ansible Playbooks
 ### SIEM Creation
 
