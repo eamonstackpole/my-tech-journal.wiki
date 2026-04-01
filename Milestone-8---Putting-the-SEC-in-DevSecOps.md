@@ -5,6 +5,11 @@ Create a full clone of the Ubuntu template
 
 <img width="1182" height="477" alt="image" src="https://github.com/user-attachments/assets/8c521a35-013e-4fb1-a7ae-2a1ee92227b9" />
 
+Change Network Adapter to Blue25
+
+<img width="777" height="333" alt="image" src="https://github.com/user-attachments/assets/9739397f-c843-4e53-9f7b-3ead51e3d989" />
+
+
 
 ## Ansible Playbooks
 ### SIEM Creation
