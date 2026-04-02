@@ -30,3 +30,10 @@ Run the Ubuntu Playbook to allow for further setup
 ### SIEM Creation
 
 ### Agent Installation
+
+
+# Sources:
+* https://medium.com/@abdullah.pelit/installation-of-elk-stack-version-8-9-with-ansible-aaec8a0f2765
+* https://oneuptime.com/blog/post/2026-02-21-ansible-install-elasticsearch/view
+* https://www.elastic.co/docs/deploy-manage/users-roles/cluster-or-deployment-auth/built-in-sm
+* https://www.elastic.co/docs/deploy-manage/deploy/self-managed/install-elasticsearch-with-debian-package
