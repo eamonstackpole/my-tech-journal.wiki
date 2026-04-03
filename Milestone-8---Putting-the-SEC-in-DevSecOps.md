@@ -29,6 +29,12 @@ Run the Ubuntu Playbook to allow for further setup
 ## Ansible Playbooks
 ### SIEM Creation
 
+
+Login to Kibana
+
+<img width="949" height="572" alt="image" src="https://github.com/user-attachments/assets/0e389569-a415-4041-a603-d8fde04e1a87" />
+
+
 ### Agent Installation
 
 
