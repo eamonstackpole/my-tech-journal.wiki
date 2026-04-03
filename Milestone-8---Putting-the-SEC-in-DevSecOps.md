@@ -30,6 +30,11 @@ Run the Ubuntu Playbook to allow for further setup
 ### SIEM Creation
 
 
+Run the Installation Playbook
+
+<img width="1738" height="104" alt="image" src="https://github.com/user-attachments/assets/9e99b07b-ee4f-4cb9-80a6-75d19cced816" />
+
+
 Login to Kibana
 
 <img width="949" height="572" alt="image" src="https://github.com/user-attachments/assets/0e389569-a415-4041-a603-d8fde04e1a87" />
