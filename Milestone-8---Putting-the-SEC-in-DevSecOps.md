@@ -32,7 +32,7 @@ Run the Ubuntu Playbook to allow for further setup
 
 Run the Installation Playbook
 
-<img width="1738" height="104" alt="image" src="https://github.com/user-attachments/assets/9e99b07b-ee4f-4cb9-80a6-75d19cced816" />
+<img width="984" height="70" alt="image" src="https://github.com/user-attachments/assets/70a6536e-4209-4f9c-9854-97d6a9101d49" />
 
 
 Login to Kibana
