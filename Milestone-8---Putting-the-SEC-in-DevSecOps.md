@@ -43,6 +43,11 @@ Login to Kibana
 ### Agent Installation
 
 
+Indices before the Agent
+
+<img width="1004" height="471" alt="image" src="https://github.com/user-attachments/assets/86632454-4516-4207-881f-d049fbbf03ec" />
+
+
 ### Issues with Fleet Server
 
 # Sources:
