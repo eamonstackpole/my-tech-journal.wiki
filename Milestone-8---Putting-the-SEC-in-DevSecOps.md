@@ -43,6 +43,8 @@ Login to Kibana
 ### Agent Installation
 
 
+### Issues with Fleet Server
+
 # Sources:
 * https://medium.com/@abdullah.pelit/installation-of-elk-stack-version-8-9-with-ansible-aaec8a0f2765
 * https://oneuptime.com/blog/post/2026-02-21-ansible-install-elasticsearch/view
