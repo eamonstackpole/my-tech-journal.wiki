@@ -30,7 +30,7 @@ Run the Ubuntu Playbook to allow for further setup
 ### SIEM Creation
 
 
-Run the Installation Playbook
+Run the [siem-setup.yml](https://github.com/eamonstackpole/my-tech-journal/blob/main/SEC480/ansible/siem-setup.yml) installation playbook.
 
 <img width="984" height="70" alt="image" src="https://github.com/user-attachments/assets/70a6536e-4209-4f9c-9854-97d6a9101d49" />
 
@@ -42,7 +42,7 @@ Login to Kibana
 
 ### Agent Installation
 
-Run the siem-agent.yml file.
+Run the [siem-agent.yml](https://github.com/eamonstackpole/my-tech-journal/blob/main/SEC480/ansible/siem-agent.yml) playbook file.
 
 <img width="1042" height="64" alt="image" src="https://github.com/user-attachments/assets/06d65c24-11c1-43ff-98b2-050c61458849" />
 
