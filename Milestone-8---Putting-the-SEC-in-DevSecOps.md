@@ -47,6 +47,9 @@ Indices before the Agent
 
 <img width="1004" height="471" alt="image" src="https://github.com/user-attachments/assets/86632454-4516-4207-881f-d049fbbf03ec" />
 
+<img width="1002" height="477" alt="image" src="https://github.com/user-attachments/assets/eb05bed9-ecfd-4350-9b37-5961985ce361" />
+
+
 
 ### Issues with Fleet Server
 
