@@ -58,6 +58,7 @@ The screenshot below shows the new data stream indices after the Agent was insta
 
 
 ### Issues with Fleet Server
+I ran into some issues installing the Fleet Server using ansible. I attempted to use the -vvv verbosity flag to find the reason why the task would hang, but nothing would be displayed. Given the amount of variables in the installation process and the time remaining, I had to use a standalone Elastic agent instead.
 
 # Sources:
 * https://medium.com/@abdullah.pelit/installation-of-elk-stack-version-8-9-with-ansible-aaec8a0f2765
