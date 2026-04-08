@@ -42,13 +42,17 @@ Login to Kibana
 
 ### Agent Installation
 
+Run the siem-agent.yml file.
 
-Indices before the Agent
+<img width="1042" height="64" alt="image" src="https://github.com/user-attachments/assets/06d65c24-11c1-43ff-98b2-050c61458849" />
+
+
+The screenshot below shows the data stream indices before the Agent was installed:
 
 <img width="1004" height="471" alt="image" src="https://github.com/user-attachments/assets/86632454-4516-4207-881f-d049fbbf03ec" />
 
 
-After the Agent
+The screenshot below shows the new data stream indices after the Agent was installed:
 
 <img width="1410" height="441" alt="image" src="https://github.com/user-attachments/assets/6a68324a-bfa0-4600-94db-888e4e8f9a33" />
 
