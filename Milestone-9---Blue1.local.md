@@ -13,3 +13,7 @@ Configured Static Address
 
 
 ## ADDS Ansible Script
+
+
+# Sources
+* https://docs.ansible.com/projects/ansible/latest/collections/ansible/windows/index.html#plugins-in-ansible-windows
