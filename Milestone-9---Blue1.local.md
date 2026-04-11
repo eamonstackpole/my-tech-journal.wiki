@@ -2,7 +2,9 @@
 
 ## DC-Blue25 setup
 
+Blue25 powershell script
 
+<img width="1174" height="120" alt="image" src="https://github.com/user-attachments/assets/5e3b4a35-cbad-445c-b559-07b24ac35cac" />
 
 
 Configured Static Address
