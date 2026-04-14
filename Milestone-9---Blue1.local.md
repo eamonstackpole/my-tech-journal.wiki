@@ -31,6 +31,11 @@ Playbook Run
 <img width="970" height="52" alt="image" src="https://github.com/user-attachments/assets/84526890-4904-4561-a4ea-6e1f1aeb78a4" />
 
 
+SSH and Test Commands
+
+<img width="1031" height="456" alt="image" src="https://github.com/user-attachments/assets/781e82b6-ba98-48b3-bfc8-69fb93631005" />
+
+
 
 # Sources
 * https://docs.ansible.com/projects/ansible/latest/collections/ansible/windows/index.html#plugins-in-ansible-windows
