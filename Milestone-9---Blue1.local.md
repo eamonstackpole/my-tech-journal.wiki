@@ -14,9 +14,14 @@ Configured Static Address
 
 ## ADDS Ansible Script
 
-Configure WinRM
+Configure WinRM + Firewall
 
-<img width="645" height="43" alt="image" src="https://github.com/user-attachments/assets/f67e4071-5a11-427c-b0ee-61fae43b7f8a" />
+```
+Set-Item WSMan:\localhost\Service\Auth\Basic -Value $true
+Set-Item WSMan:\localhost\Service\AllowUnencrypted -Value $true
+Restart-Service WinRM
+```
+
 
 
 
