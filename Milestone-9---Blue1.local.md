@@ -14,6 +14,11 @@ Configured Static Address
 
 ## ADDS Ansible Script
 
+Configure WinRM
+
+<img width="645" height="43" alt="image" src="https://github.com/user-attachments/assets/f67e4071-5a11-427c-b0ee-61fae43b7f8a" />
+
+
 
 # Sources
 * https://docs.ansible.com/projects/ansible/latest/collections/ansible/windows/index.html#plugins-in-ansible-windows
