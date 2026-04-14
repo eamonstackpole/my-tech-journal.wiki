@@ -26,6 +26,10 @@ Create Inbound Firewall Rule to allow for WinRM traffic on port 5985 through
 <img width="425" height="578" alt="image" src="https://github.com/user-attachments/assets/d577425d-4314-4d9d-84bd-d689b77aafa0" />
 
 
+Playbook Run
+
+<img width="970" height="52" alt="image" src="https://github.com/user-attachments/assets/84526890-4904-4561-a4ea-6e1f1aeb78a4" />
+
 
 
 # Sources
