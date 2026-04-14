@@ -21,6 +21,9 @@ Set-Item WSMan:\localhost\Service\Auth\Basic -Value $true
 Set-Item WSMan:\localhost\Service\AllowUnencrypted -Value $true
 Restart-Service WinRM
 ```
+Create Inbound Firewall Rule to allow for WinRM traffic on port 5985 through
+
+<img width="425" height="578" alt="image" src="https://github.com/user-attachments/assets/d577425d-4314-4d9d-84bd-d689b77aafa0" />
 
 
 
