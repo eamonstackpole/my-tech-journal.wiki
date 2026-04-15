@@ -12,5 +12,14 @@ Results in AD here
 
 ## File Services
 
+Ansible playbook run here
+
+Show existence of File Share
 
 ## Windows Workstation
+
+Ansible playbook run here
+
+Show IP & Domain
+
+Show File Share Access
