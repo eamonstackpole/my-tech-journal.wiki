@@ -15,7 +15,14 @@ Test Commands
 <img width="676" height="523" alt="image" src="https://github.com/user-attachments/assets/b16f269c-23d6-464f-ad59-6b4186ec8fe1" />
 
 
-``Get-ADPrincipalGroupMembership -Identity "Name" | Select-Object Name``
+``Get-ADPrincipalGroupMembership -Identity "Name"``
+
+<img width="839" height="661" alt="image" src="https://github.com/user-attachments/assets/22bde07b-28cc-44d8-8bce-1ad6a415d751" />
+
+Second User
+
+<img width="748" height="364" alt="image" src="https://github.com/user-attachments/assets/42a249bf-71e1-49f3-8473-f467b861430e" />
+
 
 ## File Services
 
