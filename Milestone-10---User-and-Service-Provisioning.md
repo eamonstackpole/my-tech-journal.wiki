@@ -9,6 +9,8 @@ Ansible Playbook run here
 
 Results in AD here
 
+Test Command
+``Get-ADPrincipalGroupMembership -Identity "Name" | Select-Object Name``
 
 ## File Services
 
