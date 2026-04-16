@@ -26,6 +26,15 @@ Second User
 
 ## File Services
 
+Create Linked VM
+
+<img width="766" height="387" alt="image" src="https://github.com/user-attachments/assets/47e07c81-ec09-4401-9ce9-cd115fd4374b" />
+
+Set Network Adapter to Blue Network
+
+<img width="764" height="302" alt="image" src="https://github.com/user-attachments/assets/dc7a7991-3a24-4d88-8d7c-d65db2dc2ad6" />
+
+
 Ansible playbook run here
 
 Show existence of File Share
