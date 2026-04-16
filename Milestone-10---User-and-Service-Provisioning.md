@@ -9,7 +9,12 @@ Ansible Playbook run here
 
 Results in AD here
 
-Test Command
+Test Commands
+``Get-ADUser -Identity "Name"``
+
+<img width="676" height="523" alt="image" src="https://github.com/user-attachments/assets/b16f269c-23d6-464f-ad59-6b4186ec8fe1" />
+
+
 ``Get-ADPrincipalGroupMembership -Identity "Name" | Select-Object Name``
 
 ## File Services
